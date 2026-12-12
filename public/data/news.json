@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T21:21:25.548Z",
+  "generatedAt": "2026-12-12T21:28:33.761Z",
   "feeds": [
     {
       "source": {
@@ -107,7 +107,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:54.918Z",
+      "fetchedAt": "2026-12-12T21:28:19.821Z",
       "status": "ok"
     },
     {
@@ -200,8 +200,9 @@
           "topics": [
             "외교·안보"
           ],
-          "titleKo": "이스라엘, 폭력적인 정착민 구금 명령",
-          "tr": "google"
+          "titleKo": "이스라엘, 폭력적 정착민 구금 명령",
+          "tr": "claude",
+          "titleKoAlt": "이스라엘, 폭력적인 정착민 구금 명령"
         },
         {
           "id": "telegraph-7",
@@ -216,7 +217,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:54.913Z",
+      "fetchedAt": "2026-12-12T21:28:19.814Z",
       "status": "ok"
     },
     {
@@ -328,7 +329,7 @@
           "titleKoAlt": "영국 은행들은 AI에 대한 방어력을 '긴급' 강화해야 한다고 시 장관이 밝혔습니다."
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:54.910Z",
+      "fetchedAt": "2026-12-12T21:28:19.805Z",
       "status": "ok"
     },
     {
@@ -435,7 +436,7 @@
           "titleKoAlt": "이동성 - Weißenfels는 베를린과 다시 ICE 연결을 받고 있습니다. - 경제 - SZ.de"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:54.901Z",
+      "fetchedAt": "2026-12-12T21:28:19.829Z",
       "status": "ok"
     },
     {
@@ -488,6 +489,17 @@
         },
         {
           "id": "handelsblatt-3",
+          "title": "Autobauer: Mercedes-Aufsichtsrat und IG Metall billigen Zukunftspakt",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNOWQ0Q3ZCQlZEeERoczJhb25WemFSLTVDMExxSDNzdXNZRHE1ek5NT2VldlVrRXE5WVd1TkMwMExwcTc2dHVoUzlpZDByQ3B4RHJ3cjlyYjRLNTlZaFdTQlhTSjA4dTN0QVZELUxXSjFqR3pDcFBxbGp0VlJTWU5JaURia3lTNnZXdGNkVHZlNHRORm00cThfX2NzcFBnRklzQ2RtTFlraHFmUUljRmRraEozbm5pV1cteEV4c3dTbTF0WG92aDJQTWdlUFVHdw?oc=5",
+          "date": "2026-12-10T09:48:21.000Z",
+          "topics": [
+            "산업·시장"
+          ],
+          "titleKo": "메르세데스 감독위원회·IG메탈, 미래 협약 승인",
+          "tr": "claude"
+        },
+        {
+          "id": "handelsblatt-4",
           "title": "Spritpreise: Bundestag beschließt Spritpreisdeckel",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTV9YUDdPSVpqZnJ6TEZQMU9UaV8zZXN1dWpLc19ncUhYblBXZFpBWVZxenlkeWJUMGZ3dmZ2Yy1VODZCT1FiUVhwTkFleFM4RVYxQmJHaHIxVU1CSDlnVGNVRWIzZVN2RkY2My03ckxuaGpYV0NJR3FKSk04X1FuQmIyS0ZNYUZOc0JhTkdRamFXcktxT0xBR3h0eEh0WVFHaU02anRSS3RKc0pFbDZuRW5KdVU?oc=5",
           "date": "2026-12-11T11:26:54.000Z",
@@ -500,7 +512,7 @@
           "titleKoAlt": "연료 가격: Bundestag는 연료 가격 상한선을 결정합니다."
         },
         {
-          "id": "handelsblatt-4",
+          "id": "handelsblatt-5",
           "title": "Digitalbank: Revolut will Kundenzahl in Deutschland deutlich steigern",
           "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMllDQ05sWlRBbTJqWFlmT0tjc21GUDlkSU1VYXZMV1NqeUFTMnl0VkY0bVNwY3hfZUhfSjRSdlZnZGxlQ0lWTjBQNWFCclg3b0tuQUtDdkR0VkJuR0R3YWxOZ0xPNXppZVllZUJSbGM3a0Z2a2xDcWpSMFU0SGVvM2t0WWxfZWdrNVhHemZtT2lfNWpweTBTNmhQMGt5dUNGUlpidG02eko5VjFSVkRJNGU5d1JfSFoxR1Q2Q2NKUmJuaDMzX0k2cGd3WU9Yb3FKM2VuMk9HX2t4YUc1UkVEQUoxeno?oc=5",
           "date": "2026-12-11T08:21:09.000Z",
@@ -509,19 +521,6 @@
           ],
           "titleKo": "디지털뱅크 레볼루트, 독일 고객 수 대폭 늘린다",
           "tr": "claude"
-        },
-        {
-          "id": "handelsblatt-5",
-          "title": "Nato-Ostflanke: Deutschland verhandelt wohl über Radare in Polen und Rumänien",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZmZ6LXBVTWpzeVRhUjYzRHBDQ1cyYmFfbC11NUVWUnlGblhNXzQtUURac1JGcWNjcnRLZ0VTR2lYYncySUZyUlZyNjZ6ZEJ1bmp0SmNzc1VZNFBtTGozVkZXMzBJZG15cl9sNlkwMlZqcnotYkIteE9MVXFYSFdELUM3ekFNdjFpOFJiaUtwZ1lBSTNlbENQdUgtU1VOaklTSjVGWmdwdFE2blF4R19nYWE2Z0hxQ25BUXozVG9nMk0tQUZMMmZGcUxValhSanJOZVY4dno1dlRlNUM0?oc=5",
-          "date": "2026-12-11T08:45:12.000Z",
-          "topics": [
-            "외교·안보",
-            "산업·시장"
-          ],
-          "titleKo": "나토 동부 측면: 독일, 폴란드·루마니아 레이더 배치 협상 가능성",
-          "tr": "claude",
-          "titleKoAlt": "NATO 동부 측면: 독일은 아마도 폴란드와 루마니아에서 레이더를 협상하고 있을 것입니다."
         },
         {
           "id": "handelsblatt-6",
@@ -533,23 +532,25 @@
             "외교·안보",
             "산업·시장"
           ],
-          "titleKo": "Vulcan Energy: 독일 스타트업이 중국에 대한 리튬 의존도를 줄이고 있나요?",
-          "tr": "google"
+          "titleKo": "독일 스타트업 불카ン에너지, 중국 리튬 의존도 낮출 수 있을까?",
+          "tr": "claude",
+          "titleKoAlt": "Vulcan Energy: 독일 스타트업이 중국에 대한 리튬 의존도를 줄이고 있나요?"
         },
         {
           "id": "handelsblatt-7",
-          "title": "Morning Briefing Podcast: Wirtschaft: Die zwei Wirklichkeiten der Deutschen",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOdVNHWExRUkJKNFNoWExCdExxdy1jRGEzMWlOQ3hSVjBRSXdfYk1ROG9rYkctWi1IZXFDUThXY0d4QV96T2FSSlZ2WE5lTDZiU2xXVmlOWWZseHdaTHUxZk14TkpKUERyX1RzVi11cjhub1I2aXQ4eW5aaC1lX19hVXZqQlY0eFhYdzVtSk8waU4xMGJsd1RHMTR2a0dFOTJxX2hVQ3BYamVJdjh6Znh5bndhQ1VMbGU2cnVSSDBPTEVXelFjUEZPaXVRbjNYLTNhb3hYc0haWk84MHEtS0Yzc3Nn?oc=5",
-          "date": "2026-12-11T05:03:00.000Z",
+          "title": "Nato-Ostflanke: Deutschland verhandelt wohl über Radare in Polen und Rumänien",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZmZ6LXBVTWpzeVRhUjYzRHBDQ1cyYmFfbC11NUVWUnlGblhNXzQtUURac1JGcWNjcnRLZ0VTR2lYYncySUZyUlZyNjZ6ZEJ1bmp0SmNzc1VZNFBtTGozVkZXMzBJZG15cl9sNlkwMlZqcnotYkIteE9MVXFYSFdELUM3ekFNdjFpOFJiaUtwZ1lBSTNlbENQdUgtU1VOaklTSjVGWmdwdFE2blF4R19nYWE2Z0hxQ25BUXozVG9nMk0tQUZMMmZGcUxValhSanJOZVY4dno1dlRlNUM0?oc=5",
+          "date": "2026-12-11T08:45:12.000Z",
           "topics": [
-            "경제·물가"
+            "외교·안보",
+            "산업·시장"
           ],
-          "titleKo": "[모닝 브리핑 팟캐스트] 경제: 독일인의 두 가지 현실",
+          "titleKo": "나토 동부 측면: 독일, 폴란드·루마니아 레이더 배치 협상 가능성",
           "tr": "claude",
-          "titleKoAlt": "아침 브리핑 팟캐스트: 경제: 독일인의 두 가지 현실"
+          "titleKoAlt": "NATO 동부 측면: 독일은 아마도 폴란드와 루마니아에서 레이더를 협상하고 있을 것입니다."
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:55.294Z",
+      "fetchedAt": "2026-12-12T21:28:20.222Z",
       "status": "ok"
     },
     {
@@ -653,7 +654,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:55.436Z",
+      "fetchedAt": "2026-12-12T21:28:20.241Z",
       "status": "ok"
     },
     {
@@ -760,11 +761,12 @@
           "topics": [
             "정치·선거"
           ],
-          "titleKo": "국회의 규탄동의, 마르티니크 마크롱과 이스라엘 아이젠코트 총리 멜랑숑... 이번주 금요일 11일 오전의 소식",
-          "tr": "google"
+          "titleKo": "하원 불신임안 상정, 마크롱·멜랑숑 마르티니크 방문, 이스라엘 아이젠코트 총리 지명 (12월 11일 오전 주요 뉴스)",
+          "tr": "claude",
+          "titleKoAlt": "국회의 규탄동의, 마르티니크 마크롱과 이스라엘 아이젠코트 총리 멜랑숑... 이번주 금요일 11일 오전의 소식"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:55.334Z",
+      "fetchedAt": "2026-12-12T21:28:20.143Z",
       "status": "ok"
     },
     {
@@ -780,6 +782,17 @@
       "items": [
         {
           "id": "figaro-0",
+          "title": "Macron «ne croit pas» à la victoire de Lisnard, mais… Les indiscrets du Figaro",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObjNrNGtvUlJMY19NQ1dETkVCWmRFcERZbmFxSC1jUXl2b0dtZElvU0JLNnQzT1M2dk9yNWhfOEV4cGsyT2JmQksxVnpRVk1RWVBHa1d3dXgwUDJiTC1WN3JXT2VyRHhqUGR5aDJNaTNoQlNMcnRiY0NiRUpTTmF1RlRhMUtWNG5VTjJjUmpHRVY1WGE5c3ZieHFsTVQwZTlLOXZBMHUtZWlNTzd6ZFhjMERfTWtxV1JG?oc=5",
+          "date": "2026-12-11T19:30:06.000Z",
+          "topics": [
+            "정치·선거"
+          ],
+          "titleKo": "마크롱 \"리스나르 승리 안 믿어\"…지능 불분명 발언 논란(피가로 취재)",
+          "tr": "claude"
+        },
+        {
+          "id": "figaro-1",
           "title": "«Ma déception est immense»: faute d’accord sur le budget, le roi des Belges accepte la démission du gouvernement de Bart De Wever",
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOc3hRbGdSbDE2STFGWDhQT21ZdE5MQ2R0cG90Y24tOUtTMzVOb2hHdVdONDhRRXF5QWQwbFhidlFIa0Z0U2YxRklEdG5wWkJCY0ZqNTNPQUZpbHlYNkJlTWRXOHBmQmJURFFtNDlYVm40U29Ia2NuSl8teWxnbnpJamhpcVRyeXRvYlZqMmtjYWRqM1B1R3JYZXVHZkVETWdJVER5ZGhjUnpWaDFYTGNtOFhPeExGLXJSdVk3S3BJNzBBNzBnZWhnUTZVOGF1eWRtRHB0MUwySjRzUDZ2LTY2ck5QS21QZjRReFE?oc=5",
           "date": "2026-12-12T14:34:46.000Z",
@@ -789,17 +802,6 @@
             "경제·물가"
           ],
           "titleKo": "\"실망이 크다\": 예산 합의 불발로 벨기에 국왕, 바르트 더 베버 정부 사임 수용",
-          "tr": "claude"
-        },
-        {
-          "id": "figaro-1",
-          "title": "Macron «ne croit pas» à la victoire de Lisnard, mais… Les indiscrets du Figaro",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObjNrNGtvUlJMY19NQ1dETkVCWmRFcERZbmFxSC1jUXl2b0dtZElvU0JLNnQzT1M2dk9yNWhfOEV4cGsyT2JmQksxVnpRVk1RWVBHa1d3dXgwUDJiTC1WN3JXT2VyRHhqUGR5aDJNaTNoQlNMcnRiY0NiRUpTTmF1RlRhMUtWNG5VTjJjUmpHRVY1WGE5c3ZieHFsTVQwZTlLOXZBMHUtZWlNTzd6ZFhjMERfTWtxV1JG?oc=5",
-          "date": "2026-12-11T19:30:06.000Z",
-          "topics": [
-            "정치·선거"
-          ],
-          "titleKo": "마크롱 \"리스나르 승리 안 믿어\"…지능 불분명 발언 논란(피가로 취재)",
           "tr": "claude"
         },
         {
@@ -855,8 +857,9 @@
           "topics": [
             "정치·선거"
           ],
-          "titleKo": "해외에 있는 프랑스인 - 2027년 대통령 선거 결과",
-          "tr": "google"
+          "titleKo": "해외 거주 프랑스인 2027년 대선 결과",
+          "tr": "claude",
+          "titleKoAlt": "해외에 있는 프랑스인 - 2027년 대통령 선거 결과"
         },
         {
           "id": "figaro-7",
@@ -867,11 +870,12 @@
             "정치·선거",
             "외교·안보"
           ],
-          "titleKo": "과들루프 방문 에마뉘엘 마크롱, 안보 문제로 섬의 “매우 어려운 상황” 설명",
-          "tr": "google"
+          "titleKo": "마크롱 과들루프 방문…\"섬 치안 문제로 극도로 어려운 상황\"",
+          "tr": "claude",
+          "titleKoAlt": "과들루프 방문 에마뉘엘 마크롱, 안보 문제로 섬의 “매우 어려운 상황” 설명"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:55.423Z",
+      "fetchedAt": "2026-12-12T21:28:20.308Z",
       "status": "ok"
     },
     {
@@ -966,8 +970,9 @@
           "topics": [
             "예산·재정"
           ],
-          "titleKo": "세금: 49.3에서 지속될 수 있는 기부금 이전에 대한 새로운 수정안에는 정확히 무엇이 포함되어 있습니까?",
-          "tr": "google"
+          "titleKo": "세금 | 49.3조 통과 여부가 달린 '출자·양도' 수정안, 구체적 내용은?",
+          "tr": "claude",
+          "titleKoAlt": "세금: 49.3에서 지속될 수 있는 기부금 이전에 대한 새로운 수정안에는 정확히 무엇이 포함되어 있습니까?"
         },
         {
           "id": "echos-7",
@@ -977,11 +982,12 @@
           "topics": [
             "예산·재정"
           ],
-          "titleKo": "프랑스에서는 상속세가 정말 높나요?",
-          "tr": "google"
+          "titleKo": "프랑스 상속세, 정말 높은가?",
+          "tr": "claude",
+          "titleKoAlt": "프랑스에서는 상속세가 정말 높나요?"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:55.673Z",
+      "fetchedAt": "2026-12-12T21:28:20.619Z",
       "status": "ok"
     },
     {
@@ -1043,7 +1049,7 @@
           "id": "nyt-4",
           "title": "Supreme Court Will Review Trump’s U.S. Attorney Appointments",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZzdpY2dBZ2VaVmFWRWhmWG4zcHV0dm5IU3BNWF92TFI2N3BhRE13ejlWcVVCbzlkTnBiejRKc3VzcVJObXN2WTJlZGtqaU9sMXpQNGFtVDVabVJPUkxVaTB0QmgzQjBSc2wxWkEzQU04YTI2VWt3bjZySW5SUmd6dFFST3BPXzJnM3ZZ?oc=5",
-          "date": "2026-12-11T22:44:54.000Z",
+          "date": "2026-12-11T21:20:45.000Z",
           "topics": [
             "정치·선거"
           ],
@@ -1071,8 +1077,9 @@
           "topics": [
             "정치·선거"
           ],
-          "titleKo": "트럼프 취임 기금 약 1억 7천만 달러를 그의 도서관으로 옮겼습니다",
-          "tr": "google"
+          "titleKo": "트럼프 취임위원회 자금 약 1억 7천만 달러, 그의 도서관으로 이전",
+          "tr": "claude",
+          "titleKoAlt": "트럼프 취임 기금 약 1억 7천만 달러를 그의 도서관으로 옮겼습니다"
         },
         {
           "id": "nyt-7",
@@ -1087,7 +1094,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:55.744Z",
+      "fetchedAt": "2026-12-12T21:28:20.651Z",
       "status": "ok"
     },
     {
@@ -1176,23 +1183,24 @@
           "topics": [
             "정치·선거"
           ],
-          "titleKo": "공화당은 희석된 농업 법안을 통과시키기 위해 자신들의 푸드 스탬프 개혁을 연기했습니다.",
-          "tr": "google"
+          "titleKo": "공화당, 자체 식품 보조금(푸드스탬프) 개혁 미루고 약화된 농업법안 통과",
+          "tr": "claude",
+          "titleKoAlt": "공화당은 희석된 농업 법안을 통과시키기 위해 자신들의 푸드 스탬프 개혁을 연기했습니다."
         },
         {
           "id": "fox-7",
-          "title": "Inside Israel’s diplomatic reset: Eisenkot government looks to rebuild US ties, reshape Middle East alliances",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNV19tUm84ZTdkdVd5Y01USGhoSWtpemg5a0p3ZDhUbmNBak1xZ2k3SjFjQnJxQ3JvUXZCWm5uNTRyVUhVNFdtenYyOXVPQXd6Y1JaWllhYlJROFVzMTdfUlh4bjY4SlV4R21zVXc4eWlCcnlmOS05V2s0WXZZOW8tWm80LUpPOGpGQW1tUm85aGl4WEpqVDNVa2I1eHowcW40NjNyRGN0ZVNETVYyQnNfckZSQ09zT25QUkc2amFlc003cl9pSHhNT3B1azBzd9IB0wFBVV95cUxPOWFkUlYydlBhWjRITW05Y0RFUjUwQmxfS3RkSlJNWnhmbWhsRmNsczgxbGtJSnQyMUFNLTQ4UF9DSWNmMjhmUHQ3V3dHclI5NzRydFVOMUJzSGNsVFNXT0w1YTNjUjdHNjdPZXptYWlUMUpRaW9qRzV1UmtnR25WdUFPX0tNa1RlNHM3N2tmeGtaLWJ3VlpWcmJyblhvR3ZXcVlzZWFPTWxqUGIxV3AxcVNObExvMmwzSG1Qa25TU2pwcmp5bkNGMTJQZlNZdENHUUtN?oc=5",
-          "date": "2026-12-12T15:00:33.000Z",
+          "title": "Trump plays Santa, gives federal workers an early Christmas present with executive order",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd3FoR0pVZWYxWkJTUzZOV29ReEs1V2RFQWJQRGY0bnZKWnI3Q3M3YWRFYk1ELXZmbk5LT0ZmamtUNEc0VHM0Y0J0TS1KdGIwblRSTHYxTnBDNVBUdDVWZ1BBUFFHaE0weEdBYVVxcGYxdXJDbEZVejA5ZzBYNTJFaGhsZUVFLTkydnJ0VXZpRXVDOUd1TTF0Q05qWl9RbEpHMW1lLVVhcEt5MnhDcE53dFl30gG3AUFVX3lxTE5yc2Q0WFZpNE5nZzQwNy1wWnJwd3FoX2M2cWFaTUFpZGt2cFYwZy1UamplMjktRGJJTktjS1lVZjF5NnctOVp2Wk5GcDJxYlR0WXJicHVoQ3NxYkJXZVV5QWpvQV9QSFU0cXZQUUwwY3pPZGhTWl9UaTZwZGoyS0lpU0JsTG5VUkJPci1jblJINnBRV3FncUNTZ04yUDV3ZW9LQ3dPODZFNVM1MlpOV3BQTzJ2SzVMNA?oc=5",
+          "date": "2026-12-12T00:00:30.000Z",
           "topics": [
             "정치·선거",
-            "외교·안보"
+            "사회·생활"
           ],
-          "titleKo": "이스라엘의 외교적 재설정: 아이젠코트 정부는 미국 관계를 재건하고 중동 동맹을 재편하려고 합니다.",
-          "tr": "google"
+          "titleKo": "트럼프, 산타 역할 자처…행정명령으로 연방 공무원에 조기 크리스마스 선물",
+          "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:55.829Z",
+      "fetchedAt": "2026-12-12T21:28:20.682Z",
       "status": "ok"
     },
     {
@@ -1284,8 +1292,9 @@
           "topics": [
             "산업·시장"
           ],
-          "titleKo": "주식이 회복되면서 국채 수익률이 반등했습니다",
-          "tr": "google"
+          "titleKo": "주식 회복에 국채 금리 다시 반등",
+          "tr": "claude",
+          "titleKoAlt": "주식이 회복되면서 국채 수익률이 반등했습니다"
         },
         {
           "id": "wsj-7",
@@ -1299,7 +1308,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:55.859Z",
+      "fetchedAt": "2026-12-12T21:28:20.740Z",
       "status": "ok"
     },
     {
@@ -1378,8 +1387,9 @@
           "topics": [
             "외교·안보"
           ],
-          "titleKo": "유럽연합(EU)은 모스크바와 함께 복원을 위해 정책을 바꿔야 한다 — 러시아 외교관",
-          "tr": "google"
+          "titleKo": "러시아 외교관 \"EU, 모스크바와 관계 회복하려면 정책 바꿔야\"",
+          "tr": "claude",
+          "titleKoAlt": "유럽연합(EU)은 모스크바와 함께 복원을 위해 정책을 바꿔야 한다 — 러시아 외교관"
         },
         {
           "id": "tass-6",
@@ -1392,8 +1402,9 @@
             "외교·안보",
             "산업·시장"
           ],
-          "titleKo": "러시아군, 우크라이나 전선 뒤의 에너지 시설 공격",
-          "tr": "google"
+          "titleKo": "러시아군, 우크라이나 전선 후방의 에너지 시설 타격",
+          "tr": "claude",
+          "titleKoAlt": "러시아군, 우크라이나 전선 뒤의 에너지 시설 공격"
         },
         {
           "id": "tass-7",
@@ -1409,7 +1420,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:56.021Z",
+      "fetchedAt": "2026-12-12T21:28:20.954Z",
       "status": "ok"
     },
     {
@@ -1495,8 +1506,9 @@
             "전쟁·휴전",
             "외교·안보"
           ],
-          "titleKo": "'우리는 세 번의 폭발음을 들었고 사이렌은 나중에 울렸다': 러시아 타간로그 주민들은 16명이 사망하고 100명 이상 부상을 입은 우크라이나 공습에 대해 설명합니다.",
-          "tr": "google"
+          "titleKo": "\"폭발음 세 번 뒤에야 사이렌\" 타간로그 주민들… 16명 사망·100여 명 부상한 우크라이나 공격 증언",
+          "tr": "claude",
+          "titleKoAlt": "'우리는 세 번의 폭발음을 들었고 사이렌은 나중에 울렸다': 러시아 타간로그 주민들은 16명이 사망하고 100명 이상 부상을 입은 우크라이나 공습에 대해 설명합니다."
         },
         {
           "id": "meduza-6",
@@ -1519,11 +1531,12 @@
             "정치·선거",
             "외교·안보"
           ],
-          "titleKo": "푸틴 대통령은 11월 30일 러시아 군 소방대를 징집 대상으로 개방했습니다. 이제 상원 의원들은 이 소방대가 영토 방어에 사용되기를 원합니다.",
-          "tr": "google"
+          "titleKo": "푸틴, 11월 30일 징집병에게 군 소방부대 개방…상원의원들 \"영토 방어에 투입해야\"",
+          "tr": "claude",
+          "titleKoAlt": "푸틴 대통령은 11월 30일 러시아 군 소방대를 징집 대상으로 개방했습니다. 이제 상원 의원들은 이 소방대가 영토 방어에 사용되기를 원합니다."
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:56.060Z",
+      "fetchedAt": "2026-12-12T21:28:20.915Z",
       "status": "ok"
     },
     {
@@ -1572,7 +1585,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:56.302Z",
+      "fetchedAt": "2026-12-12T21:28:21.138Z",
       "status": "ok"
     },
     {
@@ -1691,7 +1704,7 @@
           "titleKoAlt": "푸틴 대통령은 러시아가 우크라이나 동부 도네츠크 지역을 완전히 장악할 것으로 기대한다고 밝혔습니다."
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:56.319Z",
+      "fetchedAt": "2026-12-12T21:28:21.225Z",
       "status": "ok"
     },
     {
@@ -1758,17 +1771,6 @@
         },
         {
           "id": "bbc_ru-4",
-          "title": "What Russians wanted to know from Putin at his press conference",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KckNuTWJTZFE3TG9JQ0xZcFlIbWxqX2NSS0c5NElyOW51STgtcEdkTWhyaFQ4bGh1MGVsalpwM0dNM2c2VXA1UUdzVG5Jcy1zcXJxT3p6NGo?oc=5",
-          "date": "2026-12-10T20:06:57.000Z",
-          "topics": [
-            "정치·선거"
-          ],
-          "titleKo": "러시아인들이 푸틴 기자회견에서 알고 싶었던 것들",
-          "tr": "claude"
-        },
-        {
-          "id": "bbc_ru-5",
           "title": "Ukrainian strike on Russian city of Taganrog kills 14, authorities say",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uNERCRklLdFBjNnNTdXpsVkR1VUZmSWRxYU9EU1VmeHNTbDl6RWNlUi12TlZlZFkzUjdPZ0g2elVQUXhUeDA2OXo0Uld4SlN5Q1dDWUxTaVZ4UE0?oc=5",
           "date": "2026-12-10T19:23:11.000Z",
@@ -1777,6 +1779,17 @@
             "외교·안보"
           ],
           "titleKo": "우크라이나의 타간로그 공격으로 14명 사망, 당국 발표",
+          "tr": "claude"
+        },
+        {
+          "id": "bbc_ru-5",
+          "title": "What Russians wanted to know from Putin at his press conference",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KckNuTWJTZFE3TG9JQ0xZcFlIbWxqX2NSS0c5NElyOW51STgtcEdkTWhyaFQ4bGh1MGVsalpwM0dNM2c2VXA1UUdzVG5Jcy1zcXJxT3p6NGo?oc=5",
+          "date": "2026-12-10T20:06:57.000Z",
+          "topics": [
+            "정치·선거"
+          ],
+          "titleKo": "러시아인들이 푸틴 기자회견에서 알고 싶었던 것들",
           "tr": "claude"
         },
         {
@@ -1805,7 +1818,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:56.452Z",
+      "fetchedAt": "2026-12-12T21:28:21.309Z",
       "status": "ok"
     },
     {
@@ -1818,11 +1831,23 @@
         "lang": "ko",
         "color": "#b63835"
       },
-      "items": [],
-      "fetchedAt": "2026-12-12T21:20:56.988Z",
+      "items": [
+        {
+          "id": "hani-0",
+          "title": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당화 의도",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBybzM2UVFIRF9wQ2ZOUGlDSDVPcmtSRXJZWThCc1pkbnZfaldpb0dHUklYZGVLWVNkMF9OUnpiTTB4TFhsY0lHNHk1Q2ZvaXlEdGFsSFFtdXBKV1l0SXZIRkg2UkVMbXpPU2RQMk1Tdw?oc=5",
+          "date": "2026-12-12T03:47:00.000Z",
+          "topics": [
+            "산업·시장"
+          ],
+          "titleKo": "미 무역대표부 “한국이 중국산 중간재 원산지 세탁”…표적 관세 정당화 의도",
+          "tr": "original"
+        }
+      ],
+      "fetchedAt": "2026-12-12T21:28:21.257Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       }
     },
     {
@@ -1835,11 +1860,23 @@
         "lang": "ko",
         "color": "#b63835"
       },
-      "items": [],
-      "fetchedAt": "2026-12-12T21:20:56.764Z",
+      "items": [
+        {
+          "id": "khan-4",
+          "title": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트럼프 ‘과잉생산 관세’ 정당”",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4VDhBaThwVC1tdnVyM2NFRWliS2lQZEJIdFNoTjR0eDdYbUdQeTU0U2h0TTByd25NSVNOelN5alNGODVBOWh1V3l0bzhGdmpnbFRUX05YazA1QQ?oc=5",
+          "date": "2026-12-11T12:36:00.000Z",
+          "topics": [
+            "산업·시장"
+          ],
+          "titleKo": "그리어 미 무역대표 “한국이 중국산 부품 세탁해 미국에 해 끼쳐···트럼프 ‘과잉생산 관세’ 정당”",
+          "tr": "original"
+        }
+      ],
+      "fetchedAt": "2026-12-12T21:28:21.549Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       }
     },
     {
@@ -1853,11 +1890,23 @@
         "color": "#445347",
         "economy": true
       },
-      "items": [],
-      "fetchedAt": "2026-12-12T21:20:56.741Z",
+      "items": [
+        {
+          "id": "hankyung-1",
+          "title": "美 트럼프 '과잉생산 관세'...韓 수출주도 성장까지 겨누나",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE53ODBGVU1CeUJuNXlmVFlOTHpnbnFpZDlITU9FWWNqVG1WekNKM1UxNjNqZzdIbHVDR2VQMUVRMDFZS3ZVUFNxNGxPNldJZHlWMHgwUE5wR3ZYY05VWFJiMFpSMFp1ektOel9OTA?oc=5",
+          "date": "2026-12-11T23:50:00.000Z",
+          "topics": [
+            "산업·시장"
+          ],
+          "titleKo": "美 트럼프 '과잉생산 관세'...韓 수출주도 성장까지 겨누나",
+          "tr": "original"
+        }
+      ],
+      "fetchedAt": "2026-12-12T21:28:21.616Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       }
     },
     {
@@ -1872,10 +1921,10 @@
         "economy": true
       },
       "items": [],
-      "fetchedAt": "2026-12-12T21:20:56.853Z",
+      "fetchedAt": "2026-12-12T21:28:21.655Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       }
     },
     {
@@ -1889,10 +1938,10 @@
         "color": "#17447c"
       },
       "items": [],
-      "fetchedAt": "2026-12-12T21:20:57.249Z",
+      "fetchedAt": "2026-12-12T21:28:21.699Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       }
     },
     {
@@ -1906,11 +1955,10 @@
         "color": "#17447c"
       },
       "items": [],
+      "fetchedAt": "2026-12-12T21:28:21.947Z",
       "status": "approved",
-      "error": "현재 기사를 가져오지 못했습니다.",
-      "fetchedAt": "2026-12-12T21:20:57.189Z",
       "koreaReview": {
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       }
     },
     {
@@ -1924,23 +1972,11 @@
         "color": "#e3701a",
         "titleMust": "south korea|south korean|seoul|samsung|hyundai|sk hynix"
       },
-      "items": [
-        {
-          "id": "reuters_kr-2",
-          "title": "US, South Korea agree to restart nuclear fuel, submarine talks, Yonhap reports",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeVRoUkl3Vm1ZaTlnYWlDNEZNWnp6S0FINWJKSERZRVU1SksxZEtNdWdOcThGWEhHMzIzeWE0SXdoQzFPUnFTOVB1SFlPQzdWUWxEVnc3dENmN09ERllJTll4R0kzMnFNZ0pLMnVQYmJ4cnozTFlGZnA3M1NabnFuNVNVM1FkNVN0NnZVQ2NTOFZLckpiODV4ajNxOGFvTjJKNHAxbThMb0RpSVFUc0hlcTM3NFJwMWFHSWZEcVJjeFhzaU91bFphTXgyaVhZV2xLcXc?oc=5",
-          "date": "2026-12-10T20:42:43.000Z",
-          "topics": [
-            "외교·안보"
-          ],
-          "titleKo": "한미, 원자력 연료·잠수함 협의 재개 합의 — 연합뉴스 보도",
-          "tr": "claude"
-        }
-      ],
-      "fetchedAt": "2026-12-12T21:20:57.068Z",
+      "items": [],
+      "fetchedAt": "2026-12-12T21:28:21.810Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       }
     },
     {
@@ -1955,10 +1991,10 @@
         "titleMust": "south korea|south korean|seoul|samsung|hyundai|sk hynix"
       },
       "items": [],
-      "fetchedAt": "2026-12-12T21:20:57.208Z",
+      "fetchedAt": "2026-12-12T21:28:21.855Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       }
     },
     {
@@ -1972,11 +2008,23 @@
         "color": "#3a3a3a",
         "titleMust": "韓国|韓米|韓中|韓日"
       },
-      "items": [],
-      "fetchedAt": "2026-12-12T21:20:57.294Z",
+      "items": [
+        {
+          "id": "nhk_kr-0",
+          "title": "韓国美容医療アプリ 日本の利用者約42万人分の個人情報流出 | NHKニュース | 韓国",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xRVVUYWVNOVZjSnVrZjQ5T1NFSVY2MHhwVDB2aVRPYlJJQmp3eU1GMk1MR2dEYVNiUE1ubUIzLUJzQ1lqNnAzbW9sdWxuaHhqZjRVMzZkZTIwUER6eWhj?oc=5",
+          "date": "2026-12-11T22:52:00.000Z",
+          "topics": [
+            "사회·생활"
+          ],
+          "titleKo": "한국 미용의료 앱, 일본 이용자 약 42만 명 개인정보 유출",
+          "tr": "claude"
+        }
+      ],
+      "fetchedAt": "2026-12-12T21:28:21.927Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       }
     },
     {
@@ -1991,10 +2039,10 @@
         "titleMust": "south korea|south korean|seoul|samsung|hyundai|sk hynix"
       },
       "items": [],
-      "fetchedAt": "2026-12-12T21:20:57.454Z",
+      "fetchedAt": "2026-12-12T21:28:21.988Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-12"
+        "date": "2026-12-13"
       }
     },
     {
@@ -2107,7 +2155,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:57.642Z",
+      "fetchedAt": "2026-12-12T21:28:22.259Z",
       "status": "ok"
     },
     {
@@ -2218,11 +2266,12 @@
             "정치·선거",
             "산업·시장"
           ],
-          "titleKo": "중소기업용 임금 인상 감세의 즉각 폐지 배송에 요건은 엄격히 정부·여당",
-          "tr": "google"
+          "titleKo": "중소기업 대상 임금인상 세액공제 즉시 폐지 보류…요건은 엄격히, 정부·여당",
+          "tr": "claude",
+          "titleKoAlt": "중소기업용 임금 인상 감세의 즉각 폐지 배송에 요건은 엄격히 정부·여당"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:57.648Z",
+      "fetchedAt": "2026-12-12T21:28:22.320Z",
       "status": "ok"
     },
     {
@@ -2317,8 +2366,9 @@
             "정치·선거"
           ],
           "opinion": true,
-          "titleKo": "사설 : 임시 국회 연장 수의 힘 부탁의 운영에 위험",
-          "tr": "google"
+          "titleKo": "사설 | 임시국회 연장, 다수 의석에 기댄 운영의 위험",
+          "tr": "claude",
+          "titleKoAlt": "사설 : 임시 국회 연장 수의 힘 부탁의 운영에 위험"
         },
         {
           "id": "yomiuri-7",
@@ -2332,7 +2382,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:57.742Z",
+      "fetchedAt": "2026-12-12T21:28:22.347Z",
       "status": "ok"
     },
     {
@@ -2424,8 +2474,9 @@
           "topics": [
             "사회·생활"
           ],
-          "titleKo": "내부의 불: 인도의 극심한 더위가 여성 재택 근무자를 위험에 빠뜨리는 이유",
-          "tr": "google"
+          "titleKo": "불타는 내면: 인도 극심한 더위가 여성 재택노동자에게 위협이 되는 이유",
+          "tr": "claude",
+          "titleKoAlt": "내부의 불: 인도의 극심한 더위가 여성 재택 근무자를 위험에 빠뜨리는 이유"
         },
         {
           "id": "wire-7",
@@ -2440,7 +2491,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:57.931Z",
+      "fetchedAt": "2026-12-12T21:28:22.463Z",
       "status": "ok"
     },
     {
@@ -2519,8 +2570,9 @@
           "topics": [
             "정치·선거"
           ],
-          "titleKo": "'이것은 환상적입니다!': Von Der Leyen, 다음 주 Modi 총리와 EU-인도 FTA 서명 확인",
-          "tr": "google"
+          "titleKo": "폰데어라이엔 \"환상적이다\"… 다음 주 모디와 EU-인도 FTA 서명 확인",
+          "tr": "claude",
+          "titleKoAlt": "'이것은 환상적입니다!': Von Der Leyen, 다음 주 Modi 총리와 EU-인도 FTA 서명 확인"
         },
         {
           "id": "republic-6",
@@ -2547,7 +2599,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:58.079Z",
+      "fetchedAt": "2026-12-12T21:28:22.683Z",
       "status": "ok"
     },
     {
@@ -2656,11 +2708,12 @@
           "topics": [
             "산업·시장"
           ],
-          "titleKo": "$6 Royal Stag 위스키는 모든 스카치 위스키보다 더 많이 팔립니다. 현재 인도-영국 관세 분쟁에 휘말려 있다.",
-          "tr": "google"
+          "titleKo": "6달러짜리 로열 스태그 위스키, 모든 스카치를 제치고 판매 1위…인도·영국 관세 분쟁에 휘말려",
+          "tr": "claude",
+          "titleKoAlt": "$6 Royal Stag 위스키는 모든 스카치 위스키보다 더 많이 팔립니다. 현재 인도-영국 관세 분쟁에 휘말려 있다."
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:58.157Z",
+      "fetchedAt": "2026-12-12T21:28:22.778Z",
       "status": "ok"
     },
     {
@@ -2738,8 +2791,9 @@
           "topics": [
             "정치·선거"
           ],
-          "titleKo": "교회에서 '기독교가 최고의 종교'라고 말한 신부를 처벌할 수 있는지 대법원이 검토한다",
-          "tr": "google"
+          "titleKo": "대법원, \"기독교가 최고의 종교\" 발언한 사제 처벌 여부 심리",
+          "tr": "claude",
+          "titleKoAlt": "교회에서 '기독교가 최고의 종교'라고 말한 신부를 처벌할 수 있는지 대법원이 검토한다"
         },
         {
           "id": "hindu-6",
@@ -2764,7 +2818,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:58.226Z",
+      "fetchedAt": "2026-12-12T21:28:22.849Z",
       "status": "ok"
     },
     {
@@ -2780,17 +2834,6 @@
       "items": [
         {
           "id": "jagran-0",
-          "title": "शरद पवार के 86वें जन्मदिन पर पीएम मोदी-शाह समेत कई दिग्गजों ने दी बधाई, मिलने पहुंचे गौतम अदाणी और सुनील गावस्कर",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmVnM1VwdFdZX240dWdMODMxdDM2dDd4a1o3RHg5QllQNDBzMzU3Sm9ISDlGaGFLVzBEeTVYZUJUaWl3SkIybkpjNjE0RkRNUGRrNktOZFNLY3Y5M3pfeHdHUzdXbVFtOFd4eHc0X2JELWxDQm1JQnhJMkhHNUUwVVJNYTMwUGdabkc3WDRaTG9leklmbXFYb1dLZU1yb1U0TjRwM1dCdFZEdkNnUk1jZFZFLTRlWjA?oc=5",
-          "date": "2026-12-12T16:45:00.000Z",
-          "topics": [
-            "정치·선거"
-          ],
-          "titleKo": "샤드 파와르 86번째 생일에 모디·샤 등 거물들 축하, 고탐 아다니·순일 가바스카르 방문",
-          "tr": "claude"
-        },
-        {
-          "id": "jagran-1",
           "title": "भाजपा के 16 पूर्व जिलाध्यक्ष ने यूपी BJP अध्यक्ष से की मुलाकात, बोले- हमें बिना बारूद का पटाखा समझ रहा संगठन",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONlRzVDJtNzVKTXdFQzlTeWFuSE91WndJVTR4YXB0YVV1bUpKT184M2JtVUJ5WW5iblUtaU5VcG5RR3FhOGFTSnZkSVk5QnQ2aUpPS0p4d2FLYjVVNmh1RlZMRl9mTXdnODhXNHBLLWxva29yZ1pCWmVpZnBLU0w3akQyR3cxQWxqZFF3TFA1bjB3XzRvYVdBeTkzbGhGQnVjT2hPSXA1SGc1VlkwdTE5Yk1jSnhqcDlENUR4VGdxd3lZQjR6Z1JuY3dn?oc=5",
           "date": "2026-12-12T21:15:00.000Z",
@@ -2801,14 +2844,25 @@
           "tr": "claude"
         },
         {
-          "id": "jagran-2",
-          "title": "INDW U19 vs PAKW U19: भारत-पाकिस्तान के बीच एशिया कप में महामुकाबला, उमा काशवी से फिर बेहतरीन प्रदर्शन की उम्मीद",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORDdlNWl3T1l6ckFQeTNaa1BHLWRTMDJEblZ1X0xhcFhUeG9maHI5N0had29hX2pselN2SElETFZIZmxTVDgzSVNSVVF6QnNLdUNMN292dHBuZFlZek81Z2RTakh2LVZqTHJnRi1NSnF0U2FqUktqQzMyMS1kV2haYkU5MmFGRzg3cDNMLTJaVEE4NmE4UW84V3o1NDhaVldZaFhDV2JxQ0VTLTVSbVg1YW1GU3RuTU5xRGJHd1J5RjVZM3NyYTZjN1gwRVVyamNZVEpZ?oc=5",
-          "date": "2026-12-12T14:55:00.000Z",
+          "id": "jagran-1",
+          "title": "शरद पवार के 86वें जन्मदिन पर पीएम मोदी-शाह समेत कई दिग्गजों ने दी बधाई, मिलने पहुंचे गौतम अदाणी और सुनील गावस्कर",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYmVnM1VwdFdZX240dWdMODMxdDM2dDd4a1o3RHg5QllQNDBzMzU3Sm9ISDlGaGFLVzBEeTVYZUJUaWl3SkIybkpjNjE0RkRNUGRrNktOZFNLY3Y5M3pfeHdHUzdXbVFtOFd4eHc0X2JELWxDQm1JQnhJMkhHNUUwVVJNYTMwUGdabkc3WDRaTG9leklmbXFYb1dLZU1yb1U0TjRwM1dCdFZEdkNnUk1jZFZFLTRlWjA?oc=5",
+          "date": "2026-12-12T16:45:00.000Z",
           "topics": [
-            "외교·안보"
+            "정치·선거"
           ],
-          "titleKo": "인도-파키스탄 여자 U19 아시아컵 빅매치…우마 카슈비 활약 기대",
+          "titleKo": "샤드 파와르 86번째 생일에 모디·샤 등 거물들 축하, 고탐 아다니·순일 가바스카르 방문",
+          "tr": "claude"
+        },
+        {
+          "id": "jagran-2",
+          "title": "पीएम मोदी ने ओटावा में पार्लियामेंट हिल पर कार्नी से मुलाकात की, बोले- 'हमारी सोच एक जैसी है'",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMGtUNEM3cEJIWGdvaUszQi1helRUcDJmWEk3MlFQQmU4WUhZbGpDamZscWNxcElxLXhZZV9vVTVWTHdFNEVuR1RHaGdvS2x4cVBzNk9aQmlaQnRnV2cyeFZoZWVxWExFbThkdHQ2b1lkLW95OVQ1ZXNPTHJUbUg2NmxEajRWdVpXTmloaWlYUzdMWUVwVk5YdGJzYnBzazlOMUZkV3BNZE1lN1UxMjZtc1hTWDdqbDRKQ0pzakVITk1GMVhlb0NaUnRlclk?oc=5",
+          "date": "2026-12-12T21:24:00.000Z",
+          "topics": [
+            "정치·선거"
+          ],
+          "titleKo": "모디, 오타와 의회 건물서 카니 총리와 회담… \"생각이 같다\"",
           "tr": "claude"
         },
         {
@@ -2841,8 +2895,9 @@
           "topics": [
             "정치·선거"
           ],
-          "titleKo": "IAS 장교 Abhishek Jain에게 추가 요금을 부과하는 Himachal 정부는 Paddhar에서 Hamirpur로 HAS Surjeet Singh을 보냅니다.",
-          "tr": "google"
+          "titleKo": "IAS 아비셰크 자인에 추가 직무 부여… 히마찰프라데시 정부, 수리트 싱 파다르 HAS를 함이르푸르로 전보",
+          "tr": "claude",
+          "titleKoAlt": "IAS 장교 Abhishek Jain에게 추가 요금을 부과하는 Himachal 정부는 Paddhar에서 Hamirpur로 HAS Surjeet Singh을 보냅니다."
         },
         {
           "id": "jagran-6",
@@ -2852,8 +2907,9 @@
           "topics": [
             "정치·선거"
           ],
-          "titleKo": "정부, 벵골 UCC에 대한 여론 수렴 포털 개설, 제안은 1월 14일까지 제공 가능",
-          "tr": "google"
+          "titleKo": "벵골 UCC(통일민법전) 여론 수렴 포털 개설… 1월 14일까지 의견 제출 가능",
+          "tr": "claude",
+          "titleKoAlt": "정부, 벵골 UCC에 대한 여론 수렴 포털 개설, 제안은 1월 14일까지 제공 가능"
         },
         {
           "id": "jagran-7",
@@ -2864,11 +2920,12 @@
             "정치·선거",
             "경제·물가"
           ],
-          "titleKo": "Mann 정부의 '임무 고용'은 계속됩니다: CM은 다양한 부서의 새로 임명된 641명의 청소년에게 임명장을 전달합니다.",
-          "tr": "google"
+          "titleKo": "마안 정부 '미션 로즈갈' 계속…각 부처 신규 임용 청년 641명에게 임명장 전달",
+          "tr": "claude",
+          "titleKoAlt": "Mann 정부의 '임무 고용'은 계속됩니다: CM은 다양한 부서의 새로 임명된 641명의 청소년에게 임명장을 전달합니다."
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:58.399Z",
+      "fetchedAt": "2026-12-12T21:28:22.865Z",
       "status": "ok"
     },
     {
@@ -2975,11 +3032,12 @@
           "topics": [
             "외교·안보"
           ],
-          "titleKo": "신화통신: 말레이시아 ECRL, 지역 발전과 중국-말레이시아 협력의 새 장을 열다",
-          "tr": "google"
+          "titleKo": "신화 헤드라인: 말레이시아 ECRL 개통, 지역 발전과 중국·말레이시아 협력의 새 장 열어",
+          "tr": "claude",
+          "titleKoAlt": "신화통신: 말레이시아 ECRL, 지역 발전과 중국-말레이시아 협력의 새 장을 열다"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:58.468Z",
+      "fetchedAt": "2026-12-12T21:28:23.100Z",
       "status": "ok"
     },
     {
@@ -3081,8 +3139,9 @@
             "경제·물가",
             "외교·안보"
           ],
-          "titleKo": "중국 쇼핑객들은 가격 하락에도 불구하고 지갑을 꽉 쥐고 있습니다",
-          "tr": "google"
+          "titleKo": "중국 소비자들, 물가 하락에도 지갑 단속",
+          "tr": "claude",
+          "titleKoAlt": "중국 쇼핑객들은 가격 하락에도 불구하고 지갑을 꽉 쥐고 있습니다"
         },
         {
           "id": "caixin-7",
@@ -3092,11 +3151,12 @@
           "topics": [
             "산업·시장"
           ],
-          "titleKo": "미국 대출 데이터에 대한 사이버 갈취 소송에 HSBC가 포함됨",
-          "tr": "google"
+          "titleKo": "HSBC, 미국 대출 데이터 사이버 갈취 주장에 연루",
+          "tr": "claude",
+          "titleKoAlt": "미국 대출 데이터에 대한 사이버 갈취 소송에 HSBC가 포함됨"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:58.378Z",
+      "fetchedAt": "2026-12-12T21:28:22.951Z",
       "status": "ok"
     },
     {
@@ -3207,7 +3267,7 @@
           "titleKoAlt": "독점: 미국은 중국의 무기고 확장이 안정에 대한 '진화하는 도전'을 제기한다고 경고"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:58.670Z",
+      "fetchedAt": "2026-12-12T21:28:23.320Z",
       "status": "ok"
     },
     {
@@ -3268,7 +3328,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:58.751Z",
+      "fetchedAt": "2026-12-12T21:28:23.279Z",
       "status": "ok"
     },
     {
@@ -3350,8 +3410,9 @@
           "topics": [
             "정치·선거"
           ],
-          "titleKo": "'그들은 파시스트가 아니다': 일부는 경멸 속에 독일에서 AfD의 승리를 환영한다",
-          "tr": "google"
+          "titleKo": "\"파시스트가 아니다\" 독일 AfD 승리 환영하는 목소리도… 경멸 속에서",
+          "tr": "claude",
+          "titleKoAlt": "'그들은 파시스트가 아니다': 일부는 경멸 속에 독일에서 AfD의 승리를 환영한다"
         },
         {
           "id": "aljazeera-6",
@@ -3377,7 +3438,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:58.822Z",
+      "fetchedAt": "2026-12-12T21:28:23.409Z",
       "status": "ok"
     },
     {
@@ -3406,7 +3467,7 @@
       ],
       "fetchedAt": "2026-11-21T07:11:42.278Z",
       "status": "stale",
-      "lastAttemptAt": "2026-12-12T21:20:58.657Z",
+      "lastAttemptAt": "2026-12-12T21:28:23.304Z",
       "error": "이번 수집에 실패해 마지막 성공본을 표시합니다."
     },
     {
@@ -3489,8 +3550,9 @@
             "정치·선거"
           ],
           "opinion": true,
-          "titleKo": "분석 • 아랍 사회는 아이젠코트 정부를 희망으로 환영하지만 배신을 두려워함",
-          "tr": "google"
+          "titleKo": "분석 | 아랍 사회, 아이젠코트 정부 출범을 희망 속에 환영하지만 배신을 우려",
+          "tr": "claude",
+          "titleKoAlt": "분석 • 아랍 사회는 아이젠코트 정부를 희망으로 환영하지만 배신을 두려워함"
         },
         {
           "id": "haaretz-6",
@@ -3502,8 +3564,9 @@
             "정치·선거",
             "외교·안보"
           ],
-          "titleKo": "FM Lapid는 이집트가 이스라엘에게 가자 계획 이행을 촉구하면서 아랍 장관들과 대화합니다.",
-          "tr": "google"
+          "titleKo": "라피드 이스라엘 외무장관, 아랍 장관들과 통화…이집트 \"가자 계획 이행하라\" 촉구",
+          "tr": "claude",
+          "titleKoAlt": "FM Lapid는 이집트가 이스라엘에게 가자 계획 이행을 촉구하면서 아랍 장관들과 대화합니다."
         },
         {
           "id": "haaretz-7",
@@ -3514,11 +3577,12 @@
             "정치·선거",
             "외교·안보"
           ],
-          "titleKo": "보고서: 트럼프는 이스라엘과의 정상화를 위해 사우디 핵 협상을 조건으로 삼을 것",
-          "tr": "google"
+          "titleKo": "보도: 트럼프, 사우디 핵협정을 이스라엘과의 관계 정상화 조건으로 내걸 방침",
+          "tr": "claude",
+          "titleKoAlt": "보고서: 트럼프는 이스라엘과의 정상화를 위해 사우디 핵 협상을 조건으로 삼을 것"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:59.051Z",
+      "fetchedAt": "2026-12-12T21:28:23.634Z",
       "status": "ok"
     },
     {
@@ -3614,45 +3678,47 @@
             "에너지·원유",
             "산업·시장"
           ],
-          "titleKo": "석유는 사우디 산업 생산을 7개월 만에 감소세로 회복시켰습니다.",
-          "tr": "google"
+          "titleKo": "유가 상승에 사우디 산업생산, 7개월 만에 증가세 전환",
+          "tr": "claude",
+          "titleKoAlt": "석유는 사우디 산업 생산을 7개월 만에 감소세로 회복시켰습니다."
         },
         {
           "id": "asharq-7",
-          "title": "من رفوف المكتبات إلى صناعة الصفقات.. الرياض تراهن على اقتصاد الكتاب",
-          "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxQdTI5ZUREWHVLd0JhWDZtRkR0U3FxSU5IVDd3OHN5eXFHWXJETHJpaG5KbGtQNUZVamxoSkd0aGFlWHk5YW1WX0VDaGEzUTRNVXhsSk5YRTlYVldycllja3VmbVhkQWtFX0w4b2hCZXptekZsTlNubEExckJCZE5LblZnWEFrLXlGSXJhNUp2dlpZSnRxc3ZCdWdfbGUwUFA5TVhyVVEza0dxWU0yc29TLUc1VHRhQTlYaGR6d2I2R2c4U09hQmNlaW5LbDdISWZWSG1mMUpRY0U1YWFkNzV3MFpZbzhBeGUtdWR6QzI0VGJVRGt6M2dLTV84VE1Xb01XellFclpwcGRPNG5PeWtEZ01WVllHZV81a0swOEtQVEVJck1wckJXUWpBaTVCSkhXdzNhd3padVZZdG5ycUp5S3Rzc2RRWGdsZ2FGTjBnVTcxVGtfVnR5OGpLdFpydlVzd3plWHJTR2pXcGpyODFuZHVwTjRRVGkyWnVzaE5TZUoxWWdNbE53bUw5SzZtQW9MelluNGQ2MUZsdXZPY3pjY01tNmlHZzlPNU5NMVBvRlBxU0FUdkdfWGJSaWNISUYxUmhhLU1GMXdSTG5feFdaZ0tBd3JaR2ZpcXNQSDJqUzRDbEtid0JRMWEwSQ?oc=5",
-          "date": "2026-12-10T11:58:58.000Z",
+          "title": "مرصد هرمز | صادرات نفط الخليج تتعافى رغم اضطرابات الملاحة",
+          "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQZS1ITlNuNzZhbC1HYVJhTkFVVEI5M3d3bV9Kd2RMRjZRejQyQVJ6ZHBPVjE0bThXX1JmUzI1Z0ctcVhvdVpFSEJtYnNEXzhGMEoxN295SjUwaU5Mc3VVeXNXRFY5RHRWNllBY2J5RnBybVc5OGpRWTBSSUJ2VXFncWotNFQ4cVFkUmpwTkNNZ0draUNySEhhUHhOVGNhSjJjVXI5OVFSWnA5THRHRlFfNmptWk0zNm9jUm1CdHptckllVi1IU2JYMGE5dEZDUVBiVXY1bWh0dnZZa3JyWWdxMTE0akMydXo0cGpyeUtEdXpTMGhmdlYtRVQtYTYzRDVBTFBKaHVQdDMyT21YNy1pWV9qUVRiS0o2TmpaWXdiSUUwTkJKeklkLUU5NmFiYnc?oc=5",
+          "date": "2026-12-10T07:38:06.000Z",
           "topics": [
-            "경제·물가"
+            "에너지·원유",
+            "산업·시장"
           ],
-          "titleKo": "도서관 서가부터 거래까지… 리야드는 도서경제에 베팅하고 있다",
-          "tr": "google"
+          "titleKo": "호르무즈 감시기관 \"걸프 원유 수출 회복세… 항해 차질에도\"",
+          "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-12T21:20:59.027Z",
+      "fetchedAt": "2026-12-12T21:28:23.684Z",
       "status": "ok"
     }
   ],
   "collector": {
-    "successful": 41,
+    "successful": 42,
     "total": 43,
-    "translated": 249,
-    "byClaude": 212,
+    "translated": 252,
+    "byClaude": 245,
     "claude": {
       "run": {
-        "titles": 59,
-        "usd": 0.0022956,
-        "rejected": 1,
+        "titles": 34,
+        "usd": 0.0015068,
+        "rejected": 4,
         "stopped": null
       },
       "month": "2026-12",
-      "monthUsd": 0.0896,
+      "monthUsd": 0.0911,
       "limitUsd": 2
     },
     "korea": {
-      "date": "2026-12-12",
-      "approved": 1,
-      "candidates": 53
+      "date": "2026-12-13",
+      "approved": 4,
+      "candidates": 61
     }
   }
 }
