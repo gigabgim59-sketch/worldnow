@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T21:20:59.800Z",
+  "generatedAt": "2026-12-19T21:26:03.527Z",
   "feeds": [
     {
       "source": {
@@ -108,7 +108,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:48.076Z",
+      "fetchedAt": "2026-12-19T21:25:57.886Z",
       "status": "ok"
     },
     {
@@ -146,6 +146,17 @@
         },
         {
           "id": "telegraph-2",
+          "title": "F-16 shoots down Russian drones after attack on cargo ships in Nato waters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNWJIUllRV3lKM19YMjVGa1Ixc2lPZDdLUFBrR3lSNjRFMEJUZXcydzFRRlBWZXUyRVZLOHFxeHBIM1hNSnpDd013Z0haNWYta3VLS05fclp0VXNybkRTWENPODlYeDZlMDdaSlNhYUVPMEpIbVRvRGhEYk5yYTVGVm1Xdmp0YU9ySUR1ZWI1c0wtSkdPbTNScDFXLWo2eC1aamtiY3YtSEhxSGpEaS1F?oc=5",
+          "date": "2026-12-19T16:02:00.000Z",
+          "topics": [
+            "외교·안보"
+          ],
+          "titleKo": "F-16, 나토 해역 화물선 공격한 러시아 드론 격추",
+          "tr": "claude"
+        },
+        {
+          "id": "telegraph-3",
           "title": "China’s navy ‘now outguns US and Japan in Asia’",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTWZSV09JX2FxcTlUUUJnV29BR1Q5SFNEaGpaQnBCcmdNRTZ3ek0wOG9FZXZoWkl6Snhaa2dMbDlibVhvSjNKZ0NsQXBDZl9fcm9wV0J1UG5zV1o2QWowcGZXR1U2MkJianlhYm5TT3V2ZmJFdFd4T2NoSXlQWU9wSEp2R1Bka2Z1ajVwdkRicUdGT25TUDBpU0JHRQ?oc=5",
           "date": "2026-12-18T18:14:00.000Z",
@@ -156,7 +167,7 @@
           "tr": "claude"
         },
         {
-          "id": "telegraph-3",
+          "id": "telegraph-4",
           "title": "Schoolchildren riot at Bluewater shopping centre on last day of term",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdVFmb181R19XcHRMV3pyeWh0elJNVDVVVVVodnZvRmVySnZSWE5ad1VrYUZWcGdISXdicVUwYUxybktyMFRmRXV5eUZXUlY2QzFKT0xTcldMY0szV2k2MHBUaEQzMUlmUnV6S2ljWjVhMmVCanlLMzZYVmdrelN4NTJMRS1fdHhrNDRRbE10OXhTbXpHLVpXX21aRllzNXh2MmZ4WGstRQ?oc=5",
           "date": "2026-12-18T20:44:00.000Z",
@@ -167,7 +178,7 @@
           "tr": "claude"
         },
         {
-          "id": "telegraph-4",
+          "id": "telegraph-5",
           "title": "Energy grid workers accessed critical systems from India, Tory peer claims",
           "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZC1PUzlSc2FMMkhscHJ4MzFOXzNUR3FoakxRU1pmZzdWeldHWHZjaUdRWWQzR29aSk1NdTNDMzFNTWJBWjJsOUNrSFlIWFdOQmtHeVlvOTA5eGNRcHdldlJ4aU5aMEVaSFRoYXh1QXlIZGJmX3h4cEpmQVF2TjNxUDlVZ2FaTmI2eTRoV09kVFZRYkRmd3Z4bkZlbjNta0JaX3FQQkVMSWM?oc=5",
           "date": "2026-12-19T09:00:00.000Z",
@@ -181,7 +192,7 @@
           "tr": "claude"
         },
         {
-          "id": "telegraph-5",
+          "id": "telegraph-6",
           "title": "Putin begins fortifying Kaliningrad",
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYjNTVDFJSlJDM0V6MTU2VXRjQkQ0cEFGYldidGpfUXpBNm92QUR1V2g3NlFuUDZOcjVjSTNFSHp6UXVGLXBuMUpNNXR3UnZlLVdCZzI4YlE5RzlxLUp3UHdkYzZRM3BYOS1QMVl2OGJCQlVGNGVvaWxpczFQbGU2dDF2RDZ6dTdfSE1iTktINA?oc=5",
           "date": "2026-12-19T05:00:00.000Z",
@@ -192,7 +203,7 @@
           "tr": "claude"
         },
         {
-          "id": "telegraph-6",
+          "id": "telegraph-7",
           "title": "Foreign nationals behind one in six sex crime convictions",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1dmV2VqUzU4UHFsa0tDazg1anF2OWVxeUlCeUtSZG5iNUJRbEx2LW1Hc1IwcGdVTkUzVENTN1RBNnpoNnQ0Tmtva0FqUy00R2ZmQnZaeXQ5SERlMDVtZDFlRWx0MF8xMFUwYnd3QmFCcGFYQ2Q1UGhTQW1yVHc3aVpXRWYxNXZtMkVwdXZuN0hjS255LVUtQlNQYTh2NE5G?oc=5",
           "date": "2026-12-18T13:19:00.000Z",
@@ -201,20 +212,9 @@
           ],
           "titleKo": "외국인 출신이 성범죄 유죄 판결의 6분의 1 차지",
           "tr": "claude"
-        },
-        {
-          "id": "telegraph-7",
-          "title": "F-16 shoots down Russian drones after attack on cargo ships in Nato waters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNWJIUllRV3lKM19YMjVGa1Ixc2lPZDdLUFBrR3lSNjRFMEJUZXcydzFRRlBWZXUyRVZLOHFxeHBIM1hNSnpDd013Z0haNWYta3VLS05fclp0VXNybkRTWENPODlYeDZlMDdaSlNhYUVPMEpIbVRvRGhEYk5yYTVGVm1Xdmp0YU9ySUR1ZWI1c0wtSkdPbTNScDFXLWo2eC1aamtiY3YtSEhxSGpEaS1F?oc=5",
-          "date": "2026-12-19T16:02:00.000Z",
-          "topics": [
-            "외교·안보"
-          ],
-          "titleKo": "F-16, 나토 해역 화물선 공격한 러시아 드론 격추",
-          "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:48.050Z",
+      "fetchedAt": "2026-12-19T21:25:57.873Z",
       "status": "ok"
     },
     {
@@ -324,7 +324,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:48.062Z",
+      "fetchedAt": "2026-12-19T21:25:57.863Z",
       "status": "ok"
     },
     {
@@ -429,7 +429,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:48.083Z",
+      "fetchedAt": "2026-12-19T21:25:57.894Z",
       "status": "ok"
     },
     {
@@ -536,7 +536,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:48.503Z",
+      "fetchedAt": "2026-12-19T21:25:58.404Z",
       "status": "ok"
     },
     {
@@ -639,7 +639,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:48.490Z",
+      "fetchedAt": "2026-12-19T21:25:58.315Z",
       "status": "ok"
     },
     {
@@ -746,7 +746,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:48.475Z",
+      "fetchedAt": "2026-12-19T21:25:58.289Z",
       "status": "ok"
     },
     {
@@ -850,7 +850,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:48.584Z",
+      "fetchedAt": "2026-12-19T21:25:58.491Z",
       "status": "ok"
     },
     {
@@ -959,7 +959,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:48.936Z",
+      "fetchedAt": "2026-12-19T21:25:58.774Z",
       "status": "ok"
     },
     {
@@ -977,7 +977,7 @@
           "id": "nyt-0",
           "title": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
-          "date": "2026-12-19T17:12:11.000Z",
+          "date": "2026-12-19T20:04:12.000Z",
           "topics": [
             "외교·안보"
           ],
@@ -1065,7 +1065,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:48.929Z",
+      "fetchedAt": "2026-12-19T21:25:58.817Z",
       "status": "ok"
     },
     {
@@ -1176,7 +1176,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:49.026Z",
+      "fetchedAt": "2026-12-19T21:25:58.902Z",
       "status": "ok"
     },
     {
@@ -1292,7 +1292,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:49.033Z",
+      "fetchedAt": "2026-12-19T21:25:58.957Z",
       "status": "ok"
     },
     {
@@ -1399,7 +1399,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:49.291Z",
+      "fetchedAt": "2026-12-19T21:25:59.111Z",
       "status": "ok"
     },
     {
@@ -1512,7 +1512,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:49.206Z",
+      "fetchedAt": "2026-12-19T21:25:59.158Z",
       "status": "ok"
     },
     {
@@ -1583,7 +1583,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:49.555Z",
+      "fetchedAt": "2026-12-19T21:25:59.418Z",
       "status": "ok"
     },
     {
@@ -1607,8 +1607,8 @@
             "전쟁·휴전",
             "정치·선거"
           ],
-          "tr": "claude",
-          "titleKo": "루마니아 대통령 \"흑해 선박 드론 공격 배후는 러시아\""
+          "titleKo": "루마니아 대통령 \"흑해 선박 드론 공격 배후는 러시아\"",
+          "tr": "claude"
         },
         {
           "id": "reuters_ru-1",
@@ -1620,8 +1620,8 @@
             "정치·선거",
             "외교·안보"
           ],
-          "tr": "claude",
-          "titleKo": "푸틴이 정복 전쟁을 칭송한 차르를 미화한 러시아 국책 블록버스터 논란"
+          "titleKo": "푸틴이 정복 전쟁을 칭송한 차르를 미화한 러시아 국책 블록버스터 논란",
+          "tr": "claude"
         },
         {
           "id": "reuters_ru-2",
@@ -1632,8 +1632,8 @@
             "전쟁·휴전",
             "외교·안보"
           ],
-          "tr": "claude",
-          "titleKo": "러시아, 흑해 긴장 고조의 책임을 우크라이나에 전가"
+          "titleKo": "러시아, 흑해 긴장 고조의 책임을 우크라이나에 전가",
+          "tr": "claude"
         },
         {
           "id": "reuters_ru-3",
@@ -1644,8 +1644,8 @@
             "정치·선거",
             "외교·안보"
           ],
-          "tr": "claude",
-          "titleKo": "튀르키예 \"러시아제 S-400 미사일 처분하고 싶다\" 국방장관 발언"
+          "titleKo": "튀르키예 \"러시아제 S-400 미사일 처분하고 싶다\" 국방장관 발언",
+          "tr": "claude"
         },
         {
           "id": "reuters_ru-4",
@@ -1656,8 +1656,8 @@
             "전쟁·휴전",
             "외교·안보"
           ],
-          "tr": "claude",
-          "titleKo": "\"일자리 제안이었지 전쟁이 아니었다\": 동남아 청년들, 러시아 전쟁에 속아 참전"
+          "titleKo": "\"일자리 제안이었지 전쟁이 아니었다\": 동남아 청년들, 러시아 전쟁에 속아 참전",
+          "tr": "claude"
         },
         {
           "id": "reuters_ru-5",
@@ -1670,25 +1670,11 @@
             "외교·안보",
             "산업·시장"
           ],
-          "tr": "claude",
-          "titleKo": "우크라이나, 러시아 남부 정유시설 타격…드론 공격으로 3명 부상"
+          "titleKo": "우크라이나, 러시아 남부 정유시설 타격…드론 공격으로 3명 부상",
+          "tr": "claude"
         },
         {
           "id": "reuters_ru-6",
-          "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
-          "date": "2026-12-18T07:13:00.000Z",
-          "topics": [
-            "전쟁·휴전",
-            "외교·안보",
-            "사회·생활"
-          ],
-          "titleKo": "우크라이나, 미국 중재 휴일 휴전 일주일 앞두고 크림대교 공격",
-          "tr": "claude",
-          "titleKoAlt": "우크라이나, 미국과 휴전일 일주일 앞두고 크림대교 공격"
-        },
-        {
-          "id": "reuters_ru-7",
           "title": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5",
           "date": "2026-12-17T11:13:00.000Z",
@@ -1696,14 +1682,24 @@
             "정치·선거",
             "외교·안보"
           ],
-          "tr": "claude",
-          "titleKo": "단독: 트럼프 특사 위트코프, 러시아 내 미국인 부당 구금 지정 지연 — 소식통"
+          "titleKo": "단독: 트럼프 특사 위트코프, 러시아 내 미국인 부당 구금 지정 지연 — 소식통",
+          "tr": "claude"
+        },
+        {
+          "id": "reuters_ru-7",
+          "title": "EXCLUSIVE: Russian oil refining remains at post-Soviet lows, sources say",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZFBDZHBKLUtoZGZNX0N1aXZkZFNnemFQbW1pVGlFcVBBMUNTWXl4a1RVN3hsTUtPanRQZ1F2SzBwbi10ZmJ1TWs0U1R0QVhZRmNhYlZ5M1M3N2JWSDdtUkpMaGtaUDFUbTB2dDlxZ0hLQzNoT3h1MmptX2dpbzVvRDlEaF9tTTNmQmgzbFY3LWdGaFVjTkZCbEVKdkowa09mUG1iUGtVaGIyZGRzR1E?oc=5",
+          "date": "2026-12-17T17:53:17.000Z",
+          "topics": [
+            "에너지·원유",
+            "산업·시장"
+          ],
+          "titleKo": "단독: 러시아 정유 생산, 소련 붕괴 이후 최저 수준 유지 – 소식통",
+          "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T18:29:13.118Z",
-      "status": "stale",
-      "lastAttemptAt": "2026-12-19T21:20:49.397Z",
-      "error": "이번 수집에 실패해 마지막 성공본을 표시합니다."
+      "fetchedAt": "2026-12-19T21:25:59.421Z",
+      "status": "ok"
     },
     {
       "source": {
@@ -1778,7 +1774,7 @@
           "titleKoAlt": "토니 블레어 총리는 블라디미르 푸틴과의 관계 구축을 열망했다고 기록 보관소는 밝혔습니다."
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:49.659Z",
+      "fetchedAt": "2026-12-19T21:25:59.548Z",
       "status": "ok"
     },
     {
@@ -1793,32 +1789,24 @@
       },
       "items": [
         {
-          "id": "hani-6",
-          "title": "한·미 국방 ‘전작권’ 원론적 합의…내일 정상회담서 돌파구 찾을까",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81OTZVMnVlX1RmVFVsNW9hQWJkY1c4bDNCMmdPRTRDOHdpVEV2SnZWR3ZyNzVtcGRCX3dXZWJkam5sMjVmR18yOVduNlVIZUlTS3dUUEV5QTloaHJrMnh2U0tZRmYwYWxI?oc=5",
-          "date": "2026-12-17T18:10:00.000Z",
+          "id": "hani-1",
+          "title": "트럼프, ‘무역적자’ 제기에…이 대통령 ‘에너지 구매·반도체 투자’",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5xcFFNaVlSZW9SNEhXZGJIT2F4Z3Z4cEM2ZG90c2JUcHZtTWwtQ1lkN0VOWEN4OTRENFlrcXRmTy1NU1VkWWJTdzNqWW9FVExmT0VpVkJrXy1Zd000bTRIcHZKRm5tMWN4c0Z3?oc=5",
+          "date": "2026-12-19T07:52:00.000Z",
           "topics": [
-            "외교·안보"
+            "AI·반도체",
+            "에너지·원유",
+            "정치·선거",
+            "산업·시장"
           ],
-          "titleKo": "한·미 국방 ‘전작권’ 원론적 합의…내일 정상회담서 돌파구 찾을까",
-          "tr": "original"
-        },
-        {
-          "id": "hani-4",
-          "title": "미 의회, 국방수권법 연내 처리 난망…주한미군·전작권 조항도 불확실",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VTDhIbWkyZ2NZR1p3c3FmM0NfR2dOUzNMNWpzc0FvNnNzTm5KcURQYkxwdnZKTXBnUU01LTZ3LUZBR0JhcW44bzhyWVU0TkdvUHpWZVdSR3JWbmVIVzF5UzNuQmR4clhiakQ3Q2ptdw?oc=5",
-          "date": "2026-12-16T22:07:00.000Z",
-          "topics": [
-            "외교·안보"
-          ],
-          "titleKo": "미 의회, 국방수권법 연내 처리 난망…주한미군·전작권 조항도 불확실",
+          "titleKo": "트럼프, ‘무역적자’ 제기에…이 대통령 ‘에너지 구매·반도체 투자’",
           "tr": "original"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:49.674Z",
+      "fetchedAt": "2026-12-19T21:25:59.531Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-18"
+        "date": "2026-12-20"
       }
     },
     {
@@ -1833,22 +1821,21 @@
       },
       "items": [
         {
-          "id": "khan-1",
-          "title": "이 대통령, 임웅순 외교장관 임명안 초고속 재가···“한·미 정상회담 참석 위해”",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fVFg5Qy1LLUkzSXpFX3JyM3lKTE5aczBZaUkzRHlPcFYzelBmc3M2VlZqcVBYOVE4aUt4Rmh6NzZ6T1VGTFNVVnNodnphRzZxWnU1NW0xcllKd9IBX0FVX3lxTFBmNEZLSWNFVXcyT0hhWTA0M3d4aVVqb0Q4TkxwSS1QYXQ5OXZ1Z0ZtbHBRWW9CNG1ObXB1YWpNZG5lZHZwWlZXTHVZM0JhQkRhM0lEMzh0eU5Kc2tvNldv?oc=5",
-          "date": "2026-12-16T22:00:00.000Z",
+          "id": "khan-5",
+          "title": "전작권 전환 논의할 정상회담에 미 국방부 장관은 불참···청구서 먼저 내민 트럼프",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2VEZNOW1YQ28yM3F6SWIxOG5SaVlnZjQ3X2E2MmpUakI5NkU0MU5ySERNWDktb0tyYlplaWctN2tFNWFrWElBakVUbUtoc1c0dE9WU3FBaklkUdIBX0FVX3lxTE9ldTV0QjE0QVdUR3k3RmFCUjZHMXhpRzV6eURldS1NcnJfRDgycHdkTWZlUXdmRTRTTnFpVk5RY3Q4Y25LbUFqZlhtU19MRGxlMldkMkhXVGV6eDVnUlUw?oc=5",
+          "date": "2026-12-19T01:07:00.000Z",
           "topics": [
-            "정치·선거",
             "외교·안보"
           ],
-          "titleKo": "이 대통령, 임웅순 외교장관 임명안 초고속 재가···“한·미 정상회담 참석 위해”",
+          "titleKo": "전작권 전환 논의할 정상회담에 미 국방부 장관은 불참···청구서 먼저 내민 트럼프",
           "tr": "original"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:49.861Z",
+      "fetchedAt": "2026-12-19T21:25:59.898Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-18"
+        "date": "2026-12-20"
       }
     },
     {
@@ -1862,35 +1849,11 @@
         "color": "#445347",
         "economy": true
       },
-      "items": [
-        {
-          "id": "hankyung-0",
-          "title": "韓·페루, FTA 현대화 추진…\"FA-50 전투기 수출 발판\"",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13bjhiZTcxSUZad1Y2SFh6aWt3UWc0V3F5TG96dHV0bF91NlhueFlKcjl1OWlZRURwNXZkdlZEMlRQZTk4TWx4cUMwZjhKTGpveENuZ1kzb3NYdw?oc=5",
-          "date": "2026-12-17T19:30:01.000Z",
-          "topics": [
-            "산업·시장"
-          ],
-          "titleKo": "韓·페루, FTA 현대화 추진…\"FA-50 전투기 수출 발판\"",
-          "tr": "original"
-        },
-        {
-          "id": "hankyung-3",
-          "title": "李대통령, 페루 리마 도착…K잠수함 수출 물꼬 틀까",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50TFFxc2NBVkwxbHVNU3RyWkpTdEQzcllHVThveVRUNDE1bmxTaTQxU2hVQmdfUUdpbDZOeWFNekVtSXRkeDJRMVJIVkhVbF84RXVTc1ZkWU5TQQ?oc=5",
-          "date": "2026-12-16T21:19:58.000Z",
-          "topics": [
-            "정치·선거",
-            "산업·시장"
-          ],
-          "titleKo": "李대통령, 페루 리마 도착…K잠수함 수출 물꼬 틀까",
-          "tr": "original"
-        }
-      ],
-      "fetchedAt": "2026-12-19T21:20:50.040Z",
+      "items": [],
+      "fetchedAt": "2026-12-19T21:25:59.870Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-18"
+        "date": "2026-12-20"
       }
     },
     {
@@ -1906,22 +1869,34 @@
       },
       "items": [
         {
-          "id": "mk-5",
-          "title": "삼성, 한미회담 맞춰 180조 쏜다…美 파운드리공장 3곳 추가건설",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE05SW9FUHZiSHd4d1pUaXVtNEg3STU3a1FEd0FMQ0p1ZmhzUWllR3ZIZDNTM2VYLXpocTdrM2x5VzIwLXpyaWc?oc=5",
-          "date": "2026-12-17T10:16:38.000Z",
+          "id": "mk-0",
+          "title": "마러라고서 숙제 받은 李대통령…트럼프, 반도체發 무역적자 해소 요구",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SbGd3eFgyblFSYXdwYmh6LWJQcm9rNVlCREF5Sk1xZnQtNVZjVnhieGtHaF8wZlJLMzFHSFNTRE9LNDZRakxKOVhzQ3hYUHJkWFh2T3R3?oc=5",
+          "date": "2026-12-19T18:10:24.000Z",
           "topics": [
-            "외교·안보",
+            "AI·반도체",
+            "정치·선거",
             "산업·시장"
           ],
-          "titleKo": "삼성, 한미회담 맞춰 180조 쏜다…美 파운드리공장 3곳 추가건설",
+          "titleKo": "마러라고서 숙제 받은 李대통령…트럼프, 반도체發 무역적자 해소 요구",
+          "tr": "original"
+        },
+        {
+          "id": "mk-5",
+          "title": "트럼프가 콕집은 대미 무역흑자…관세·대미투자에 영향 미치나",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByYnE5MTFJSGFFWHhzM3FoSE5tZE5tZFo1UHlEa1hwc3RGbVhRNS10MmxPRFR4MkN1ZGVQT2lqdkhFQi1HZkR4X0tBY0IwNmU0dnc?oc=5",
+          "date": "2026-12-19T00:43:37.000Z",
+          "topics": [
+            "산업·시장"
+          ],
+          "titleKo": "트럼프가 콕집은 대미 무역흑자…관세·대미투자에 영향 미치나",
           "tr": "original"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:50.103Z",
+      "fetchedAt": "2026-12-19T21:25:59.996Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-18"
+        "date": "2026-12-20"
       }
     },
     {
@@ -1936,33 +1911,21 @@
       },
       "items": [
         {
-          "id": "chosun-5",
-          "title": "韓·페루 정상회담 \"방산·조선·자원 협력\"",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTFuVGRpc3lwRzVTQ2ZzN3ZFMDQ1cjJ0RXE1ZFZEbmk3a2JqNU5iY0VVNHgyajgyVy1uY2FNUmxwMVk5bGNUM1hNQ2JFNnUzY3NVaDdwbG05U0hUZkJndXNLVVRicHowUWw4YWVoZnMtR1BpR3FhUDQ3QXphRkJ5djlLTUZiN2pRTUpoWEJtWi0?oc=5",
-          "date": "2026-12-17T18:52:00.000Z",
+          "id": "chosun-3",
+          "title": "미군 철수 거론한 트럼프...20년 전 미·중·북 비밀 외교 재연되나",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeVZSS0lrZHVKY0t0cElIdkNZcWJnXzdhVFZSTFZPU1pmeUhfLWJiVGhzQWV4elROZmk3amtHUjVDV1BsNFg3NnNUOFRTQnNqZnZoang3TXYxdTF0Q19lRDV5ZFE2alFsRVlzbnJKVE5UdkJ5OVNCdWdnTzNVVlVyQVBoYW84Y0JQbmxXWktINGFhdw?oc=5",
+          "date": "2026-12-19T20:52:00.000Z",
           "topics": [
             "외교·안보"
           ],
-          "titleKo": "韓·페루 정상회담 \"방산·조선·자원 협력\"",
-          "tr": "original"
-        },
-        {
-          "id": "chosun-0",
-          "title": "李대통령, 임웅순 외교장관 임명안 재가... 靑 \"한미 정상회담 대비\"",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbk4yWmF3NlBfN1JMS2toZ1dlZ0VBeTIwSElRcWxCZzdxbE1ESnhkRmtsbndPRGN6UVZjSnh1MGhvSUZvSXBSZXJ2V2lwZlE1ZzBNVnlmT0xTYzNBZ1kzbDFnc3R5TzNEVzFJVVRuUjRla2VMaHlGakNzWlRZMkwxLUNNQngzYk1xMHotSW1Zek4?oc=5",
-          "date": "2026-12-17T04:07:26.000Z",
-          "topics": [
-            "정치·선거",
-            "외교·안보"
-          ],
-          "titleKo": "李대통령, 임웅순 외교장관 임명안 재가... 靑 \"한미 정상회담 대비\"",
+          "titleKo": "미군 철수 거론한 트럼프...20년 전 미·중·북 비밀 외교 재연되나",
           "tr": "original"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:50.132Z",
+      "fetchedAt": "2026-12-19T21:25:59.992Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-18"
+        "date": "2026-12-20"
       }
     },
     {
@@ -1977,32 +1940,32 @@
       },
       "items": [
         {
-          "id": "joongang-6",
-          "title": "李대통령, 페루 대통령과 정상회담…“K 방산 기여 기대”",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44c1FkcUFoUVFvTG4xZktBQUFSV3hGMU1aUWw1MWdaS0xPZXdTYUdXOGQzc1NVQnh2eWFkNk45NkZENmhUM3UzUXJETDFEQnRUMlVlRzJR?oc=5",
-          "date": "2026-12-17T16:30:55.000Z",
+          "id": "joongang-3",
+          "title": "트럼프 ‘청구서’ 비싸졌다…안보협상 재개에 맞물린 새 변수",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5ZFpsRVpVSHdacC01ZzN0NlJ5ZC1MY2tRUlVxYWU0S0NzSVpGcTVlZW1WeHhjNjZ0VHhxbWRSTkFvRjNuSGtPRmVkQzF3LXMtZ1V2YUZR?oc=5",
+          "date": "2026-12-19T07:09:45.000Z",
           "topics": [
-            "정치·선거",
             "외교·안보"
           ],
-          "titleKo": "李대통령, 페루 대통령과 정상회담…“K 방산 기여 기대”",
+          "titleKo": "트럼프 ‘청구서’ 비싸졌다…안보협상 재개에 맞물린 새 변수",
           "tr": "original"
         },
         {
-          "title": "한미 국방 “전작권 전환연도 논의 진전 포함 내년초 SCM 기대”",
-          "titleKo": "한·미 국방 “전작권 전환연도 논의 포함 내년초 발표 기대”",
-          "tr": "original",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LOWx2RlNrZERWYUoyWVh6OEJ1Z0V1WFBWT0FNLXlVQzhuMEhWdzVJcGd5RElpRkpjMlpCdjNaNEVJVlg0bG9QRkZieGZfM0RJSGhaeUxR?oc=5",
-          "date": "2026-12-16T15:08:58.000Z",
+          "id": "joongang-7",
+          "title": "한미, 내년 초 핵잠수함 도입·핵연료 재처리 실무 협의 재개",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1aS3h2dnpDUXZnb3hTZ3l0UFl5MGtmbDZKX3FpVm11dDh4YnE4RUxINUVWSEVkLXBNRnNrOHVmYk5sLTZsLXFzZUlCVmQ1b3YtTnlwVHZ3?oc=5",
+          "date": "2026-12-19T06:43:55.000Z",
           "topics": [
             "외교·안보"
-          ]
+          ],
+          "titleKo": "한미, 내년 초 핵잠수함 도입·핵연료 재처리 실무 협의 재개",
+          "tr": "original"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:50.355Z",
+      "fetchedAt": "2026-12-19T21:26:00.360Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-18"
+        "date": "2026-12-20"
       }
     },
     {
@@ -2018,32 +1981,23 @@
       },
       "items": [
         {
-          "id": "reuters_kr-2",
-          "title": "South Korea, US eye 2027 announcement of target year for wartime command transfer",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQeU1neWxfVkdacWxEbjlDekxQOW45a0J3OGVoYVpfZU1ISzJGdEhwSk9ETmhjYndTWktDd0JWZS1HNWd2cUg3RTU5ek9HUnpMT2hVTFhkZl9ZUmlpbXpPNDdqdlNfMTBOclA2cnZlbUIyenh6aXJ1cUxBYWRWUFgyU2tudHdQbzVPLU5TSEd5NU5sMldlcFJrSFNnLTR6N0FQNnZBZVEtdmwxMU5pNTNkLWg0ZjBSaEZ4Wjh6dFhWcHA4VUJxWnMw?oc=5",
-          "date": "2026-12-16T22:33:00.000Z",
+          "id": "reuters_kr-0",
+          "title": "Trump presses South Korea on trade gap, troop costs at summit",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
+          "date": "2026-12-19T05:28:19.000Z",
           "topics": [
-            "전쟁·휴전"
+            "정치·선거",
+            "외교·안보",
+            "산업·시장"
           ],
-          "titleKo": "한국·미국, 전시작전통제권 전환 목표연도 2027년 발표 검토",
-          "tr": "claude"
-        },
-        {
-          "id": "reuters_kr-2",
-          "title": "EU countries to vote on 'Made in Europe' proposal dropping Japan, South Korea",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRVMzNFlrVTE4LUNfbW1mTmNRTHJHZDRaVTFIV0Q0dXhFczFJWFlfbUwtQVJHSmFHWE1QYW5XYVppMjFGSGVKM3FZWDR6ckVlTXZfR01SczNUVEVNZ01tMHZmWGFUODZweWlqMkowaUttVzdBU0wxZUFlN1hyT1VuYkhhcUNxa1dkc0trcnlfZlE0Uk1Rc0xBVllQN1hjY3NjMXdiRmdEcGx4akZwWFZ4ZFFCTVVTMlVrYVhxVmJpd3p5amZHVTIwTWoxRQ?oc=5",
-          "date": "2026-12-16T17:59:10.000Z",
-          "topics": [
-            "정치·선거"
-          ],
-          "titleKo": "EU 회원국, 일본·한국 제외한 '유럽산(Made in Europe)' 제안 표결 예정",
+          "titleKo": "트럼프, 정상회담에서 한국에 무역 불균형·주둔군 비용 압박",
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:50.430Z",
+      "fetchedAt": "2026-12-19T21:26:00.250Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-18"
+        "date": "2026-12-20"
       }
     },
     {
@@ -2057,11 +2011,39 @@
         "color": "#3a3a3a",
         "titleMust": "south korea|south korean|seoul|samsung|hyundai|sk hynix"
       },
-      "items": [],
-      "fetchedAt": "2026-12-19T21:20:50.445Z",
+      "items": [
+        {
+          "id": "ap_kr-1",
+          "title": "Trump threatens to pull US troops from South Korea unless trade deal is reached",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM1J0aG1vX1BDOXRyUUlGamFrMHFMTXM3VW9YVnVuZ2xlaHpFNGVDNkh1bkYybm5OQUR5N2lmbm5EdzNMOVoySGl0MVpBWmd4NFBHeS1LaFJsRWxTRFo0TkpldHBnMWZsSkFZa1dzWDhUM3g2U3RNX0VPb2dEenlha0JmVGNWX2EyX3Y3YVhfd3FpbUotNmFoTmdSRHJyZEo4ZUREY0ZCbmw1YktiMlVSUTF1YWpOUEo1SWpBT2NJc2JvZ1pKNUE1MElHVEk0emkzUWpJ?oc=5",
+          "date": "2026-12-19T00:07:00.000Z",
+          "topics": [
+            "전쟁·휴전",
+            "정치·선거",
+            "외교·안보",
+            "산업·시장"
+          ],
+          "titleKo": "트럼프, 무역 협상 타결 없으면 주한미군 철수 위협",
+          "tr": "claude"
+        },
+        {
+          "id": "ap_kr-0",
+          "title": "Trump says he'll meet next year with Kim Jong Un while threatening to pull troops from South Korea",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa1FWc1Y0Uk5HRU5pdU91UUtzWW03RWxGeDJUdTNDVF9pSHlqclMwNnZMVzYzWmFUak1PWi1XTlNMV1hMYnZrRjJoSUxGVWVIMzM2S3RVNzlXam5zOEhrMzBoMlowZFlueDBzc2R1X25BVmI5LUVHenpNdGdBRVczdjJuU3d4M05PNXBfbXJxMnFYS3c?oc=5",
+          "date": "2026-12-19T00:05:00.000Z",
+          "topics": [
+            "전쟁·휴전",
+            "정치·선거",
+            "외교·안보"
+          ],
+          "titleKo": "트럼프, 내년 김정은 위원장과 회담 예고…주한미군 철수 위협 병행",
+          "tr": "claude"
+        }
+      ],
+      "fetchedAt": "2026-12-19T21:26:00.371Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-18"
+        "date": "2026-12-20"
       }
     },
     {
@@ -2075,11 +2057,23 @@
         "color": "#3a3a3a",
         "titleMust": "韓国|韓米|韓中|韓日"
       },
-      "items": [],
-      "fetchedAt": "2026-12-19T21:20:50.441Z",
+      "items": [
+        {
+          "id": "nhk_kr-0",
+          "title": "トランプ大統領 韓国への貿易赤字など不満 “在韓米軍撤退も”",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1keUtuZEpkQlduQXBETFVJaGpCd2w5bTVYMGxrVk5vYzlMVEk5cE5zN2k4Uzg4ZVhneUdHTjdvczZUTS00YktBRjgzcVhxSzVNVzFoZUQ0ZllsamViT3FF?oc=5",
+          "date": "2026-12-19T03:10:53.000Z",
+          "topics": [
+            "산업·시장"
+          ],
+          "titleKo": "트럼프 대통령, 한국과의 무역적자 등 불만 표출…\"주한미군 철수도\"",
+          "tr": "claude"
+        }
+      ],
+      "fetchedAt": "2026-12-19T21:26:00.318Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-18"
+        "date": "2026-12-20"
       }
     },
     {
@@ -2094,10 +2088,10 @@
         "titleMust": "south korea|south korean|seoul|samsung|hyundai|sk hynix"
       },
       "items": [],
-      "fetchedAt": "2026-12-19T21:20:50.588Z",
+      "fetchedAt": "2026-12-19T21:26:00.442Z",
       "status": "approved",
       "koreaReview": {
-        "date": "2026-12-18"
+        "date": "2026-12-20"
       }
     },
     {
@@ -2184,6 +2178,18 @@
         },
         {
           "id": "asahi-6",
+          "title": "2027年度の内閣広報室の予算、61億円で調整 前年度比9倍弱 [高市早苗首相 自民党総裁]",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zazFJSE9QTzA1Q1pBNUxTdzIzaURQRW1Oa1RIUm12Q0drNnFtTVpOWmhXVEV6OWhjQi1SNDlTYk9xVDRldE9pclp0bjN3eXNZS0pwUzF2ZnVYeXVzNUtzSEM0YTRZUlk?oc=5",
+          "date": "2026-12-18T08:30:00.000Z",
+          "topics": [
+            "예산·재정",
+            "정치·선거"
+          ],
+          "titleKo": "2027년도 내각광보실 예산 61억 엔으로 조정…전년 대비 9배 가까이 증가 [다카이치 사나에 총리·자민당 총재]",
+          "tr": "claude"
+        },
+        {
+          "id": "asahi-7",
           "title": "（社説）日銀と物価 「２％」の意義 説明を",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80enhEZTFoeGFZYkpjNndsM1lPYWctT1NEV1VCQTZmdlFvZlJaRGFTaGg1M1p4UmFFWFdxZkp4dE85ZFQ5eERtY04xSTRfNEtMSjZpR3hiR0dDYVh5?oc=5",
           "date": "2026-12-19T20:00:00.000Z",
@@ -2194,21 +2200,9 @@
           "opinion": true,
           "titleKo": "(사설) 일본은행과 물가 '2%'의 의미… 설명 필요",
           "tr": "claude"
-        },
-        {
-          "id": "asahi-7",
-          "title": "2027年度の内閣広報室の予算、61億円で調整 前年度比9倍弱 [高市早苗首相 自民党総裁]",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zazFJSE9QTzA1Q1pBNUxTdzIzaURQRW1Oa1RIUm12Q0drNnFtTVpOWmhXVEV6OWhjQi1SNDlTYk9xVDRldE9pclp0bjN3eXNZS0pwUzF2ZnVYeXVzNUtzSEM0YTRZUlk?oc=5",
-          "date": "2026-12-18T08:30:00.000Z",
-          "topics": [
-            "예산·재정",
-            "정치·선거"
-          ],
-          "titleKo": "2027년도 내각광보실 예산 61억 엔으로 조정…전년 대비 9배 가까이 증가 [다카이치 사나에 총리·자민당 총재]",
-          "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:50.868Z",
+      "fetchedAt": "2026-12-19T21:26:00.802Z",
       "status": "ok"
     },
     {
@@ -2316,7 +2310,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:50.885Z",
+      "fetchedAt": "2026-12-19T21:26:00.807Z",
       "status": "ok"
     },
     {
@@ -2431,7 +2425,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:50.852Z",
+      "fetchedAt": "2026-12-19T21:26:01.000Z",
       "status": "ok"
     },
     {
@@ -2504,6 +2498,18 @@
         },
         {
           "id": "wire-6",
+          "title": "'This Is a Hindu Government': Lone Christian Family in Bengal Village Lives Under Mob Terror",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wTW1LNDgtOTZDZlJOTHloRnN1b0xCLWRPQ0xEeFRPeGd1RzNKLTgtbEVsaUktdDFmd0pNZ3VWdkk5V0JtUXdNbWhXbDdDSkNzcjI1dl9TdzhmZjQ?oc=5",
+          "date": "2026-12-19T19:13:07.000Z",
+          "topics": [
+            "정치·선거",
+            "외교·안보"
+          ],
+          "titleKo": "\"이건 힌두 정부다\" 벵골 마을의 유일한 기독교인 가족, 폭도 공포 속 생활",
+          "tr": "claude"
+        },
+        {
+          "id": "wire-7",
           "title": "Uralchem Unveils Potato Growing Efficiency Solutions at Global Potato Summit in India",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ3poOXhsbHVpYklkdjdZZTZuZ0R3N2ctaHpKWjE3d2RtSHQxM1ZubjVkQlpoTGJmS0hJa3MwaW13Um5CZVg1bUlXVmtvN1lPVnJXSjExc0NvcVRqNGFYb0d2LVptalIwS2h5X3VsbXlQdTV0VkxybzBrQm4yaWpvc2ktS2xZV1NDblVUUGo4WFNXVHJVdXlYR3RoQUJhaXA4NkhyS0JxelpxSmVRU283UTRNRnBuVzVjRmd2SXQ0T241d9IBxwFBVV95cUxNWmNrOEpDbzhVb21yOTN2ajBnem9wM1lMWll6aENDSTVlaWhlWFpuaFQ4MG9ka01YbnBudndYb04zRHdDemZfU2RlQnY2R25sQUNOeWJ4VU5CNlI2b0E2WkxzNXZPMU9YY3I3aTNUZEotNldtOEItdDhsWEhLdjR1SWdqUmplVVYtUVlVcmdRQlZmcWNGdWtLZ3pBWk1ia2FEUXkxZWlYOXFMNHp1MUJvQWEzd2swRDNtWjN0cnhQWWNXeV8wai1V?oc=5",
           "date": "2026-12-18T10:27:22.000Z",
@@ -2512,21 +2518,9 @@
           ],
           "titleKo": "우랄켐, 인도 글로벌 감자 정상회의서 감자 재배 효율화 솔루션 공개",
           "tr": "claude"
-        },
-        {
-          "id": "wire-7",
-          "title": "Chirag Paswan Assures Government Support, Calls for Stronger Farmer-Industry Linkages to Make India a Global Nutraceutical Hub",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOT0FVWGNJVFQ1R0JmTlV5MkdJVE1KT2lLTjhwdFBXNmJ1SDhUNVRWbDIxd2paVTBGVlZLSk5wamkxS3h1QlpVRlZOVUwwTzZlZnFfSUVoZFVOa3BxY0oxVzVxaUdXUlY0Z2dBd1RfaFlRcmxBbjVoOWo3TzlfazJZZWFtUFcxcUxiZDdqVWFYdlJENGtyU0p5VEtZRXlzaGNLWGRySFA2UlE0azVxcktxQUZKZy1VZGtKeXdyVEs3RU9MQko2V08zTkxWUG5WNUswZHBOUm5ONDA2Tkw2OTN4dkZLMXlqcnVZdXRxVy1qcm9OYk5nbUV30gH8AUFVX3lxTE1fSFZIbnFFVkZHSUpsdmNRdDgzM2xiNW1UWTFuaUtYaDUwNmZ6cWlnd3RRaHY4WGhNZGlncmNGc0l6enc1VVhuYmxZZzBFZkpsV0VEYjk1cUV6SnAyWWxiVWlZOHdDbjZaMXkxMVFrQnU0djJRdVJMVG1FVVJ5aDlsNHl5eGtrRmlQMktOSy10S3RvTjJrYnRrSEpmbUEzU29maDVPX3ltTjJsdmVTN002bEdoZHpCWmFHNHh2V3BWTHF6UjR4cHZhSWdmV2Q5UGJsVlJ1VjBWMVM3WE1IRWFYTDBiSDNGMjhHMzdQLWpfTWVZQWx4cTJSbHByMw?oc=5",
-          "date": "2026-12-17T13:14:47.000Z",
-          "topics": [
-            "정치·선거",
-            "산업·시장"
-          ],
-          "titleKo": "치락 파스완, 정부 지원 약속…인도를 세계 건강기능식품 허브로 만들기 위해 농민-산업 연계 강화 촉구",
-          "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:51.051Z",
+      "fetchedAt": "2026-12-19T21:26:00.929Z",
       "status": "ok"
     },
     {
@@ -2636,7 +2630,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:51.256Z",
+      "fetchedAt": "2026-12-19T21:26:01.260Z",
       "status": "ok"
     },
     {
@@ -2749,7 +2743,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:51.294Z",
+      "fetchedAt": "2026-12-19T21:26:01.344Z",
       "status": "ok"
     },
     {
@@ -2854,7 +2848,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:51.388Z",
+      "fetchedAt": "2026-12-19T21:26:01.438Z",
       "status": "ok"
     },
     {
@@ -2960,7 +2954,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:51.547Z",
+      "fetchedAt": "2026-12-19T21:26:01.479Z",
       "status": "ok"
     },
     {
@@ -3067,7 +3061,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:51.627Z",
+      "fetchedAt": "2026-12-19T21:26:01.684Z",
       "status": "ok"
     },
     {
@@ -3182,7 +3176,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:51.551Z",
+      "fetchedAt": "2026-12-19T21:26:01.544Z",
       "status": "ok"
     },
     {
@@ -3293,7 +3287,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:51.900Z",
+      "fetchedAt": "2026-12-19T21:26:01.895Z",
       "status": "ok"
     },
     {
@@ -3342,7 +3336,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:51.937Z",
+      "fetchedAt": "2026-12-19T21:26:01.960Z",
       "status": "ok"
     },
     {
@@ -3450,7 +3444,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:52.062Z",
+      "fetchedAt": "2026-12-19T21:26:02.035Z",
       "status": "ok"
     },
     {
@@ -3479,7 +3473,7 @@
       ],
       "fetchedAt": "2026-11-21T07:11:42.278Z",
       "status": "stale",
-      "lastAttemptAt": "2026-12-19T21:20:51.851Z",
+      "lastAttemptAt": "2026-12-19T21:26:01.892Z",
       "error": "이번 수집에 실패해 마지막 성공본을 표시합니다."
     },
     {
@@ -3594,7 +3588,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:52.321Z",
+      "fetchedAt": "2026-12-19T21:26:02.312Z",
       "status": "ok"
     },
     {
@@ -3708,29 +3702,29 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-19T21:20:52.276Z",
+      "fetchedAt": "2026-12-19T21:26:02.369Z",
       "status": "ok"
     }
   ],
   "collector": {
-    "successful": 40,
+    "successful": 41,
     "total": 43,
-    "translated": 257,
-    "byClaude": 247,
+    "translated": 256,
+    "byClaude": 249,
     "claude": {
       "run": {
-        "titles": 25,
-        "usd": 0.0008833,
+        "titles": 1,
+        "usd": 0.00021610000000000002,
         "rejected": 0,
         "stopped": null
       },
       "month": "2026-12",
-      "monthUsd": 0.1491,
+      "monthUsd": 0.1493,
       "limitUsd": 2
     },
     "korea": {
-      "date": "2026-12-18",
-      "approved": 12,
+      "date": "2026-12-20",
+      "approved": 11,
       "candidates": 58
     }
   }
