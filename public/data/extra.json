@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T19:36:14.507Z",
+ "generatedAt": "2026-12-28T19:37:24.057Z",
  "quotes": [
   {
    "code": "KS11",
@@ -9,7 +9,7 @@
    "price": 5139.09,
    "change": -107.34,
    "pct": -2.05,
-   "at": "2026-12-28T11:05:40.000Z",
+   "at": "2026-12-28T06:30:40.000Z",
    "via": "Yahoo Finance"
   },
   {
@@ -19,7 +19,7 @@
    "price": 737.7,
    "change": 0.47,
    "pct": 0.06,
-   "at": "2026-12-28T11:05:40.000Z",
+   "at": "2026-12-28T06:30:40.000Z",
    "via": "Yahoo Finance"
   },
   {
@@ -42,17 +42,6 @@
   }
  ],
  "econ": [
-  {
-   "source": "bloomberg",
-   "outlet": "Bloomberg",
-   "country": "미국",
-   "lang": "en",
-   "title": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5",
-   "date": "2026-12-28T19:34:08.000Z",
-   "titleKo": "앤트로픽, 내년 매출·안전성 두고 감시 강화 전망",
-   "tr": "claude"
-  },
   {
    "source": "nikkei",
    "outlet": "니혼게이자이",
@@ -632,6 +621,17 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByOU9ydktTU3FBd2ptRG9ZRDBqYXdEdjQwc3RUa3F2QWQtdXdmc2d5Qko0dDJjdXN0MEwzWjZHTXdOd3ZxSmZqS0thTWRCRC0wWGc?oc=5",
    "date": "2026-12-28T12:32:23.000Z",
    "titleKo": "나약스, 이스라엘 회사채 3억 셰켈 조달..금리 상한 5.52%"
+  },
+  {
+   "source": "bloomberg",
+   "outlet": "Bloomberg",
+   "country": "미국",
+   "lang": "en",
+   "title": "CLO Market’s ‘Next Version’ Fueled by Wall Street-Backed Startup",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPY3VrWngzYmlkZDAxdEpOWDQ5RWd3LVZnWFBSaUxnUG1Yd0p2Z1I5ZEZfTTRnRWU5T0JScHFsa2RlSmJRb19pTFVNNG9QX0pxYWxGLXZXcG1xWFNzaXFNSlowLWROckZQOGRGYVlaMDJzdVk3Mi15QkFua3FkOE9fZDVnSTlZc2kzZnBQMlpBakswei02Y0l5WWhMUlo1QmNDdXpYNUgzVUU4Z0x4bVhYWjhsRQ?oc=5",
+   "date": "2026-12-28T11:30:00.000Z",
+   "titleKo": "월가 자금 지원 스타트업이 이끄는 CLO 시장의 '차세대'",
+   "tr": "claude"
   },
   {
    "source": "hankyung",
@@ -1711,7 +1711,7 @@
   "econ": {
    "bloomberg": "google 12",
    "wsj": "google 12",
-   "cnbc": "google 12",
+   "cnbc": "실패, 이전 12",
    "ft": "google 12",
    "economist": "google 4",
    "hankyung": "google 12",
