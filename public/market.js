@@ -133,7 +133,7 @@ const Market=(()=>{
   }
   function render(){
     const m=document.getElementById('marketUI'),ai=document.getElementById('aiUI'),v=state.view,on=v==='market'||v==='ai';
-    m.hidden=v!=='market';ai.hidden=v!=='ai';document.querySelector('.tabs').hidden=on;
+    m.hidden=v!=='market';ai.hidden=v!=='ai';
     if(!on)return;
     loadExtra();
     if(v==='market'){loadLive();if(built!==(dark()?'dark':'light'))build(m);setPane(pane);korea();list('news');return;}
@@ -142,7 +142,7 @@ const Market=(()=>{
   }
   document.addEventListener('click',e=>{const b=e.target.closest('[data-mk],[data-mkcat],[data-mkmore],[data-mkpane]');if(!b)return;
     if(b.dataset.mkpane){setPane(b.dataset.mkpane);window.scrollTo({top:0});return;}
-    if(b.dataset.mk){document.getElementById('mk-'+b.dataset.mk).scrollIntoView({behavior:'smooth',block:'start'});return;}
+    if(b.dataset.mk){navHold();document.getElementById('mk-'+b.dataset.mk).scrollIntoView({behavior:'smooth',block:'start'});return;}
     const f=F[b.dataset.mkf];if(b.dataset.mkcat){f.cat=b.dataset.mkcat;f.limit=20;}else f.limit+=20;
     list(b.dataset.mkf);if(b.closest('.ai-sec')||b.classList.contains('mk-more')&&b.dataset.mkcat)window.scrollTo({top:0});});
   setInterval(()=>{if(!document.hidden&&state.view==='market')loadLive();},5*60*1000);
