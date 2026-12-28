@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T21:18:25.807Z",
+ "generatedAt": "2026-12-28T21:21:50.482Z",
  "quotes": [
   {
    "code": "KS11",
@@ -9,8 +9,8 @@
    "price": 5139.09,
    "change": -107.34,
    "pct": -2.05,
-   "at": "2026-12-28T06:30:40.000Z",
-   "via": "Yahoo Finance"
+   "at": "2026-12-28T06:30:00.000Z",
+   "via": "네이버 증권"
   },
   {
    "code": "KQ11",
@@ -19,8 +19,8 @@
    "price": 737.7,
    "change": 0.47,
    "pct": 0.06,
-   "at": "2026-12-28T06:30:40.000Z",
-   "via": "Yahoo Finance"
+   "at": "2026-12-28T06:30:00.000Z",
+   "via": "네이버 증권"
   },
   {
    "code": "005930",
@@ -542,17 +542,6 @@
    "tr": "claude"
   },
   {
-   "source": "wsj",
-   "outlet": "WSJ",
-   "country": "미국",
-   "lang": "en",
-   "title": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVhIeFd3TWdoWE5jOW40VDktZ1dSSnlseXJzNUh5dExoY2pCU3hGWVU4QU1GMWpZNHBMV0dnZ0NGV2J3WnlMLXdUN2hrR2tqRDJ1SWktRDB6YXRkQUdGU3owOG9SVmJJd0JmOW5ZSEJkczVVUnJyNHQwTnROOFZPLUgtZVZ6OE1fY0c3ZUp2VURJVUhOc2kweEFHUGZfV25J?oc=5",
-   "date": "2026-12-28T16:46:39.000Z",
-   "titleKo": "쿠바 공격에도 시장 무시…원유 선물 하락",
-   "tr": "claude"
-  },
-  {
    "source": "hankyung",
    "outlet": "한국경제",
    "country": "한국",
@@ -696,6 +685,17 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMl9RaGs1T096UTF3N3MwN3VqeUZoV2ZJZ2JKSE9BbGUyczBIX3B1ZlVqVlVKVW1SS0dIMDdiUElHc0J4cmpjdmRqTlZjVGtkVl9JLXhiWGozTC1md2pHQVhjWVBpQ0xDM1NzOFBNcC1hQmpacmhJWFRuOXZ2c3VYRElFanQ?oc=5",
    "date": "2026-12-28T14:19:57.000Z",
    "titleKo": "미국 대학 운동선수들이 배우는 불평등한 경제학 교훈",
+   "tr": "claude"
+  },
+  {
+   "source": "wsj",
+   "outlet": "WSJ",
+   "country": "미국",
+   "lang": "en",
+   "title": "Japan’s Record Budget Could Deepen Fiscal Concerns",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQck9UMHhsZUhUZU1WMVdBTXI0Q2djMDR4WUlzTFkzVmVFQ2x6XzN0cDZiTnZ2bmhYRXlZS1Qza3Nwdk1JNExrTWNJMDIxX3MwNkRDRTR1a0NSZ0pTOEQweXRtN1BMdU1vaWZoNUNrMEpKN1NyNHB1Vlk2RXVQQk5aMVpMUFJsX3o2aVpudnh4NDI?oc=5",
+   "date": "2026-12-28T14:16:57.000Z",
+   "titleKo": "일본 사상 최대 예산안, 재정 우려 심화 우려",
    "tr": "claude"
   },
   {
@@ -970,7 +970,7 @@
    "lang": "en",
    "title": "Private equity is coming for your pension pot",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeTZ4eXZWSFJpdjNCZFNrc2RYWS1PTjZBaDJBa1NYU1lnVW42YzFFMzZGWnFQRjkyWFJadTJ0SHRLSkRLb2FuR01uX0RZbzRzMTNfVFF1ZjhobHJPMmN5ajUwWERUaU1TcEFNSnVEMWJxaGt0WVhHNzVTaUJCd3I1YXA0ZjU?oc=5",
-   "date": "2026-12-28T05:46:01.000Z",
+   "date": "2026-12-28T05:46:45.000Z",
    "titleKo": "사모펀드, 연금 자산 노린다",
    "tr": "claude"
   },
