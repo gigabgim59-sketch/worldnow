@@ -22,9 +22,15 @@ export function naverQuote(j,s){
   const g=/FALL|LOWER/.test(j.compareToPreviousPrice?.name||'')?-1:1;
   return make(s,num(j.closePrice),g*Math.abs(num(j.compareToPreviousClosePrice)),g*Math.abs(num(j.fluctuationsRatio)),j.localTradedAt,'네이버 증권');
 }
-async function one(s){
-  for(const [u,f] of [['https://query1.finance.yahoo.com/v8/finance/chart/'+s.y+'?range=10d&interval=1d',yahooQuote],['https://m.stock.naver.com/api/'+s.n+'/basic',naverQuote]]){
-    try{const r=await fetch(u,{headers:{'user-agent':'WorldNewsDesk/1.0'},signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error('HTTP '+r.status);return f(await r.json(),s);}catch(e){console.log(s.name+' '+new URL(u).hostname+': '+e.message);}}
+const Y=(h,s)=>'https://'+h+'.finance.yahoo.com/v8/finance/chart/'+s.y+'?range=10d&interval=1d';
+async function one(s,i){
+  // 야후가 요청을 잠깐 막으면(429) 다른 주소로 시간을 두고 다시 시도한다.
+  const T=[[0,Y('query1',s),yahooQuote],[2000,Y('query2',s),yahooQuote],[6000,Y('query1',s),yahooQuote]];
+  // 네이버 주가는 장 마감 뒤 한국거래소 종가와 다른 값이 될 수 있어(2026-12-28 확인) 종목은 장중에만 쓴다. 지수는 언제나 같다.
+  const k=new Date(Date.now()+9*3600000),m=k.getUTCHours()*60+k.getUTCMinutes();
+  if(s.index||(open()&&m>=540&&m<930))T.push([0,'https://m.stock.naver.com/api/'+s.n+'/basic',naverQuote]);
+  for(const [wait,u,f] of T){
+    try{await new Promise(r=>setTimeout(r,wait+i*250));const r=await fetch(u,{headers:{'user-agent':'WorldNewsDesk/1.0'},signal:AbortSignal.timeout(15000)});if(!r.ok)throw Error('HTTP '+r.status);return f(await r.json(),s);}catch(e){console.log(s.name+' '+new URL(u).hostname+': '+e.message);}}
   return null;
 }
 export async function quotes(previous){return (await Promise.all(LIST.map(one))).map((q,i)=>q||previous?.find(o=>o.code===LIST[i].code)).filter(Boolean);}
