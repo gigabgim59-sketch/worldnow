@@ -1,7 +1,27 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T19:32:50.316Z",
+ "generatedAt": "2026-12-28T19:36:14.507Z",
  "quotes": [
+  {
+   "code": "KS11",
+   "name": "코스피",
+   "index": true,
+   "price": 5139.09,
+   "change": -107.34,
+   "pct": -2.05,
+   "at": "2026-12-28T11:05:40.000Z",
+   "via": "Yahoo Finance"
+  },
+  {
+   "code": "KQ11",
+   "name": "코스닥",
+   "index": true,
+   "price": 737.7,
+   "change": 0.47,
+   "pct": 0.06,
+   "at": "2026-12-28T11:05:40.000Z",
+   "via": "Yahoo Finance"
+  },
   {
    "code": "005930",
    "name": "삼성전자",
@@ -22,6 +42,17 @@
   }
  ],
  "econ": [
+  {
+   "source": "bloomberg",
+   "outlet": "Bloomberg",
+   "country": "미국",
+   "lang": "en",
+   "title": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5",
+   "date": "2026-12-28T19:34:08.000Z",
+   "titleKo": "앤트로픽, 내년 매출·안전성 두고 감시 강화 전망",
+   "tr": "claude"
+  },
   {
    "source": "nikkei",
    "outlet": "니혼게이자이",
@@ -86,6 +117,17 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTGhkZHlyUmc4NUdJV0FSNmZHRFltVEwxelZsbVFmV1ViNnZxS1AtNzkwd0xKdnE4aWZiYVFqeGdGei1RanBYOG9DOFRuanN0b3RYeVQ1bUh5dDROdE85NDAySy1ubDl3MzllREc4SjVJUGFlMmcyakdveTR0Vmx3ZzBPa291UFpBZUdlNlE0MkhZbHNNZktzNWRZSVo5X2M?oc=5",
    "date": "2026-12-28T18:52:10.000Z",
    "titleKo": "짐 마스투르조 \"분산투자와 AI 거래에 대해 말하다\"",
+   "tr": "claude"
+  },
+  {
+   "source": "cnbc",
+   "outlet": "CNBC",
+   "country": "미국",
+   "lang": "en",
+   "title": "Existing home sales near 30-year low",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUldmUTFrR2NpNGVDbFFmaHp3MU8tWHRfYzE1UVNla3dmb25YRl94MFVGdVZGYTY1RTVJNXRwdFBSdUNzbUdTWkQ0aG5sT1pTVFNxdU5WbmlmNTZVQTI4R1hOdWpGTjBESWcyMTlTV09RUy1yS3RkZXIyRnpXNHR6c1l5QkVKUQ?oc=5",
+   "date": "2026-12-28T18:49:10.000Z",
+   "titleKo": "기존 주택 매매, 30년 만에 최저 수준 근접",
    "tr": "claude"
   },
   {
@@ -162,17 +204,6 @@
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZlV2RFBQTjF1X1ZZQ2dZaUtBZFo0RmRrWTRXTUhvNGZPS1BkcVBzc05sMHNTaXJDbUZjQVMxRXNCX0s5aXJVcTRuRUxUUHZaNm56bjNKclhJb1lkcjFkRlJWVFJidzgxQkNpYmRGdFlYWmVJWmVObUVOZHRfZW1ORDBRWGVOVkFQOFNIX1UzOGpnSVJWTFRRaHlBVEkxeWgtN1c3eGhlcjRlQ2JJVlEzMFpmdVJMQQ?oc=5",
    "date": "2026-12-28T18:18:12.000Z",
    "titleKo": "중국 칩 규제에 투자심리 위축…비트코인 5만 달러 아래로 밀려",
-   "tr": "claude"
-  },
-  {
-   "source": "bloomberg",
-   "outlet": "Bloomberg",
-   "country": "미국",
-   "lang": "en",
-   "title": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5",
-   "date": "2026-12-28T18:04:08.000Z",
-   "titleKo": "앤트로픽, 내년 매출·안전성 두고 감시 강화 전망",
    "tr": "claude"
   },
   {
@@ -329,17 +360,6 @@
    "titleKo": "쿠바 공습에 미·중 갈등까지…다시 힘받는 ‘킹달러’"
   },
   {
-   "source": "cnbc",
-   "outlet": "CNBC",
-   "country": "미국",
-   "lang": "en",
-   "title": "We’re starting positions in what Jim Cramer calls two generational stocks",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVnBlOFp5TkNUTHktQXFSYXVicnNZODVoM1FXc3ZpVzBWSHBBYkRpSzdfZnFmdTdPcVozSWsxaXFETWNLUDVoM2x2blJVa3ZtVS1Udjc4NnRFZ3RHeG1kNTM2U05mUk95b3VubnJVdEJuRzhUellhNlNVbGZXb2xpeXA4SlY3TWJrY2h0YzA0Yjk4ZTltNThJNUNjYkRhSDNNbzhqRWszTzhBcHNwTTc1NzBHRkwyenY5bG0xZ3lvQ2M?oc=5",
-   "date": "2026-12-28T16:35:16.000Z",
-   "titleKo": "짐 크레이머가 말한 '세대의 주식' 두 종목에 매수 시작",
-   "tr": "claude"
-  },
-  {
    "source": "wsj",
    "outlet": "WSJ",
    "country": "미국",
@@ -467,6 +487,17 @@
    "titleKo": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발"
   },
   {
+   "source": "wsj",
+   "outlet": "WSJ",
+   "country": "미국",
+   "lang": "en",
+   "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObThhdWZWWE42cTlZYzFRdE9mbVQzc05BXzBCQXppWFlqZXBxSDg5M3dmcmtjdEhMYlIwQkE3RFh2dktzb0hkRE1rbGRoMjNjSXpvbFNZOEhxazd4dXp6RGw2dXdtU2tCS0dLd1JwTV9WYkFYTndFNnlBQ3FBeXNaV2lwLVlrZXpLLUpndzhxTS00ZXZzTmxfUmlpUVNrNmNhMVA1N09yZlJlV2d3YXRpMlNQbm1Ja3JsemtaYjdn?oc=5",
+   "date": "2026-12-28T14:55:40.000Z",
+   "titleKo": "유나이티드헬스그룹, 서저리 파트너스에 비공개 인수 제안",
+   "tr": "claude"
+  },
+  {
    "source": "mk",
    "outlet": "매일경제",
    "country": "한국",
@@ -475,17 +506,6 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05SkF6ck5IWjNiQmFudzBFazIza1l5OVpacGNNNkFESEpXdkV6WmxLbXVBSThXQjEwNWpRVzBreThnTzFhV1lIb014b1RUcWNfemc?oc=5",
    "date": "2026-12-28T14:55:31.000Z",
    "titleKo": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발"
-  },
-  {
-   "source": "wsj",
-   "outlet": "WSJ",
-   "country": "미국",
-   "lang": "en",
-   "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObThhdWZWWE42cTlZYzFRdE9mbVQzc05BXzBCQXppWFlqZXBxSDg5M3dmcmtjdEhMYlIwQkE3RFh2dktzb0hkRE1rbGRoMjNjSXpvbFNZOEhxazd4dXp6RGw2dXdtU2tCS0dLd1JwTV9WYkFYTndFNnlBQ3FBeXNaV2lwLVlrZXpLLUpndzhxTS00ZXZzTmxfUmlpUVNrNmNhMVA1N09yZlJlV2d3YXRpMlNQbm1Ja3JsemtaYjdn?oc=5",
-   "date": "2026-12-28T14:52:00.000Z",
-   "titleKo": "유나이티드헬스그룹, 서저리 파트너스에 비공개 인수 제안",
-   "tr": "claude"
   },
   {
    "source": "infomax",
@@ -1038,7 +1058,7 @@
    "lang": "en",
    "title": "HSBC cracks down on property loans in Hong Kong",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU1lTWHlUUzdKYnQzRWswcUFvSHdTbEM4SVN1LXpONzNIMGhnNVdTcHBtaVcxSE9zOXA5SjVlT3pEWDVkSkxjcXVuS2d1eVpQa2FJQ2lSVWF4aTlhQVBuODRRRm9hcHktWXc2cTdKTFpJTDdTUTBPUk1fXzlFaEVuVHE1bks?oc=5",
-   "date": "2026-12-28T01:38:27.000Z",
+   "date": "2026-12-28T01:31:51.000Z",
    "titleKo": "HSBC, 홍콩 부동산 대출 단속 강화",
    "tr": "claude"
   },
