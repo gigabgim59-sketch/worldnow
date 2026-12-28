@@ -7,6 +7,10 @@ on:
         description: '시험 알림만 보내기'
         type: boolean
         default: false
+      quotes:
+        description: '장 시간이 아니어도 한국 시세 받기'
+        type: boolean
+        default: false
   schedule:
     - cron: '3-59/10 * * * *'
 permissions:
@@ -42,6 +46,21 @@ jobs:
       - name: Watch
         if: ${{ !inputs.test }}
         run: node scripts/alert.mjs
+      # 장중 한국 시세: 기록이 쌓이지 않도록 'live' 브랜치에 커밋 하나만 두고 덮어쓴다.
+      - name: Korean quotes
+        if: ${{ !inputs.test }}
+        continue-on-error: true
+        env:
+          FORCE: ${{ inputs.quotes && '1' || '' }}
+        run: |
+          D=$(mktemp -d)
+          node scripts/quotes.mjs "$D/quotes.json"
+          [ -f "$D/quotes.json" ] || exit 0
+          export GIT_INDEX_FILE="$D/index"
+          B=$(git hash-object -w "$D/quotes.json")
+          git update-index --add --cacheinfo 100644,"$B",quotes.json
+          C=$(git -c user.name=news-bot -c user.email=news-bot@users.noreply.github.com commit-tree "$(git write-tree)" -m "quotes")
+          git push -q -f origin "$C:refs/heads/live"
       - name: Save new events
         if: ${{ !inputs.test }}
         run: |

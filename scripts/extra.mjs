@@ -3,6 +3,7 @@
 // 매체별로 실패하면 직전 성공본의 그 매체 기사(기간 안의 것)를 그대로 쓴다.
 import fs from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
+import { quotes as fetchQuotes } from './quotes.mjs';
 import { googleBatch, claudeBatch, numbersOk, norm, similar } from './news-lib.mjs';
 const root=new URL('../',import.meta.url);
 const read=async p=>{try{return JSON.parse(await fs.readFile(new URL(p,root),'utf8'));}catch{return null;}};
@@ -88,26 +89,6 @@ export const AI_CATS=[
 ];
 export const aiCat=a=>(AI_CATS.find(([,r])=>r.test(a.title))||['그 밖의 소식'])[0];
 
-// 한국거래소 시세(원). 두 곳을 차례로 시도하고, 둘 다 실패하면 직전 값을 그 시각과 함께 유지한다.
-const STOCKS=[['005930','삼성전자'],['000660','SK하이닉스']];
-const num=x=>typeof x==='number'?x:parseFloat(String(x??'').replace(/,/g,''));
-const ok=q=>q.price>0&&Number.isFinite(q.change)&&Number.isFinite(q.pct)&&Math.abs(q.pct)<=31?q:(()=>{throw Error('값 이상 '+JSON.stringify(q));})();
-export function yahooQuote(j,code,name){
-  const r=j.chart.result[0],m=r.meta,price=num(m.regularMarketPrice),day=t=>new Date(t*1000+9*3600000).toISOString().slice(0,10),last=day(m.regularMarketTime);
-  // 직전 거래일 종가 = 마지막 거래일보다 앞선 날짜 중 가장 최근 종가
-  const c=r.indicators.quote[0].close,prev=r.timestamp.map((t,i)=>[day(t),c[i]]).filter(([d,v])=>v&&d<last).pop()?.[1];
-  return ok({code,name,price,change:Math.round(price-prev),pct:+((price-prev)/prev*100).toFixed(2),at:new Date(m.regularMarketTime*1000).toISOString(),via:'Yahoo Finance'});
-}
-export function naverQuote(j,code,name){
-  const s=/FALL|LOWER/.test(j.compareToPreviousPrice?.name||'')?-1:1;
-  return ok({code,name,price:num(j.closePrice),change:s*Math.abs(num(j.compareToPreviousClosePrice)),pct:s*Math.abs(num(j.fluctuationsRatio)),at:new Date(j.localTradedAt).toISOString(),via:'네이버 증권'});
-}
-async function quote([code,name]){
-  for(const [u,f] of [['https://query1.finance.yahoo.com/v8/finance/chart/'+code+'.KS?range=10d&interval=1d',yahooQuote],['https://m.stock.naver.com/api/stock/'+code+'/basic',naverQuote]]){
-    try{return f(await(await get(u)).json(),code,name);}catch(e){console.log(name+' '+new URL(u).hostname+': '+e.message);}}
-  return null;
-}
-
 const bad=ko=>!ko||/정정:|아래는|[가-힣][a-z]{2,}/.test(ko)||/[\u4e00-\u9fff]/.test(ko.replace(/[美中日韓英北獨佛]/g,''))||(ko.match(/[가-힣]/g)||[]).length<4||(ko.match(/[\u3040-\u30FF]/g)||[]).length>=3;
 async function translateAll(items,previous){
   const cache=await read('.cache/translations-extra.json')||{},key=a=>a.lang+':'+a.title;
@@ -146,7 +127,7 @@ async function main(){
   // 같은 글을 두 곳(예: Google·DeepMind)이 함께 올리면 하나만
   {const seen=[];for(let i=0;i<ai.length;i++){const k=norm(ai[i].title);if(seen.some(y=>similar(y,k)))ai.splice(i--,1);else seen.push(k);}}
   for(const a of ai)a.cat=aiCat(a);
-  const quotes=(await Promise.all(STOCKS.map(quote))).map((q,i)=>q||previous?.quotes?.find(o=>o.code===STOCKS[i][0])).filter(Boolean);
+  const quotes=await fetchQuotes(previous?.quotes);
   const log={econ:econLog,ai:aiLog};
   if(!Object.values({...econLog,...aiLog}).some(v=>!v.startsWith('실패'))){console.warn('::warning::경제·AI 수집이 모두 실패해 이전 자료를 유지합니다.');return;}
   await translateAll([...econ,...ai],previous);
