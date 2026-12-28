@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T21:15:59.509Z",
+  "generatedAt": "2026-12-28T21:18:23.445Z",
   "feeds": [
     {
       "source": {
@@ -106,7 +106,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:51.293Z",
+      "fetchedAt": "2026-12-28T21:18:17.855Z",
       "status": "ok"
     },
     {
@@ -214,7 +214,7 @@
           "titleKoAlt": "노동당은 의회 세금 압수로 200억 파운드를 가져갈 예정입니다."
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:51.277Z",
+      "fetchedAt": "2026-12-28T21:18:17.796Z",
       "status": "ok"
     },
     {
@@ -322,7 +322,7 @@
           "titleKoAlt": "싱가포르는 Nvidia 칩 전송에 대해 Megaspeed를 청구합니다."
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:51.288Z",
+      "fetchedAt": "2026-12-28T21:18:17.825Z",
       "status": "ok"
     },
     {
@@ -427,7 +427,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:51.299Z",
+      "fetchedAt": "2026-12-28T21:18:17.887Z",
       "status": "ok"
     },
     {
@@ -513,17 +513,6 @@
         },
         {
           "id": "handelsblatt-6",
-          "title": "Waffenlieferungen: Deutsche Rüstungsexporte erreichen Rekordwert",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTlRMLVdGeGdvRmtXSFBfaU83bVJfMmpTRGZPaUtWdmZNMDhIM1NrVUJSN3JjeHlZMllBaklrUVBycVBsdURycnF0WERGNExQZGFkTEM4OUpIRGRuMWwzMlZwVDBoN1hpRmI1UzdfNFRLaDJKaFF2ZTJzeWhPWnRJem54TUZPS25IU1pmcmtWX1BKNEEzUWZqYkVHeURLLXZwNnpSQ3JoLWFzdHhXQnJnX0dfWF91UXpWSFhlZVlKRV83bWNfamY4?oc=5",
-          "date": "2026-12-28T03:00:28.000Z",
-          "topics": [
-            "산업·시장"
-          ],
-          "titleKo": "독일 무기 수출, 사상 최고치 기록",
-          "tr": "claude"
-        },
-        {
-          "id": "handelsblatt-7",
           "title": "Waffenlieferungen: Sprunghafter Anstieg der Rüstungsexporte auf Rekordhöhe",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNa2VmbGNRRlFVN3FjUjJEaW5YRWdPUVU3eW80WFZnV2thQUVPdU5fWDZ2NHNtUjdHQ1VDLTROVlh4bXdfdXE5b0Z6RlU4dXVZRDAtUTljd1Q2eHgwakJZZGRpOE9jU0xWSU15cTN4QWJZdXJoc0w4dzBtNWRJWlpLY01jT3VyN0pWRERna1Q0RHgzZnNPVTlkQ0dhUE5rRXo4N0dJYTNUSEhvRGluamZvYjNwRXR1SDFlSXhGbGdQdWVXMUppTWdsdC0zaTJZbXYtZEl1cmJ3?oc=5",
           "date": "2026-12-28T12:09:00.000Z",
@@ -533,9 +522,20 @@
           "titleKo": "무기 수출 급증… 방산 수출, 사상 최고치 기록 (독일)",
           "tr": "claude",
           "titleKoAlt": "무기 납품: 무기 수출이 기록적인 수준으로 급증"
+        },
+        {
+          "id": "handelsblatt-7",
+          "title": "Waffenlieferungen: Deutsche Rüstungsexporte erreichen Rekordwert",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTlRMLVdGeGdvRmtXSFBfaU83bVJfMmpTRGZPaUtWdmZNMDhIM1NrVUJSN3JjeHlZMllBaklrUVBycVBsdURycnF0WERGNExQZGFkTEM4OUpIRGRuMWwzMlZwVDBoN1hpRmI1UzdfNFRLaDJKaFF2ZTJzeWhPWnRJem54TUZPS25IU1pmcmtWX1BKNEEzUWZqYkVHeURLLXZwNnpSQ3JoLWFzdHhXQnJnX0dfWF91UXpWSFhlZVlKRV83bWNfamY4?oc=5",
+          "date": "2026-12-28T03:00:28.000Z",
+          "topics": [
+            "산업·시장"
+          ],
+          "titleKo": "독일 무기 수출, 사상 최고치 기록",
+          "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:51.703Z",
+      "fetchedAt": "2026-12-28T21:18:18.260Z",
       "status": "ok"
     },
     {
@@ -607,6 +607,17 @@
         },
         {
           "id": "faz-5",
+          "title": "Deutsche Wirtschaft 2027: Investitionen könnten noch weiter sinken",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVURzT1F2UE4xR2VpTnd5ZG5Xamg4eUhWaVdHU3QxREtkTE1XWGZtZE5NRGktenNPRmM5cUJ5blBPUTd2dm9VcGFxajBBTTJWSUFUU0hfdl9HcEZvTEpYaWRQbzRpbUxsSmo2VnVCVWthU1JpSnpBNEVXdGo2cUw0VTlkbEY2bHBvR3F2Yno5V2NENjEyN2lQejBuLUU1ejFTUUd0QlBtTGZTdHF2VUVjeTJTZ2xaZGZsS3VodW9oak9wYW91TTd3NTNpZnRtZE9qdGc?oc=5",
+          "date": "2026-12-28T15:13:32.000Z",
+          "topics": [
+            "경제·물가"
+          ],
+          "titleKo": "2027년 독일 경제: 투자 규모 추가 감소 우려",
+          "tr": "claude"
+        },
+        {
+          "id": "faz-6",
           "title": "Ausbildung Mechatroniker:in im Werk 2027, Deutsche Bahn",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSWNIaWdTUHlNT0RKRUR4eFhscHhyTlI1RWE0TUNxRTFnOEw2UFo2YmVib0hfeEREQ2Q4aXNQeUp5RDZ3NEJqZURFMlZ2QUl1Z2N2ekpFcFJpV19TbjduS21HM2dTbnp3Nl9nVUVvSmJjNmtoZGVVbnJvZVBMNmdWZFJjVHlTbUVmMDg0MnhpejB6SzZUbGt0STVVVjQ?oc=5",
           "date": "2026-12-28T04:54:46.000Z",
@@ -617,7 +628,7 @@
           "tr": "claude"
         },
         {
-          "id": "faz-6",
+          "id": "faz-7",
           "title": "Ausbildung Elektroniker:in für Betriebstechnik 2027, Deutsche Bahn",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTNzSUpYb1pROFhqbmVXcjBfOXZFMElfeFVaaVFjenYzOFZLUmhkM3Jja1FQcU94ZmdxNWJYVElLOVc1dlRKT0dSS0FlUWo5aEJpellUTkhTem83Yjdad21QOEZNdVZ3R21FYnA3U0FESklTYzJabGVaTjZrVURRS29ycVBmZHVtY193OW9oVVdMRkNaRGVDci0yZ3JiampBWkFYeVZnbXlkbUJT?oc=5",
           "date": "2026-12-28T04:54:45.000Z",
@@ -627,21 +638,9 @@
           "titleKo": "2027년 도이체반(독일철도) 전기기술자(운영기술) 견습 모집",
           "tr": "claude",
           "titleKoAlt": "산업 기술을 위한 전자 기술자 교육 2027, Deutsche Bahn"
-        },
-        {
-          "id": "faz-7",
-          "title": "Ausbildung Elektroniker:in für Betriebstechnik im Regio-Werk 2027, Deutsche Bahn",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYTFqaV8tQTk1SGJTR1lua29yemtOSFdBX1VtMFZ0MUwzMm41aHI2OW5qZHhOczUxaXc0V2R5QUFiOF8walJ3OW0ydmZQempTblY2Y0ZJLWVNV1RTMWNRQUxUX0dabjNkZVpRM05QSnE2bkhPZGFPV3Vjb2ZrQVNueU1LZWxJd3JEZlZMTGJxRl9DTHlTc3FGNmJ2RExwREJiUGhBY2Z3R0JLM29sMUZ2ZlNDWmR1eV9tLVdlRTZjRQ?oc=5",
-          "date": "2026-12-28T04:54:46.000Z",
-          "topics": [
-            "사회·생활"
-          ],
-          "titleKo": "2027년 도이체반 지역 공장 전기기술자(운영기술) 견습 모집",
-          "tr": "claude",
-          "titleKoAlt": "2027년 Deutsche Bahn 지역 공장에서 운영 기술을 위한 전자 기술자 교육"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:51.745Z",
+      "fetchedAt": "2026-12-28T21:18:18.284Z",
       "status": "ok"
     },
     {
@@ -670,7 +669,7 @@
           "id": "liberation-1",
           "title": "Cyberattaque contre Mistral AI : enquête en cours à la section cybercriminalité du parquet de Paris",
           "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPMkFobDRuc3JYUjRIUW9OdThPZmtXeU9RQldTa2dQWnhiekZKbHFHRUx6MlNEMVcyOHhBWExrN01vM2dvYlJhcUxxVGdFQmJSUzdhTnY4eEJ4UVdSYTdlc2hSOU1sU3BzTmhkbUFuYVBSNVBibVRxd3pVNV95bS1tUm5mUzdlb3J5eHM5Q3NJaUo0VnJVb2Q0NEh6bTRPU0xmS3hnVlF4dnZhZEtON1VKM0Y2QndaUjlXblM5aUkwcXFFOVBVU2VyNUpmYXFpTlR1ajdjdkh5bnBEekN2cV9iYWVmRzVpTU01UjI5LXhjNDVJa0hFT21heHpuTXNzd1pEUENhdUZ3ZnJVdw?oc=5",
-          "date": "2026-12-27T17:24:00.000Z",
+          "date": "2026-12-28T07:06:00.000Z",
           "topics": [
             "AI·반도체",
             "산업·시장"
@@ -747,7 +746,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:51.680Z",
+      "fetchedAt": "2026-12-28T21:18:18.227Z",
       "status": "ok"
     },
     {
@@ -851,7 +850,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:51.771Z",
+      "fetchedAt": "2026-12-28T21:18:18.471Z",
       "status": "ok"
     },
     {
@@ -959,7 +958,7 @@
           "titleKoAlt": "Essonne: Safran은 산업 현장을 Greater Paris Sud 난방 네트워크에 연결합니다."
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:52.013Z",
+      "fetchedAt": "2026-12-28T21:18:18.562Z",
       "status": "ok"
     },
     {
@@ -1068,7 +1067,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:52.220Z",
+      "fetchedAt": "2026-12-28T21:18:18.732Z",
       "status": "ok"
     },
     {
@@ -1175,7 +1174,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:52.297Z",
+      "fetchedAt": "2026-12-28T21:18:18.712Z",
       "status": "ok"
     },
     {
@@ -1289,7 +1288,7 @@
           "titleKoAlt": "쿠바 파업 이후 호텔 주식은 대부분 상승"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:52.174Z",
+      "fetchedAt": "2026-12-28T21:18:18.890Z",
       "status": "ok"
     },
     {
@@ -1399,7 +1398,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:52.358Z",
+      "fetchedAt": "2026-12-28T21:18:18.870Z",
       "status": "ok"
     },
     {
@@ -1511,7 +1510,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:52.432Z",
+      "fetchedAt": "2026-12-28T21:18:18.937Z",
       "status": "ok"
     },
     {
@@ -1572,17 +1571,6 @@
         },
         {
           "id": "kommersant-4",
-          "title": "Экономика замкнутого администрирования",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zUVBlUkNRM2gwdXF4dVJMTE9KWTBqbWVaWklLall5UndoMjJ5bkRCaVlYenBPYmFhZTRiSEpqbEF4OFNnaFhXSGxTU09uUQ?oc=5",
-          "date": "2026-12-27T23:01:39.000Z",
-          "topics": [
-            "경제·물가"
-          ],
-          "titleKo": "폐쇄형 행정 경제의 함정",
-          "tr": "claude"
-        },
-        {
-          "id": "kommersant-5",
           "title": "Для газа настали трубные времена",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRaGJlZzZOSWo2RndoLXhsdjZJNVUycUJrVnBOWmZZV3VjOVZtVTdxajdmYzVqR0R1cTA4VWFFOEplcEdWeE9lb0xpeVlOQQ?oc=5",
           "date": "2026-12-27T23:15:28.000Z",
@@ -1593,18 +1581,18 @@
           "tr": "claude"
         },
         {
-          "id": "kommersant-6",
-          "title": "ИТ-рынок остудил пыл",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5XQmRwQzJ6eWItNG44aEVqN0R1clRvX18tZFBMTlVJWTFQQ3RvbkJyT2ZGOU9pWWJWTVd1WUZ2NHF3amtUUVhRdEVQRno2UQ?oc=5",
-          "date": "2026-12-28T14:22:06.000Z",
+          "id": "kommersant-5",
+          "title": "Экономика замкнутого администрирования",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9zUVBlUkNRM2gwdXF4dVJMTE9KWTBqbWVaWklLall5UndoMjJ5bkRCaVlYenBPYmFhZTRiSEpqbEF4OFNnaFhXSGxTU09uUQ?oc=5",
+          "date": "2026-12-27T23:01:39.000Z",
           "topics": [
-            "산업·시장"
+            "경제·물가"
           ],
-          "titleKo": "IT 시장 열기 식어",
+          "titleKo": "폐쇄형 행정 경제의 함정",
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:52.673Z",
+      "fetchedAt": "2026-12-28T21:18:19.150Z",
       "status": "ok"
     },
     {
@@ -1718,7 +1706,7 @@
           "titleKoAlt": "러시아 남부에서 우크라이나 드론 공격으로 9명이 부상당했다고 관리들이 밝혔습니다."
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:52.714Z",
+      "fetchedAt": "2026-12-28T21:18:19.350Z",
       "status": "ok"
     },
     {
@@ -1735,6 +1723,18 @@
       "items": [
         {
           "id": "bbc_ru-0",
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXQnI4NUhYTV9uWFBoTUxMekdxN3pCdDlXTURHRVdOZTZKd1pZbFZhQ3J0STFKU2w2MEdRVmJtYjROdjVRX2FneEIxX0QyOHRueXZyemlhSE0taWc?oc=5",
+          "date": "2026-12-28T20:03:17.000Z",
+          "topics": [
+            "정치·선거",
+            "외교·안보"
+          ],
+          "titleKo": "푸틴, 러 순항미사일 핀란드 영공 침범 인정",
+          "tr": "claude"
+        },
+        {
+          "id": "bbc_ru-1",
           "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wQ0YwODlCNVFMem9KaVJGeG9BRE5pN29qdHNvMnJhVHNBWDNIbkFJTWdtT2tWSFdWSDVibVZ1czVVYldIc1NROTVJOVhodVM4UjVqOXlEQjIzdFU?oc=5",
           "date": "2026-12-27T23:05:52.000Z",
@@ -1746,7 +1746,7 @@
           "tr": "claude"
         },
         {
-          "id": "bbc_ru-1",
+          "id": "bbc_ru-2",
           "title": "'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WUnFiVi1aVXJxdm1hdXV0RWJqMEJjOHlBd29mNEthUmhHallMZHI2ekpKTjFTWXhuR2FIcWZHNXB6ZlVWVlVMbGtJdW9UZEFSenNqTUltQkJISDg?oc=5",
           "date": "2026-12-27T07:13:09.000Z",
@@ -1758,7 +1758,7 @@
           "tr": "claude"
         },
         {
-          "id": "bbc_ru-2",
+          "id": "bbc_ru-3",
           "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9rQ0hJRGdMWHRXRG9WNUcxdmE3UWMxbTE0b3lLQllfOWlYQzlRSmdKMXFRVndiUDhyRHotc1FpU2lSNkRhazZydERXU1R5UDZ0Wi12UW5teG9zYW8?oc=5",
           "date": "2026-12-26T16:48:08.000Z",
@@ -1769,7 +1769,7 @@
           "tr": "claude"
         },
         {
-          "id": "bbc_ru-3",
+          "id": "bbc_ru-4",
           "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TNmJ0V3U3bmhiczlZRnJtUEwwdGJGUll1WEJranI2aVF1RVpwY0M1WnpEZ3ZfaVNPcDBoSDI5ZmJsRjlPdmFTVWt1WVZsZkFEWXRKV3I0V1dHc0E?oc=5",
           "date": "2026-12-26T13:05:14.000Z",
@@ -1780,7 +1780,7 @@
           "tr": "claude"
         },
         {
-          "id": "bbc_ru-4",
+          "id": "bbc_ru-5",
           "title": "Russia strikes Kyiv as Christmas ceasefire ends",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtUXRfYi1BUnA3NF9CZC1wNVZSbzhVQmVoUEtVNnlCMkQyU1ZITHhqMW1Lb0JfVEZEa2dacVpYMmtvQ00tcmxYZTcwbHBHWWJEc3BmU0pWX2U?oc=5",
           "date": "2026-12-26T09:00:25.000Z",
@@ -1791,7 +1791,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:52.795Z",
+      "fetchedAt": "2026-12-28T21:18:19.316Z",
       "status": "ok"
     },
     {
@@ -1805,7 +1805,7 @@
         "color": "#b63835"
       },
       "items": [],
-      "fetchedAt": "2026-12-28T21:15:52.827Z",
+      "fetchedAt": "2026-12-28T21:18:19.345Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-28"
@@ -1822,7 +1822,7 @@
         "color": "#b63835"
       },
       "items": [],
-      "fetchedAt": "2026-12-28T21:15:53.148Z",
+      "fetchedAt": "2026-12-28T21:18:19.654Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-28"
@@ -1840,7 +1840,7 @@
         "economy": true
       },
       "items": [],
-      "fetchedAt": "2026-12-28T21:15:53.136Z",
+      "fetchedAt": "2026-12-28T21:18:19.698Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-28"
@@ -1858,7 +1858,7 @@
         "economy": true
       },
       "items": [],
-      "fetchedAt": "2026-12-28T21:15:53.247Z",
+      "fetchedAt": "2026-12-28T21:18:19.736Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-28"
@@ -1875,7 +1875,7 @@
         "color": "#17447c"
       },
       "items": [],
-      "fetchedAt": "2026-12-28T21:15:53.244Z",
+      "fetchedAt": "2026-12-28T21:18:19.835Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-28"
@@ -1892,7 +1892,7 @@
         "color": "#17447c"
       },
       "items": [],
-      "fetchedAt": "2026-12-28T21:15:53.589Z",
+      "fetchedAt": "2026-12-28T21:18:20.036Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-28"
@@ -1923,7 +1923,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:53.404Z",
+      "fetchedAt": "2026-12-28T21:18:19.927Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-28"
@@ -1941,7 +1941,7 @@
         "titleMust": "south korea|south korean|seoul|samsung|hyundai|sk hynix"
       },
       "items": [],
-      "fetchedAt": "2026-12-28T21:15:53.460Z",
+      "fetchedAt": "2026-12-28T21:18:19.910Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-28"
@@ -1959,7 +1959,7 @@
         "titleMust": "韓国|韓米|韓中|韓日"
       },
       "items": [],
-      "fetchedAt": "2026-12-28T21:15:53.454Z",
+      "fetchedAt": "2026-12-28T21:18:20.049Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-28"
@@ -1977,7 +1977,7 @@
         "titleMust": "south korea|south korean|seoul|samsung|hyundai|sk hynix"
       },
       "items": [],
-      "fetchedAt": "2026-12-28T21:15:53.613Z",
+      "fetchedAt": "2026-12-28T21:18:20.076Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-28"
@@ -2088,7 +2088,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:53.926Z",
+      "fetchedAt": "2026-12-28T21:18:20.414Z",
       "status": "ok"
     },
     {
@@ -2199,7 +2199,7 @@
           "titleKoAlt": "다카시마야, 일부 고객의 정보 유출 의심 크레디세존에 무단 액세스"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:53.936Z",
+      "fetchedAt": "2026-12-28T21:18:20.443Z",
       "status": "ok"
     },
     {
@@ -2306,7 +2306,7 @@
           "titleKoAlt": "도내 공립학교 교직원의 99·9%가 성범죄 역 유무에 대해 신고서 제출… 「일본판 DBS」개시에 앞서 조사"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:54.099Z",
+      "fetchedAt": "2026-12-28T21:18:20.504Z",
       "status": "ok"
     },
     {
@@ -2413,7 +2413,7 @@
           "titleKoAlt": "Hughes Precision, 원주민 저격수 탄약 범위로 인도 국방 능력 향상"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:53.976Z",
+      "fetchedAt": "2026-12-28T21:18:20.528Z",
       "status": "ok"
     },
     {
@@ -2511,7 +2511,7 @@
           "titleKoAlt": "인도의 LPG 수입량은 FY30까지 2,630만 톤으로 증가할 수 있습니다: 보고서"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:54.378Z",
+      "fetchedAt": "2026-12-28T21:18:20.815Z",
       "status": "ok"
     },
     {
@@ -2624,7 +2624,7 @@
           "titleKoAlt": "사이버 공격으로 인해 증가하는 인도의 취약성 노출"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:54.395Z",
+      "fetchedAt": "2026-12-28T21:18:21.029Z",
       "status": "ok"
     },
     {
@@ -2728,7 +2728,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:54.464Z",
+      "fetchedAt": "2026-12-28T21:18:21.053Z",
       "status": "ok"
     },
     {
@@ -2756,6 +2756,17 @@
         },
         {
           "id": "jagran-1",
+          "title": "PM मोदी से सीधे सवाल पूछने का मौका, 'परीक्षा पे चर्चा 2027' के लिए बिहार में शुरू हुआ पंजीकरण",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQakJYQzMwQmpNQXF2N3hfaFBDTGJ1cDZ5dlh0U0MydkdubGU3dzhOQ2FLTk51RXM2dnZxZ1FXeFZkbkRrVkk3aGlKSVBBQm1pcEhidFRNZGdMVEdwSGN2TG81NlU0TElkNVJuTzBkaWpSTjE1YVJZZlBqemNvak1Cc3FUMGVENG1wVGZMTWFNcmZISV93blN0N0RGNDR4SVNtaGlNSXlJUUtkTnltYU9mTXQtRW1xQnFFSmQzWkRCVWZVaG8?oc=5",
+          "date": "2026-12-28T21:15:00.000Z",
+          "topics": [
+            "정치·선거"
+          ],
+          "titleKo": "모디 총리에게 직접 질문할 기회, '시험 체크 2027' 등록 비하르서 시작",
+          "tr": "claude"
+        },
+        {
+          "id": "jagran-2",
           "title": "विचार शेख हसीना से डरी बांग्लादेश सरकार - Bangladesh Denies Sheikh Hasina Entry, Political Crisis",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQYXRkQjZES3VmeWNVVXlVaUdDN0RodXRIT1diM0xVdHBtbVI3WmJnY09jemdLaVYycXlMeWZsR0Z3UXduRnZxSy1ieTZybUNycGYwY0tqT3d0WmdleEFBX0QtMmM3ZzlZTjgtRXpwR3h6bmYzRWlxYWZYcWdJZUh6VFJoZnpkTHd5Ym5mcFFCd2hrTXloRDBkOEQtTzNnMnFXc1d2SXdHbkxYVFRPY3lV?oc=5",
           "date": "2026-12-28T18:20:00.000Z",
@@ -2766,7 +2777,7 @@
           "tr": "claude"
         },
         {
-          "id": "jagran-2",
+          "id": "jagran-3",
           "title": "भारत में खेलना क्यों है खास? वैभव सूर्यवंशी का जवाब दिल खुश कर देगा; पहली बॉल पर सिक्स जड़ने का राज भी खोला",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSENGcC1pNEJGbG1aa3Q1Xy1LQTMweWViOU44MWM4emVEVHl6NGFBZlFTeThveFBoM1VmN0VQZjAzOHZKM18tVDJHRVVkbGNnb1FZdGgzcGZhSS0zeXVDdWplWXZUend0QTg0TmF0amxCclNEbWR6YjJ1ZnBUNkRyRGh5aDdYdS0yVkcwSlVLRktoZGltUjZ5REhwYmFsQW1Wa29XTnFkNmFCTXJQYVRkYVBQOEc2czRpeks5MGV4X2c1WkYteDN3?oc=5",
           "date": "2026-12-28T10:38:00.000Z",
@@ -2777,7 +2788,7 @@
           "tr": "claude"
         },
         {
-          "id": "jagran-3",
+          "id": "jagran-4",
           "title": "योगी सरकार के रोजगार एवं कौशल विकास अभियान को मिलेगी नई गति, युवाओं के पास नौकरी पाने का बड़ा अवसर",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMHBrU0pVN1RDQ1BodzA5ckFIZlRCaFQ4MjBNcjdzWEppcHZPX0ZQbE5VNTAxTWE3THNBVG5zNnJFVTMteU9hYWI3cUZpS2NFUmVTdjVEWS1zcmVUa0YyV19yMDBCYTd4bjZqNXdXQUxPM0YtbVBFSlpmUFZaR29BSW1YTnJFclVmM1dmbm1LNGE5QlVnMTRVUHZYcXpWRmtiNXdEUE9iNzZQaFVMcU5sWTlpSzN0Zw?oc=5",
           "date": "2026-12-28T12:22:00.000Z",
@@ -2789,7 +2800,7 @@
           "tr": "claude"
         },
         {
-          "id": "jagran-4",
+          "id": "jagran-5",
           "title": "शौर्य चक्र से अलंकृत नौ नागरिकों को यूपी सरकार देगी मिलेंगे 35.10 लाख रुपये, एकमुश्त मिलेगी मोटी रकम",
           "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOeHdmQ19RTXdFMXI5MU9mZFlqUkdRRUtxVUV2UnpxQVg4MERqakpBSU1GZlFxbXJUXzRmTzVWdDZ2WVJMbjJNR2s5MHlubjNhVE1aOW5PZmU1SkxVZElCTjBwdHNBMmJxUUxraFRxWnFiVVQ4MkxwQjVaT1NMcWJQeUN1ZFJMRWJucHNYZjM1c0pGZ2pMbW9JNlFHb3ZXRDY3dnhiRlo3NXlkanQzdmxCQXBkS3B4MkNsaGxKRmprbmExYXlXOWlEZnNqdUxHclpqWks2U2hldk1UUHZndDVzdXItSEZjTDJGZHVyNzZ5UEVzcEVBcHU3UUpHRjRsMTJrTTNEdDhOQ2Jka0dDeGNyTlBZTXRKYk5XNzgyLUpfUQ?oc=5",
           "date": "2026-12-28T20:30:00.000Z",
@@ -2800,7 +2811,7 @@
           "tr": "claude"
         },
         {
-          "id": "jagran-5",
+          "id": "jagran-6",
           "title": "'यूपी में तीसरी बार बनेगी एनडीए सरकार': अखिलेश यादव की बयानबाजी को दानिश आजाद ने बताया राजनीतिक हताशा",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQand0WXVyS1UtOVoyYTZZYTE4N3dIdWl6T1Fpa0pHeWRSSDRKV1VmWkYzWmFyVzVJOUZSQWoxQ21aUTFlRXphUTBFV2xldVRoR0F5NU9neXY0Q1hxUzhMZHF4TC1wbm1mSWxHOWVMYzVZNWVMQXhOa0JHVlJ2QWtCWk9JQ1RiUGdZVTlLN0lXWDUxSDFJTTBOWHdHS0szcHV5S2h1Vzl0d0ZmeHF3S2pwUm0xeDJZaFZOY0oxbzFNMzI?oc=5",
           "date": "2026-12-27T14:41:00.000Z",
@@ -2811,7 +2822,7 @@
           "tr": "claude"
         },
         {
-          "id": "jagran-6",
+          "id": "jagran-7",
           "title": "काशी में जागरण वि‍मर्श के मंच पर सरकार के दावों पर व‍िपक्ष ने दी चुनौती, मंच पर स‍ियासी घमासान",
           "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQUFo4NHVkZlhPN0ZQeHgyMmNZMy1RRi1aWDY2eTVfX1ppUzd0TGFtSF85RDB5N0dHYWZ2bnVyTjZUemloSm1ZRzVyTllnTGQ0Ti1JOFh1OUlpWXpYZTFZU2RlVkFTblpTMWJjT0c3NVFpdmRoeVRsV2hYRVdDWEhRLXRDUThtUmJpd0h1ZHM0b2Y3VTR3WFpmaFZmcVd4ckw3d3l2Tkd2QVhZUE05c1FQMlRDSlZ4d2FWSW9lc2lubGd4eDRsOU1BblBMUHVqT25qS2dwWEk0YVhQNHFWMTdDWkxzdGdfZERYdklheWFSUGVJYVdVeDkyQXFPdDZnUjZVMzRhQVhKNk41TmFWd1JEMjYtMjJQakZGenVEMA?oc=5",
           "date": "2026-12-28T12:03:00.000Z",
@@ -2821,20 +2832,9 @@
           "titleKo": "바라나시 '자그란 비무르샤' 무대서 정부 주장에 野 반박, 무대 위 정치 공방 격화",
           "tr": "claude",
           "titleKoAlt": "야당은 카시(Kashi)의 Jagran Vimarsh 플랫폼에 대한 정부의 주장에 이의를 제기하고 플랫폼에서의 정치적 갈등을 제기했습니다."
-        },
-        {
-          "id": "jagran-7",
-          "title": "बस्ती में भाजपा की जन आशीर्वाद यात्रा, मनोज तिवारी और अरुण साव ने गिनाईं योगी सरकार की उपलब्धियां",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQklaM1Q5cmdpNHZUMURIY0NfZXJCcjBVbjFyeGllTUM4UldGRUpoLTlrMnFoLW9rMWdfZUZyemUxTzFwWHJRa1dmekFBdllDN1RHdG5aWDQ0S09ZQkp1RXo2MFgzZmhKYk52OVhFdk1uU3N2TC02dUNEbnlBTVR4YXZNV0pqMkZIYk5LWmYzSDNEREpPdkx3ejMzV29hbnhLMk0zZUlXNkEtTU11ZWNNeEJneHA?oc=5",
-          "date": "2026-12-28T12:58:00.000Z",
-          "topics": [
-            "정치·선거"
-          ],
-          "titleKo": "바스티서 BJP '잔 아시르바드 야트라' 진행, 마노즈 티와리·아룬 사우, 요기 정부 성과 열거",
-          "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:54.645Z",
+      "fetchedAt": "2026-12-28T21:18:21.003Z",
       "status": "ok"
     },
     {
@@ -2943,7 +2943,7 @@
           "titleKoAlt": "Yearender: \"China Buffer\" 효과: 혼란에 빠진 세계를 완충"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:54.781Z",
+      "fetchedAt": "2026-12-28T21:18:21.197Z",
       "status": "ok"
     },
     {
@@ -3059,7 +3059,7 @@
           "titleKoAlt": "중국 AI 기업, 해외 비즈니스 고객 겨냥"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:54.611Z",
+      "fetchedAt": "2026-12-28T21:18:21.239Z",
       "status": "ok"
     },
     {
@@ -3173,7 +3173,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:54.883Z",
+      "fetchedAt": "2026-12-28T21:18:21.497Z",
       "status": "ok"
     },
     {
@@ -3203,7 +3203,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:55.071Z",
+      "fetchedAt": "2026-12-28T21:18:21.455Z",
       "status": "ok"
     },
     {
@@ -3312,7 +3312,7 @@
           "titleKoAlt": "후티군, 예멘 타이즈 향해 탄도미사일 14기, 드론 발사"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:55.069Z",
+      "fetchedAt": "2026-12-28T21:18:21.696Z",
       "status": "ok"
     },
     {
@@ -3363,6 +3363,17 @@
         },
         {
           "id": "presstv-3",
+          "title": "Iran dethrone India to capture 2026 Asian Team Snooker crown",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUmFyd0s2UHVjVnl2RHplX3B3V1Zja3M2WkdEZlJmLWExZzhPU1hMVFdXVmNzcnh3bjZjT1d2eVFTQ0Q0ck5EQUl3aUFpS1hiOC1MMU1BRXNYNkh3aFpqV1lDZDlGRHJTQ1UxTVRwYnJKSzRoTFpJaDB6X3VUcURUNE5FS2NQWWdlQkdMcmVjZGVsZXUwSExmRW84cWp3RHBEQ0NPbUhlM19KNVY0ZkFGRQ?oc=5",
+          "date": "2026-12-27T13:22:20.000Z",
+          "topics": [
+            "외교·안보"
+          ],
+          "titleKo": "이란, 2026 아시아 팀 스누커 왕좌 차지…인도 제쳐",
+          "tr": "claude"
+        },
+        {
+          "id": "presstv-4",
           "title": "Iran’s power generation capacity hits 110,000 MW, driven by domestic manufacturing",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOd3d6X1pCTUVUQlVrR2tQaWFLcFdaLTktWlphTTc3ZWNiNUlqSXNxeEttbkxQOHdnaXZ6cElIc1lPdUdCNFUxYTVCR1JXZXVoNGoxWlVfSXA0bVM0V1cyLVNvR3BjT0tQdFVFQldjTFY1WE1RZEptTGgwRXJQazVvV1hUTWxiYjdCSllod1FNbnJZeUl3R1RHaG1yTnIyZVp3bE5xcXlVUGlZVnYwZzZGM2xpSWlqakNoeVI1QWxsd0VLTkhFZkF0SUhodw?oc=5",
           "date": "2026-12-26T19:39:47.000Z",
@@ -3374,7 +3385,7 @@
           "tr": "claude"
         },
         {
-          "id": "presstv-4",
+          "id": "presstv-5",
           "title": "Iran Navy warns of ‘irreparable consequences’ after third tanker catches fire in Strait of Hormuz",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaWs3REZvYVQxdXBwdWpFYlFVZEJ2d3ltQU9ReWNzdzg1QnppWXp4NTJsaVRQZlM5MHloZXVBWU5pRS1PZ0NSYnJXei16UjQwdG9iZkMwYVZ3VnhWYjZCaXpnSEVSbFlJd0xyMDl3Vk55UjhtVzRacDZqRktuMjZvdWJhTlRGYUdHNkZUeEZyUWpIT0gwWVlKZjI3aFFva1lSamNHV3lXR1RDdF8wUTlTOXhEcUJuLTZram9DVXBtY0h0RXhtdFN5U1ZNN25IU2ZVclltU3RHOTQzdHZ4YUMwR2hOLWxDQQ?oc=5",
           "date": "2026-12-26T10:23:55.000Z",
@@ -3385,7 +3396,7 @@
           "tr": "claude"
         },
         {
-          "id": "presstv-5",
+          "id": "presstv-6",
           "title": "Iran-Iraq trade chamber seeks $20 billion floor, up from $12–16 billion",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaWlfXzZDMG9HXzRmcFNUOC1zMjgwY2ZZaUplQzNaXy1WOFZ0Q0NYNGFRNDlSWXUxU3dOVzR0T0ctVm82Y2R1amNhRjJoek1Ub1Mya1FFYVdiYmVnY2p5LUVOdExDeDNmcnloaG1zcE5XYW1Ea29CRi03N001TW5vX3ZpVER0dzBJckU5QUxFaVc3NW1aSTNTMFRnVzFnc1hXcTIxaWNYOWpTbk8tbmhSUjVTeVBLWG9KZjJj?oc=5",
           "date": "2026-12-27T05:11:29.000Z",
@@ -3397,7 +3408,7 @@
           "tr": "google"
         },
         {
-          "id": "presstv-6",
+          "id": "presstv-7",
           "title": "Israeli attacks kill five Palestinians, including two children, as Gaza death toll nears 75,000",
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQXhYTFZ1UWhsaERsMFZSZFY3UGNYTE9BeW5EZGoyRFBLczFOWkthaDZCQzlRb2lCVjd3eTBoaWFBelJDQ1BXUVhpRElmbjdjVlZmWVVHNTN3Q3pQMFNpZVpFZGFTbXVxNk9OTEV6eUxPaU0zRnZQTDRpQXhFV29jUUNaTEpHWW1EWWlMSmdUYzlTeks0V05Wai1WTjREZEVuWjROSTZRTmQ3UkdDc0pSQlRRSERQZS12a0dCX3F1MTl6UTEwOTlwVktudWNYbmlfb1lrU2tiRFdZMHdP?oc=5",
           "date": "2026-12-27T18:58:14.000Z",
@@ -3407,20 +3418,9 @@
           ],
           "titleKo": "이스라엘 공격에 팔레스타인인 5명 사망(어린이 2명 포함), 가자 사망자 7만 5천 명 육박",
           "tr": "claude"
-        },
-        {
-          "id": "presstv-7",
-          "title": "Hezbollah lays senior commander Mohammad Ali Sharaf to rest",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmh4dHpaRWNJY3dtTkFYV1lPYlViVnBMeGlUQkZNWGFvVlJvZVBFTG9zWDFtTDNvYWFNMWM5SlFYVTJ3U3ZMN29nYTBvM2RzblV1bzIwTVBtQ3VyaTRUTmhpaVh0RldnTGl2cS1ueGFENnFscEtpZ09wZGpaUGVQaFotYzZkX1pPdldlY0oxQjkyVWVmWmlnYkh1OHNYTzBVMmpET05JTEN4QVhMczNMRk9xU25nQ1k?oc=5",
-          "date": "2026-12-28T01:47:06.000Z",
-          "topics": [
-            "금리·물가"
-          ],
-          "titleKo": "헤즈볼라, 고위 지휘관 모함마드 알리 샤라프 안장",
-          "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:55.009Z",
+      "fetchedAt": "2026-12-28T21:18:21.491Z",
       "status": "ok"
     },
     {
@@ -3531,7 +3531,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:55.251Z",
+      "fetchedAt": "2026-12-28T21:18:21.886Z",
       "status": "ok"
     },
     {
@@ -3595,7 +3595,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-28T21:15:55.359Z",
+      "fetchedAt": "2026-12-28T21:18:21.834Z",
       "status": "ok"
     }
   ],
@@ -3606,13 +3606,13 @@
     "byClaude": 248,
     "claude": {
       "run": {
-        "titles": 8,
-        "usd": 0.00042040000000000003,
+        "titles": 3,
+        "usd": 0.0002945,
         "rejected": 1,
         "stopped": null
       },
       "month": "2026-12",
-      "monthUsd": 0.2311,
+      "monthUsd": 0.2317,
       "limitUsd": 2
     },
     "korea": {
