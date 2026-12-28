@@ -42,6 +42,16 @@ jobs:
           CLAUDE_PRICE_OUT: ${{ vars.CLAUDE_PRICE_OUT }}
           PREVIOUS_DATA_URL: ${{ steps.pages.outputs.base_url }}/data/news.json
         run: node scripts/collect.mjs
+      - name: Collect economy and AI news (does not block the briefing)
+        continue-on-error: true
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MONTHLY_USD: ${{ vars.CLAUDE_MONTHLY_USD }}
+          CLAUDE_MAX_TITLES_PER_RUN: ${{ vars.CLAUDE_MAX_TITLES_PER_RUN }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
+          CLAUDE_PRICE_IN: ${{ vars.CLAUDE_PRICE_IN }}
+          CLAUDE_PRICE_OUT: ${{ vars.CLAUDE_PRICE_OUT }}
+        run: node scripts/extra.mjs
       - name: Check data
         run: node scripts/check.mjs
       - name: KakaoTalk / SMS text (always)
@@ -51,6 +61,7 @@ jobs:
         run: |
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
+          [ -f public/data/extra.json ] && git add public/data/extra.json
           git add public/data/news.json public/data/news.js public/data/history.json data/translation-spend.json
           git diff --cached --quiet || git commit -m "data: $(date -u +%FT%TZ)"
           git pull --rebase -X ours origin main || true

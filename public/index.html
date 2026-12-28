@@ -69,7 +69,7 @@ select.chip{appearance:none;-webkit-appearance:none;padding-right:12px}
 .silent{font-size:13px;color:var(--sub);padding:8px 2px 4px}
 .silent b{color:var(--ink)}
 .views{display:flex;gap:4px;background:var(--seg);border-radius:12px;padding:3px;margin:2px 0 10px}
-.views button{flex:1;padding:8px 0;border-radius:9px;font-size:14.5px;font-weight:700;color:var(--sub)}
+.views button{flex:1 1 auto;padding:8px 6px;white-space:nowrap;border-radius:9px;font-size:14.5px;font-weight:700;color:var(--sub)}
 .views button.on{background:var(--card);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
 .bhead{padding:16px 2px 6px}
 .bhead .k{font-size:12px;font-weight:800;color:var(--green);letter-spacing:.06em}
@@ -218,7 +218,7 @@ details.src a b{color:var(--ink);font-weight:600}
 .bactions{display:flex;justify-content:flex-end;border-top:1px solid var(--line);margin-top:12px;padding-top:8px}
 .bactions .share{position:static;min-width:56px;min-height:40px;padding:6px 12px;border-radius:8px}
 @media(min-width:1000px){.country-brief .bglance{padding:12px 18px 8px}.country-brief .bi{padding:22px 26px 16px}}
-@media(max-width:759px){.bhead{padding-top:12px}.bhead h2{font-size:21px}.views button{min-height:44px}.bi{padding:16px 16px 12px}.bactions .share{min-height:44px}}
+@media(max-width:759px){.bhead{padding-top:12px}.bhead h2{font-size:21px}.views button{min-height:44px;font-size:14px}.bi{padding:16px 16px 12px}.bactions .share{min-height:44px}}
 
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);font-size:13.5px;font-weight:600;padding:9px 16px;border-radius:99px;z-index:20;box-shadow:0 4px 16px rgba(0,0,0,.18)}
 .bnote{font-size:12.5px;color:var(--faint);line-height:1.6;padding:10px 2px}
@@ -278,8 +278,12 @@ dialog td{padding:6px 4px;border-top:1px solid var(--line)}
 .mk-nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:8px 16px}
 .mk-nav button{flex:none;font-size:13.5px;font-weight:700;color:var(--sub);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 12px}
 .mk-note{margin:2px 0 0;font-size:12.5px;color:var(--faint)}
-#marketUI section{scroll-margin-top:56px}#marketUI h2{font-size:18px;margin:20px 0 8px}#marketUI h2 small{font-size:12px;font-weight:500;color:var(--faint);margin-left:8px}
-.mk-w{min-height:120px}.mk-attr{font-size:11.5px;color:var(--faint);text-align:right;padding-top:4px}.mk-attr a{text-decoration:underline}
+#marketUI section{scroll-margin-top:56px}#marketUI h2,#aiUI h2{font-size:18px;margin:20px 0 8px}#marketUI h2 small,#aiUI h2 small{font-size:12px;font-weight:500;color:var(--faint);margin-left:8px}
+.mk-w{min-height:120px}
+.mk-kr{margin-bottom:10px}.mk-kr table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;font-size:15px}
+.mk-kr th{font-size:12px;font-weight:500;color:var(--faint);text-align:right;padding:9px 6px}.mk-kr td{text-align:right;padding:12px 6px;border-top:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
+.mk-kr th:first-child,.mk-kr td:first-child{text-align:left;padding-left:14px}.mk-kr th:last-child,.mk-kr td:last-child{padding-right:14px}.mk-kr .up{color:#0a8f6a}.mk-kr .dn{color:#d9414f}
+.mk-off{color:var(--green);margin-right:6px}.mk-attr{font-size:11.5px;color:var(--faint);text-align:right;padding-top:4px}.mk-attr a{text-decoration:underline}
 .mk-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
 .mk-list{background:var(--card);border-radius:14px;padding:4px 14px}
 .mk-item{display:block;padding:11px 0;border-top:1px solid var(--line);font-size:15px;font-weight:600;line-height:1.45}.mk-item:first-child{border-top:0}
@@ -317,9 +321,10 @@ dialog td{padding:6px 4px;border-top:1px solid var(--line)}
 </div></header>
 <nav class="tabs" aria-label="지역"><div class="wrap" id="countries"></div></nav>
 <main class="wrap">
-  <div class="views" role="tablist"><button data-view="brief" role="tab">이슈 브리핑</button><button data-view="raw" role="tab">원자료 · 헤드라인</button><button data-view="market" role="tab">경제·시장</button></div>
+  <div class="views" role="tablist"><button data-view="brief" role="tab">이슈 브리핑</button><button data-view="raw" role="tab">원자료 · 헤드라인</button><button data-view="market" role="tab">경제·시장</button><button data-view="ai" role="tab">AI</button></div>
   <div id="brief"></div>
   <div id="marketUI" hidden></div>
+  <div id="aiUI" hidden></div>
   <div id="rawUI">
   <div class="searchrow" id="searchRow" hidden><input id="search" type="search" placeholder="제목 검색 (예: 금리, 우크라이나)" aria-label="제목 검색"></div>
   <div class="bar">
@@ -359,7 +364,7 @@ const LANES={
 const state={view:'brief',issue:null,country:'all',eco:false,original:false,period:24,search:'',topic:null,feeds:[],updated:null,loading:true};
 try{const v=JSON.parse(localStorage.getItem('wd-ui-v3')||'{}');state.original=!!v.original;state.eco=!!v.eco;if(COUNTRIES[v.country]||v.country==='all')state.country=v.country;}catch{}
 if(COUNTRIES[location.hash.slice(1)])state.country=location.hash.slice(1);
-if(location.hash==='#market')state.view='market';
+if(location.hash==='#market'||location.hash==='#ai'){state.view=location.hash.slice(1);state.country='all';}
 const save=()=>{try{localStorage.setItem('wd-ui-v3',JSON.stringify({original:state.original,eco:state.eco,country:state.country}))}catch{}};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -557,8 +562,10 @@ function renderBrief(){
   h+='<p class="bnote">이 브리핑은 '+(state.feeds.length||25)+'개 매체가 최근 3일 동안 낸 기사 제목을 원문으로 읽고, 주요 사실은 웹 검색으로 확인해 Claude가 매일 아침 작성합니다. 기사 본문 전체를 읽은 것은 아니므로, 판단이 필요하면 근거 기사 원문을 확인하세요. 진영 꼬리표는 매체 성향의 대략적 구분입니다.</p></div></div>';
   el.innerHTML=h;if(typeof jumpIfPending==='function')jumpIfPending();
 }
+const WHOLE=v=>v==='market'||v==='ai'; // '전체'에서만 보이는 탭
 function render(){
-  document.querySelectorAll('[data-view]').forEach(b=>{b.classList.toggle('on',b.dataset.view===state.view);b.setAttribute('aria-selected',b.dataset.view===state.view)});
+  if(state.country!=='all'&&WHOLE(state.view))state.view='brief';
+  document.querySelectorAll('[data-view]').forEach(b=>{b.hidden=WHOLE(b.dataset.view)&&state.country!=='all';b.classList.toggle('on',b.dataset.view===state.view);b.setAttribute('aria-selected',b.dataset.view===state.view)});
   $('rawUI').hidden=state.view!=='raw';renderBrief();Market.render();
   $('countries').innerHTML=[['all','전체'],...Object.entries(COUNTRIES).map(([k,v])=>[k,v[0]])].map(([k,n])=>'<button data-country="'+k+'" class="'+(state.country===k?'on':'')+'" aria-pressed="'+(state.country===k)+'">'+n+'</button>').join('');try{const on=$('countries').querySelector('.on');if(on&&$('countries').scrollWidth>$('countries').clientWidth)on.scrollIntoView({block:'nearest',inline:'center'});}catch{}
   $('ecoBtn').classList.toggle('on',state.eco);$('ecoBtn').setAttribute('aria-pressed',state.eco);
@@ -588,7 +595,7 @@ async function load(){
 }
 document.addEventListener('click',e=>{
   const b=e.target.closest('[data-view],[data-country],[data-topic],[data-issue],#clearTopic,#closeIssue');if(!b)return;
-  if(b.dataset.view){state.view=b.dataset.view;try{if(state.view==='market')history.replaceState(null,'','#market');else if(location.hash==='#market')history.replaceState(null,'',state.country==='all'?location.pathname:'#'+state.country)}catch{}window.scrollTo({top:0});save();render();return;}
+  if(b.dataset.view){state.view=b.dataset.view;try{if(WHOLE(state.view))history.replaceState(null,'','#'+state.view);else if(WHOLE(location.hash.slice(1)))history.replaceState(null,'',state.country==='all'?location.pathname:'#'+state.country)}catch{}window.scrollTo({top:0});save();render();return;}
   if(b.id==='clearTopic'){state.topic=null;}
   else if(b.id==='closeIssue'){state.issue=null;}
   else if(b.dataset.issue){state.issue=state.issue===b.dataset.issue?null:b.dataset.issue;state.topic=null;window.scrollTo({top:0});}
@@ -666,9 +673,9 @@ document.addEventListener('change',e=>{if(e.target.id==='bdate')loadBrief(e.targ
 $('period').onchange=e=>{state.period=+e.target.value;render();};
 let t;$('search').oninput=e=>{clearTimeout(t);t=setTimeout(()=>{state.search=e.target.value;render();},150);};
 $('searchBtn').onclick=()=>{const r=$('searchRow');r.hidden=!r.hidden;if(!r.hidden)$('search').focus();else{$('search').value='';state.search='';render();}};
-$('refresh').onclick=load;
+$('refresh').onclick=()=>{Market.refresh();load();};
 $('how').onclick=$('sourcesBtn').onclick=()=>$('info').showModal();$('closeInfo').onclick=()=>$('info').close();
-window.addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(k==='market'){state.view='market';render();return;}if(COUNTRIES[k]){state.country=k;render();}});
+window.addEventListener('hashchange',()=>{const k=location.hash.slice(1);if(WHOLE(k)){state.view=k;state.country='all';render();return;}if(COUNTRIES[k]){state.country=k;render();}});
 // 날짜는 보는 날 기준, 매체 수는 받은 데이터 기준으로 자동 표시
 // 머리글: 가장 최근 기사 업데이트 일시(한국 시간). 업데이트 정보가 아직 없으면 오늘 날짜
 function setToday(){try{if(state.feeds.length)$('footN').textContent=state.feeds.length}catch{}
