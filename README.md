@@ -15,7 +15,7 @@
 - 시세: TradingView 위젯(지연 가능, 키 불필요). 변동률과 변화량이 한 화면에 보입니다. 선물 구역은 CFD 참고가이고, 코스피·코스닥은 아래 방식으로 직접 받습니다.
 - 코스피·코스닥·삼성전자·SK하이닉스(`scripts/quotes.mjs`): TradingView 위젯이 한국거래소 시세를 제공하지 않아, 정기 수집 때와 장중 10분마다(속보 감시가 `live` 브랜치에 덮어씀) Yahoo Finance(실패 시 네이버 증권)에서 받은 원화 값을 기준 시각과 함께 표시합니다. 비공식 접근이라 막힐 수 있습니다.
 - 경제 뉴스: Bloomberg·WSJ·CNBC·FT·Economist·한국경제·매일경제·연합인포맥스·니혼게이자이·차이신에서 경제·시장 검색어로 따로 모으고, 제목에 경제 낱말이 있는 기사만 씁니다. 아침 검수는 거치지 않습니다. 중요도순(함께 다룬 매체 수, 금리·관세 등 주제, 급변 낱말, 최신성)이며 비슷한 제목은 섞어 놓습니다. 휴대폰은 위쪽 '시세 | 뉴스'로 전환하고, 폭 1000px 이상에서는 왼쪽 시세·오른쪽 뉴스입니다.
-- AI 소식: 회사 공식 발표(OpenAI·Anthropic·Google·DeepMind·Meta·Microsoft·NVIDIA, 14일)와 기술 매체(TechCrunch·The Verge·MIT Technology Review·Ars Technica·VentureBeat, 4일). 분야는 제목 키워드로 나누고, 화면에서는 중요도순(함께 보도한 매체 수, 분야, 큰 사건·출시 낱말, 주요 회사, 최신성)으로 놓습니다. 팁·회고·에세이는 아래로 내립니다.
+- AI 소식: 회사 공식 발표(OpenAI·Anthropic·Google·DeepMind·Meta·Microsoft·NVIDIA, 14일)와 기술 매체(TechCrunch·The Verge·MIT Technology Review·Ars Technica·VentureBeat, 4일). 분야는 제목 키워드로 나누고, 화면에서는 중요도순(함께 보도한 매체 수, 분야, 큰 사건·출시 낱말, 주요 회사, 최신성)으로 놓습니다. 팁·회고·에세이는 아래로 내립니다. '전체'에서는 주요 소식 3건 뒤에 분야별로 묶어 보입니다.
 - 번역은 브리핑용 수집과 같은 월 한도를 함께 씁니다. 주소 끝에 `#market` 또는 `#ai`를 붙이면 바로 열립니다.
 
 ## 긴급 속보

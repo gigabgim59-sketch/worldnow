@@ -117,8 +117,17 @@ const Market=(()=>{
     const f=F[k],all=k==='ai'?rankAI(items(k)):rankEcon(items(k)),L=all.filter(a=>f.cat==='전체'||a.cat===f.cat||(f.cat==='공식 발표'&&a.kind==='official'));
     const cats=k==='ai'?['전체','공식 발표',...AI_CATS.filter(c=>c!=='그 밖의 소식'||all.some(a=>a.cat===c))]:['전체',...CATS.map(c=>c[0]),'기타'];
     root.querySelector('.mk-chips').innerHTML=cats.map(c=>'<button data-mkf="'+k+'" data-mkcat="'+c+'" class="chip'+(c===f.cat?' on':'')+'" aria-pressed="'+(c===f.cat)+'">'+c+'</button>').join('');
-    root.querySelector('.mk-list').innerHTML=(L.length?L.slice(0,f.limit).map(a=>'<a class="mk-item" href="'+esc(/^https?:/.test(a.url)?a.url:'#')+'" target="_blank" rel="noopener noreferrer"><div dir="auto">'+esc(a.t)+'</div><small>'
-        +(a.kind==='official'?'<b class="mk-off">공식</b>':'')+esc([a.cat,a.country,a.outlet,a.cover>1?'관련 보도 '+a.cover+'곳':'',rel(a.date)].filter(Boolean).join(' · '))+'</small></a>').join('')
+    const row=(a,bare)=>'<a class="mk-item" href="'+esc(/^https?:/.test(a.url)?a.url:'#')+'" target="_blank" rel="noopener noreferrer"><div dir="auto">'+esc(a.t)+'</div><small>'
+        +(a.kind==='official'?'<b class="mk-off">공식</b>':'')+esc([bare?'':a.cat,a.country,a.outlet,a.cover>1?'관련 보도 '+a.cover+'곳':'',rel(a.date)].filter(Boolean).join(' · '))+'</small></a>';
+    const box=root.querySelector('.mk-list'),secs=k==='ai'&&f.cat==='전체'&&L.length>0;box.classList.toggle('ai-secs',secs);
+    if(secs){ // AI 전체: 주요 소식 3건 → 분야별 묶음(분야마다 중요한 것부터 4건)
+      const used=new Set(),top=[];for(const a of L){if(top.length<3&&!used.has(a.cat)){used.add(a.cat);top.push(a);}} // 서로 다른 분야에서 하나씩
+      const rest=L.filter(a=>!top.includes(a));
+      box.innerHTML='<div class="ai-sec ai-top"><h3>지금 주요 소식</h3>'+top.map(a=>row(a)).join('')+'</div>'
+        +AI_CATS.map(c=>{const all=rest.filter(a=>a.cat===c),n=L.filter(a=>a.cat===c).length,show=c==='그 밖의 소식'?2:4;if(!all.length)return '';
+          return '<div class="ai-sec"><h3>'+c+'<span>'+n+'건</span></h3>'+all.slice(0,show).map(a=>row(a,true)).join('')+(n>show?'<button class="mk-more" data-mkf="ai" data-mkcat="'+c+'">'+c+' 전체 보기</button>':'')+'</div>';}).join('');
+      return;}
+    box.innerHTML=(L.length?L.slice(0,f.limit).map(a=>row(a)).join('')
         :'<div class="none">'+(exLoading?'불러오는 중':exError?'소식을 불러오지 못했습니다.':extra?'해당 소식이 없습니다.':'아직 모은 소식이 없습니다.')+'</div>')
       +(L.length>f.limit?'<button class="mk-more" data-mkf="'+k+'" data-mkmore>더 보기</button>':'');
   }
@@ -135,7 +144,7 @@ const Market=(()=>{
     if(b.dataset.mkpane){setPane(b.dataset.mkpane);window.scrollTo({top:0});return;}
     if(b.dataset.mk){document.getElementById('mk-'+b.dataset.mk).scrollIntoView({behavior:'smooth',block:'start'});return;}
     const f=F[b.dataset.mkf];if(b.dataset.mkcat){f.cat=b.dataset.mkcat;f.limit=20;}else f.limit+=20;
-    list(b.dataset.mkf);});
+    list(b.dataset.mkf);if(b.closest('.ai-sec')||b.classList.contains('mk-more')&&b.dataset.mkcat)window.scrollTo({top:0});});
   setInterval(()=>{if(!document.hidden&&state.view==='market')loadLive();},5*60*1000);
   return {render,refresh:()=>{exAt=0;liveAt=0;render();},theme:()=>{if(state.view==='market')render();}};
 })();
