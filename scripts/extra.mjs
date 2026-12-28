@@ -44,7 +44,7 @@ const ECON_RE={
   ko:/증시|주가|주식|코스피|코스닥|나스닥|다우|상장|공모|환율|달러|엔화|위안|금리|국채|채권|물가|인플레|연준|한은|한국은행|수출|수입|무역|관세|경기|성장률|GDP|유가|원유|금값|구리|원자재|비트코인|가상자산|실적|영업익|영업이익|매출|투자|펀드|ETF|반도체|은행|부동산|집값|고용|세제|배당|인수|합병/,
   ja:/株|円相場|円安|円高|為替|金利|日銀|物価|インフレ|国債|債券|決算|利益|原油|景気|GDP|貿易|輸出|輸入|関税|投資|市場|上場|買収|FRB|ドル|賃金|銀行|半導体/
 };
-const DROP=/스포츠|프로야구|축구|연예|아이돌|드라마|운세|포토|\[인사|\[부고|이벤트|horoscope|recipe|crossword|podcast|stock price today|stock quote|share price|サッカー|野球|占い|おくやみ|deals? (of the day|on)|best .* (deals|gifts)|% off\b|promo code|coupon|순매[수도]\s?상위|등 순매[수도]|^\[표\]|매경TEST|適時開示|^final trades|^trade tracker|^market open:|market talk$|^[-–—]|liveability index|pornograph/i;
+const DROP=/스포츠|프로야구|축구|연예|아이돌|드라마|운세|포토|\[인사|\[부고|이벤트|horoscope|recipe|crossword|podcast|stock price today|stock quote|share price|サッカー|野球|占い|おくやみ|deals? (of the day|on)|best .* (deals|gifts)|% off\b|promo code|coupon|순매[수도]\s?상위|등 순매[수도]|^\[표\]|매경TEST|適時開示|^final trades|^trade tracker|^market open:|market talk$|^[-–—]|liveability index|pornograph|we['’]?re hiring|now hiring|job (?:opening|description)|^(?:senior|staff|lead) (?:ai )?(?:reporter|writer|editor|engineer)|채용 공고/i;
 
 const AI_WORD=/\bA\.?I\b|artificial intelligence|openai|anthropic|chatgpt|claude|gemini|copilot|\bllms?\b|chatbot|\bagents?\b|agentic|machine learning|neural|nvidia/i;
 const unx=s=>s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1').replace(/&#x([0-9a-f]+);/gi,(_,n)=>String.fromCodePoint(parseInt(n,16))).replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(+n)).replace(/&quot;/g,'"').replace(/&apos;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&');
@@ -108,7 +108,7 @@ async function quote([code,name]){
   return null;
 }
 
-const bad=ko=>!ko||/[\u4e00-\u9fff]/.test(ko.replace(/[美中日韓英北獨佛]/g,''))||(ko.match(/[가-힣]/g)||[]).length<4||(ko.match(/[\u3040-\u30FF]/g)||[]).length>=3;
+const bad=ko=>!ko||/정정:|아래는|[가-힣][a-z]{2,}/.test(ko)||/[\u4e00-\u9fff]/.test(ko.replace(/[美中日韓英北獨佛]/g,''))||(ko.match(/[가-힣]/g)||[]).length<4||(ko.match(/[\u3040-\u30FF]/g)||[]).length>=3;
 async function translateAll(items,previous){
   const cache=await read('.cache/translations-extra.json')||{},key=a=>a.lang+':'+a.title;
   for(const a of [...(previous?.econ||[]),...(previous?.ai||[])])if(a.titleKo&&a.tr&&!cache[key(a)])cache[key(a)]=[a.titleKo,a.tr];
