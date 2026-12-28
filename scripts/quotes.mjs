@@ -8,7 +8,9 @@ export const LIST=[
   {code:'005930',name:'삼성전자',y:'005930.KS',n:'stock/005930'},{code:'000660',name:'SK하이닉스',y:'000660.KS',n:'stock/000660'}
 ];
 const num=x=>typeof x==='number'?x:parseFloat(String(x??'').replace(/,/g,''));
-const make=(s,price,change,pct,at,via)=>{const d=s.index?100:1,q={code:s.code,name:s.name,...(s.index?{index:true}:{}),price:Math.round(price*d)/d,change:Math.round(change*d)/d,pct:+pct.toFixed(2),at:new Date(at).toISOString(),via};
+// 장 마감(15:30) 뒤에 붙는 자료 시각은 마감 시각으로 적는다.
+const shut=t=>{const k=new Date(+new Date(t)+9*3600000),m=k.getUTCHours()*60+k.getUTCMinutes();return m>930?+new Date(t)-(m-930)*60000:t;};
+const make=(s,price,change,pct,at,via)=>{const d=s.index?100:1,q={code:s.code,name:s.name,...(s.index?{index:true}:{}),price:Math.round(price*d)/d,change:Math.round(change*d)/d,pct:+pct.toFixed(2),at:new Date(shut(at)).toISOString(),via};
   if(!(q.price>0)||!Number.isFinite(q.change)||!Number.isFinite(q.pct)||Math.abs(q.pct)>31)throw Error('값 이상 '+JSON.stringify(q));return q;};
 export function yahooQuote(j,s){
   const r=j.chart.result[0],m=r.meta,price=num(m.regularMarketPrice),day=t=>new Date(t*1000+9*3600000).toISOString().slice(0,10),last=day(m.regularMarketTime);
