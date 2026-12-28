@@ -66,8 +66,13 @@ jobs:
           git diff --cached --quiet || git commit -m "data: $(date -u +%FT%TZ)"
           git pull --rebase -X ours origin main || true
           git push || true
-      - name: Make browsers load the current script (배포본에만 적용)
-        run: sed -i "s#src=\"market.js\"#src=\"market.js?v=${GITHUB_SHA::8}\"#" public/index.html && grep -o 'market.js?v=[0-9a-f]*' public/index.html
+      # 배포본에만 적용: 화면 코드가 바뀌면 버전이 바뀌고, 열려 있던 옛 화면이 스스로 새로 열린다.
+      - name: Stamp the page version
+        run: |
+          V=$(cat public/index.html public/market.js | sha256sum | cut -c1-10)
+          sed -i "s#src=\"market.js\"#src=\"market.js?v=$V\"#; s#const BUILD='dev'#const BUILD='$V'#" public/index.html
+          echo "$V" > public/version.txt
+          [ "$(grep -c "$V" public/index.html)" -ge 2 ]
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
