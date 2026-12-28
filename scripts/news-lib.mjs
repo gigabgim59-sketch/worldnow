@@ -49,6 +49,7 @@ function screen(raw,s){
   if(title.length<(['ja','ko'].includes(s.lang)?10:20)||/(?:\.\.|…)$/.test(title)||SKIP.test(title)||(s.lang==='ja'&&/サッカー|野球|大相撲|プロ野球|甲子園|ゴルフ|テニス|バスケット|ラグビー|芸能|占い|レシピ|競馬/.test(title)))return null;
   if(s.country==='kr'&&/스포츠|프로야구|축구|연예|아이돌|드라마|운세|레시피|부동산 매물/.test(title))return null;
   if(s.id==='republic'&&!/india|indian|modi|bjp|delhi|mumbai|rupee|\brbi\b/i.test(title))return null;
+  if(s.id==='presstv'&&(/^error loading media/i.test(title)||!/[a-z]/.test(title)))return null; // 재생 오류 문구, 대문자뿐인 영상·표 제목
   if(s.id==='tass'&&!/russia|russian|putin|kremlin|moscow|lavrov/i.test(title))return null;
   if(s.titleMust&&!new RegExp(s.titleMust,'i').test(title))return null; // 다른 나라 매체가 본 이 나라: 제목에 관련어가 있어야 함
   const tags=topicOf(title,s.lang);if(!tags.length)return null;
