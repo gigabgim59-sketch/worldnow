@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T21:21:50.482Z",
+ "generatedAt": "2026-12-28T21:27:39.724Z",
  "quotes": [
   {
    "code": "KS11",
@@ -9,8 +9,8 @@
    "price": 5139.09,
    "change": -107.34,
    "pct": -2.05,
-   "at": "2026-12-28T06:30:00.000Z",
-   "via": "네이버 증권"
+   "at": "2026-12-28T06:30:40.000Z",
+   "via": "Yahoo Finance"
   },
   {
    "code": "KQ11",
@@ -19,8 +19,8 @@
    "price": 737.7,
    "change": 0.47,
    "pct": 0.06,
-   "at": "2026-12-28T06:30:00.000Z",
-   "via": "네이버 증권"
+   "at": "2026-12-28T06:30:40.000Z",
+   "via": "Yahoo Finance"
   },
   {
    "code": "005930",
@@ -42,6 +42,17 @@
   }
  ],
  "econ": [
+  {
+   "source": "wsj",
+   "outlet": "WSJ",
+   "country": "미국",
+   "lang": "en",
+   "title": "China Industrial Profit Growth Slows in November",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDBGeE1BYjJpYTNvVDJINldiWHZhbndjWUZtd0xEc0VGc1BsMXRhaXh2a0liMjkzdlFrQmpxX1VDdlpha3JvbzJpamxrMjlnNUVkbEZrOUcwNTFGSk9laENGTkNIVUZJQi1ibThIX2VKX0dJZUtyeE0yeFppYXZTbnh2cmtiSnQ0MGdVeTRVMA?oc=5",
+   "date": "2026-12-28T21:25:05.000Z",
+   "titleKo": "중국 11월 산업이익 증가세 둔화",
+   "tr": "claude"
+  },
   {
    "source": "mk",
    "outlet": "매일경제",
@@ -168,6 +179,16 @@
    "date": "2026-12-28T20:33:29.000Z",
    "titleKo": "소녀들이 가장 많이 하는 인기 스포츠…사모펀드의 노다지",
    "tr": "claude"
+  },
+  {
+   "source": "infomax",
+   "outlet": "연합인포맥스",
+   "country": "한국",
+   "lang": "ko",
+   "title": "美 국채 입찰, 연말 맞아 한날 두건…2년물·5년물 모두 수요 부진",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aUUNzVE1mNzRVVzJ2d1RhWThLT3ZUZDN4c1kwWWUyUVZLLVNwUV9BeDFRcFZscXVGM3Bkb25UZnlyNGNIeFZGR2M2OWtpNDFuZnZwQW9xNDJqWTVlc0dWV3hsWkM3NlJHSnhIZ3BLMmg?oc=5",
+   "date": "2026-12-28T20:29:53.000Z",
+   "titleKo": "美 국채 입찰, 연말 맞아 한날 두건…2년물·5년물 모두 수요 부진"
   },
   {
    "source": "cnbc",
@@ -386,27 +407,6 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTGhkZHlyUmc4NUdJV0FSNmZHRFltVEwxelZsbVFmV1ViNnZxS1AtNzkwd0xKdnE4aWZiYVFqeGdGei1RanBYOG9DOFRuanN0b3RYeVQ1bUh5dDROdE85NDAySy1ubDl3MzllREc4SjVJUGFlMmcyakdveTR0Vmx3ZzBPa291UFpBZUdlNlE0MkhZbHNNZktzNWRZSVo5X2M?oc=5",
    "date": "2026-12-28T18:52:10.000Z",
    "titleKo": "짐 마스투르조 \"분산투자와 AI 거래에 대해 말하다\"",
-   "tr": "claude"
-  },
-  {
-   "source": "infomax",
-   "outlet": "연합인포맥스",
-   "country": "한국",
-   "lang": "ko",
-   "title": "[뉴욕 금가격] 위험회피 속 달러 강세에 하락…1.3%↓",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBoVGpiUVpaZEJXaTd6MDhkZ3pzeWw1MWxSVDFIa1Jnb3YwYkxVZnQyZVJKa2NaRV9YR2xoSmFMOU54UUM5aFdLbWhyaUduS1diN29oWUVQYVF4X2o2ZEFIM0tUQ3R1TmtKWVJKNXZJSVM?oc=5",
-   "date": "2026-12-28T18:48:29.000Z",
-   "titleKo": "[뉴욕 금가격] 위험회피 속 달러 강세에 하락…1.3%↓"
-  },
-  {
-   "source": "wsj",
-   "outlet": "WSJ",
-   "country": "미국",
-   "lang": "en",
-   "title": "The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnFTdHRwSlprVjJJeDVXd0RoVVltRGdUdThIYUNIZ1ZrcExWTTZxa3E5SEdhelZlczVuRHdNbm85Z1dJNU1feVZtYmNXNUV1b2dsWFR3MDRWeGsxbENPTlhxNEp5QkZHZmR0THZLbEJwd0ZwV2haeUtOTEk4S0ZPMlRtQVpnUzZfNTBESjgtYWpYYVpCa2xzWEt2b2Y0ZWliNV83QmhSSDc5RHRlbmRpLUEwemZSb3RpOGNjcmxEZ1Q?oc=5",
-   "date": "2026-12-28T18:45:35.000Z",
-   "titleKo": "미중, 무역 휴전 6개월 연장 합의",
    "tr": "claude"
   },
   {
@@ -699,17 +699,6 @@
    "tr": "claude"
   },
   {
-   "source": "wsj",
-   "outlet": "WSJ",
-   "country": "미국",
-   "lang": "en",
-   "title": "Japan’s Record Budget Could Deepen Fiscal Concerns",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQck9UMHhsZUhUZU1WMVdBTXI0Q2djMDR4WUlzTFkzVmVFQ2x6XzN0cDZiTnZ2bmhYRXlZS1Qza3Nwdk1JNExrTWNJMDIxX3MwNkRDRTR1a0NSZ0pTOEQweXRtN1BMdU1vaWZoNUNrMEpKN1NyNHB1Vlk2RXVQQk5aMVpMUFJsX3o2aVpudnh4NDI?oc=5",
-   "date": "2026-12-28T14:16:57.000Z",
-   "titleKo": "일본 사상 최대 예산안, 재정 우려 심화 우려",
-   "tr": "claude"
-  },
-  {
    "source": "hankyung",
    "outlet": "한국경제",
    "country": "한국",
@@ -925,16 +914,6 @@
    "titleKo": "반등하는 테슬라, 투자전략 짜보니 [한경 프리미엄9 TODAY]"
   },
   {
-   "source": "hankyung",
-   "outlet": "한국경제",
-   "country": "한국",
-   "lang": "ko",
-   "title": "’27년 완성차 주가는 실적보다 멀티플이 중요",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBTV1hOQUZiOVJhSVFBV1pRTWYyalFDZTJaQ203RWRuNVZId1h1VzFTTG5mRlFwMTljUm5wLUV0eGlqQy02TWF6WHlYNnVobEZyQXRhdzI1SkN2YjNKamxr?oc=5",
-   "date": "2026-12-28T08:56:45.000Z",
-   "titleKo": "’27년 완성차 주가는 실적보다 멀티플이 중요"
-  },
-  {
    "source": "mk",
    "outlet": "매일경제",
    "country": "한국",
@@ -953,6 +932,16 @@
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ORlNkeFcwTXhkTkpod2FPeUpfTGZSNk8tQkRjUVZsT0VHRTI1dGhIS203RGt0YXYxRFRSbHJCRVRfU1NvVnBiVFhUNlN1dnJOYlE?oc=5",
    "date": "2026-12-28T08:41:54.000Z",
    "titleKo": "쿠바 공습에 엔/달러환율 162엔 후반대로…5개월 만에 최고"
+  },
+  {
+   "source": "hankyung",
+   "outlet": "한국경제",
+   "country": "한국",
+   "lang": "ko",
+   "title": "美·中 농산물 패권 다툼, 밥상 물가 경고음 켜진다",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tUGNIbElzcEc1WUwxdGpMSnA4dmk0OGt1R1p0NnBTX3owdEZ5dDBfSG44VzlSX25tQks2SFh3blBBZEM5Z1RRRVNMU3Jwb1o4QXN3clpjVjFnUQ?oc=5",
+   "date": "2026-12-28T08:37:46.000Z",
+   "titleKo": "美·中 농산물 패권 다툼, 밥상 물가 경고음 켜진다"
   },
   {
    "source": "mk",
@@ -1146,6 +1135,18 @@
    "outlet": "TechCrunch",
    "kind": "media",
    "lang": "en",
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "date": "2026-12-28T21:27:00.000Z",
+   "cat": "그 밖의 소식",
+   "titleKo": "단어 맞히기 게임으로 AI를 통제할 수 있을까?",
+   "tr": "claude"
+  },
+  {
+   "source": "techcrunch",
+   "outlet": "TechCrunch",
+   "kind": "media",
+   "lang": "en",
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
    "date": "2026-12-28T20:33:01.000Z",
@@ -1223,18 +1224,6 @@
    "date": "2026-12-28T12:00:00.000Z",
    "cat": "산업·투자·반도체",
    "titleKo": "AI 경쟁은 어디로 향하나",
-   "tr": "claude"
-  },
-  {
-   "source": "techcrunch",
-   "outlet": "TechCrunch",
-   "kind": "media",
-   "lang": "en",
-   "title": "Can a word-guessing game keep AI under control?",
-   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "date": "2026-12-28T08:55:00.000Z",
-   "cat": "그 밖의 소식",
-   "titleKo": "단어 맞히기 게임으로 AI를 통제할 수 있을까?",
    "tr": "claude"
   },
   {
