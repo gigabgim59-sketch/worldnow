@@ -21,7 +21,7 @@ export const ECON=[
   ['mk','매일경제','한국','ko','mk.co.kr',KO],
   ['infomax','연합인포맥스','한국','ko','einfomax.co.kr',KO],
   ['nikkei','니혼게이자이','일본','ja','nikkei.com','(株 OR 円相場 OR 日銀 OR 金利 OR 物価 OR 決算 OR 原油)'],
-  ['caixin','차이신','중국','en','caixinglobal.com','(economy OR yuan OR bank OR stocks OR trade OR bonds OR market)']
+  ['caixin','차이신','중국','en','caixinglobal.com','(China OR economy OR yuan OR bank OR stocks OR trade)']
 ].map(([id,name,country,lang,domain,q])=>({id,name,country,lang,domain,q,days:3,max:12}));
 export const AI=[
   ['openai','OpenAI','official','openai.com','(OpenAI OR ChatGPT OR introducing)','https://openai.com/news/rss.xml'],
@@ -44,8 +44,9 @@ const ECON_RE={
   ko:/증시|주가|주식|코스피|코스닥|나스닥|다우|상장|공모|환율|달러|엔화|위안|금리|국채|채권|물가|인플레|연준|한은|한국은행|수출|수입|무역|관세|경기|성장률|GDP|유가|원유|금값|구리|원자재|비트코인|가상자산|실적|영업익|영업이익|매출|투자|펀드|ETF|반도체|은행|부동산|집값|고용|세제|배당|인수|합병/,
   ja:/株|円相場|円安|円高|為替|金利|日銀|物価|インフレ|国債|債券|決算|利益|原油|景気|GDP|貿易|輸出|輸入|関税|投資|市場|上場|買収|FRB|ドル|賃金|銀行|半導体/
 };
-const DROP=/스포츠|프로야구|축구|연예|아이돌|드라마|운세|포토|\[인사|\[부고|이벤트|horoscope|recipe|crossword|podcast|stock price today|stock quote|share price|サッカー|野球|占い|おくやみ|deals? (of the day|on)|best .* (deals|gifts)|% off\b|promo code|coupon/i;
+const DROP=/스포츠|프로야구|축구|연예|아이돌|드라마|운세|포토|\[인사|\[부고|이벤트|horoscope|recipe|crossword|podcast|stock price today|stock quote|share price|サッカー|野球|占い|おくやみ|deals? (of the day|on)|best .* (deals|gifts)|% off\b|promo code|coupon|순매[수도]\s?상위|등 순매[수도]|^\[표\]|매경TEST|適時開示|^final trades|^trade tracker|^market open:|market talk$|^[-–—]|liveability index|pornograph/i;
 
+const AI_WORD=/\bA\.?I\b|artificial intelligence|openai|anthropic|chatgpt|claude|gemini|copilot|\bllms?\b|chatbot|\bagents?\b|agentic|machine learning|neural|nvidia/i;
 const unx=s=>s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,'$1').replace(/&#x([0-9a-f]+);/gi,(_,n)=>String.fromCodePoint(parseInt(n,16))).replace(/&#(\d+);/g,(_,n)=>String.fromCodePoint(+n)).replace(/&quot;/g,'"').replace(/&apos;/g,"'").replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&nbsp;/g,' ').replace(/&amp;/g,'&');
 const tag=(x,t)=>unx((x.match(new RegExp('<'+t+'(?:\\s[^>]*)?>([\\s\\S]*?)</'+t+'>','i'))||[])[1]||'').replace(/<[^>]*>/g,' ').replace(/\s+/g,' ').trim();
 // RSS(<item>)와 Atom(<entry>)을 모두 읽는다.
@@ -63,6 +64,8 @@ export function parse(xml,s,viaGoogle){
     if(!s.kind&&!ECON_RE[s.lang].test(title))continue;
     // 회사 전체 소식을 싣는 곳은 AI와 관련된 제목만
     if(['meta','microsoft'].includes(s.id)&&!/\bAI\b|copilot|llama|model|agent|superintelligence|data cent/i.test(title))continue;
+    // 구글 뉴스로 찾은 기술 매체 기사는 AI와 무관한 것이 섞인다
+    if(s.kind==='media'&&viaGoogle&&!AI_WORD.test(title))continue;
     const k=norm(title);if(!k||seen.some(y=>similar(y,k)))continue;seen.push(k);
     out.push({source:s.id,outlet:s.name,...(s.country?{country:s.country}:{}),...(s.kind?{kind:s.kind}:{}),lang:s.lang,title,url,date:date.toISOString()});}
   return out.sort((a,b)=>b.date.localeCompare(a.date)).slice(0,s.max);
@@ -79,11 +82,11 @@ async function feed(s){
 // AI 소식 분류: 위에 있는 것이 먼저다.
 export const AI_CATS=[
   ['규제·사회',/regulat|lawsuit|\bsu(?:es|ed|ing)\b|court|judge|\blaws?\b|\bbills?\b|legislat|congress|senat|white house|trump|\beu\b|copyright|privacy|\bban(?:s|ned)?\b|polic(?:y|ies)|\bsafety\b|ethic|deepfake|scam|hack|cyber|\battack|child|teen|\bjobs?\b|workers|layoff|school|military|pentagon|government|election|mental health/i],
-  ['산업·투자·반도체',/fund(?:ing|raise|s)?\b|\braises?\b|valuation|\bipo\b|invest|billion|million|acqui|merger|\bdeal\b|revenue|profit|\bstock|\bshares|\bmarket|\bchips?\b|\bgpu|semiconductor|nvidia|tsmc|data cent|startup|partner|bubble|energy|factory|\bceo\b/i],
-  ['새 모델·제품',/launch|releas|introduc|unveil|announc|debut|\bnew (?:model|feature|app|tool)|rolls? out|rolling out|available|update|upgrade|\bgpt|claude|gemini|llama|copilot|\bgrok|\bsora\b|chatgpt|assistant|\bagents?\b|\bapp\b|browser|open.?(?:source|weight)|preview/i],
-  ['연구·활용',/research|study|scien|benchmark|paper|discover|\bmath|protein|\bdrug|medic|health|robot|\bhow\b|using ai|learn|guide|\btips|customer|\bbuild|develop|train/i]
+  ['산업·투자·반도체',/fund(?:ing|raise|s)?\b|\braises?\b|valuation|\bipo\b|invest|billion|million|acqui|merger|\bdeal\b|revenue|profit|\bstock|\bshares|\bmarket\b(?! data)|\bchips?\b|\bgpu|semiconductor|tsmc|data cent|startup|partner|bubble|energy|factory|\bceo\b|founder|\boffice in\b|\brace\b/i],
+  ['연구·활용',/research|stud(?:y|ies)\b|scien|physic|benchmark|\bpaper\b|discover|\bmath|protein|\bdrug|medic|health|\bhow\b|using ai|learn|guide|\btips\b|\bways to\b|cryptanaly|cot control|alignment|interpretab/i],
+  ['새 모델·제품',/launch|releas|introduc|unveil|announc|debut|\bnew\b|rolls? out|rolling out|available|\bupdat|upgrade|(?:gpt|claude|gemini|llama|copilot|grok|sora|opus|sonnet|gemma|veo|lyria|muse)[- ](?:\w+ )?\d|embeddinggemma|voyager|assistant|\bagents?\b|\bapp\b|browser|open.?(?:source|weight)|preview|safeguards|guardrails/i]
 ];
-export const aiCat=a=>(AI_CATS.find(([,r])=>r.test(a.title))||[a.kind==='official'?'새 모델·제품':'그 밖의 소식'])[0];
+export const aiCat=a=>(AI_CATS.find(([,r])=>r.test(a.title))||['그 밖의 소식'])[0];
 
 // 한국거래소 시세(원). 두 곳을 차례로 시도하고, 둘 다 실패하면 직전 값을 그 시각과 함께 유지한다.
 const STOCKS=[['005930','삼성전자'],['000660','SK하이닉스']];
@@ -105,11 +108,11 @@ async function quote([code,name]){
   return null;
 }
 
-const bad=ko=>!ko||(ko.match(/[가-힣]/g)||[]).length<4||(ko.match(/[\u3040-\u30FF]/g)||[]).length>=3;
+const bad=ko=>!ko||/[\u4e00-\u9fff]/.test(ko.replace(/[美中日韓英北獨佛]/g,''))||(ko.match(/[가-힣]/g)||[]).length<4||(ko.match(/[\u3040-\u30FF]/g)||[]).length>=3;
 async function translateAll(items,previous){
   const cache=await read('.cache/translations-extra.json')||{},key=a=>a.lang+':'+a.title;
   for(const a of [...(previous?.econ||[]),...(previous?.ai||[])])if(a.titleKo&&a.tr&&!cache[key(a)])cache[key(a)]=[a.titleKo,a.tr];
-  for(const a of items){if(a.lang==='ko'){a.titleKo=a.title;continue;}const c=cache[key(a)];if(c)[a.titleKo,a.tr]=c;}
+  for(const a of items){if(a.lang==='ko'){a.titleKo=a.title;continue;}const c=cache[key(a)];if(c&&!bad(c[0]))[a.titleKo,a.tr]=c;}
   // Claude 번역: collect.mjs와 같은 월 한도·누적 기록을 함께 쓴다.
   const env=process.env,LIMIT=Math.max(0,Number(env.CLAUDE_MONTHLY_USD||2)),PER=Math.max(0,Number(env.CLAUDE_MAX_TITLES_PER_RUN||60));
   const PIN=Number(env.CLAUDE_PRICE_IN||0.10)/1e6,POUT=Number(env.CLAUDE_PRICE_OUT||0.50)/1e6,month=new Date().toISOString().slice(0,7);
@@ -140,6 +143,8 @@ async function main(){
       const old=(previous?.[k]||[]).filter(a=>a.source===s.id&&+new Date(a.date)>Date.now()-s.days*DAY);log[s.id]='실패, 이전 '+old.length;return old;});
     return [items.sort((a,b)=>b.date.localeCompare(a.date)),log];};
   const [econ,econLog]=await collect(ECON,'econ'),[ai,aiLog]=await collect(AI,'ai');
+  // 같은 글을 두 곳(예: Google·DeepMind)이 함께 올리면 하나만
+  {const seen=[];for(let i=0;i<ai.length;i++){const k=norm(ai[i].title);if(seen.some(y=>similar(y,k)))ai.splice(i--,1);else seen.push(k);}}
   for(const a of ai)a.cat=aiCat(a);
   const quotes=(await Promise.all(STOCKS.map(quote))).map((q,i)=>q||previous?.quotes?.find(o=>o.code===STOCKS[i][0])).filter(Boolean);
   const log={econ:econLog,ai:aiLog};
