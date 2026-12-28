@@ -19,7 +19,7 @@ const Market=(()=>{
       +'<div class="mk-attr">시세 제공: <a href="https://kr.tradingview.com/" target="_blank" rel="noopener nofollow">TradingView</a></div></div>';
     const s=document.createElement('script');
     s.src='https://s3.tradingview.com/external-embedding/embed-widget-market-quotes.js';s.async=true;
-    s.textContent=JSON.stringify({width:'100%',height:62+symbols.length*(innerWidth<600?48:38),showSymbolLogo:false,isTransparent:false,colorTheme:dark()?'dark':'light',locale:'kr',
+    s.textContent=JSON.stringify({width:'100%',height:96+symbols.length*36,showSymbolLogo:false,isTransparent:false,colorTheme:dark()?'dark':'light',locale:'kr',
       symbolsGroups:[{name:'시세',symbols:symbols.map(([name,displayName])=>({name,displayName}))}]});
     s.onerror=()=>{box.innerHTML='<div class="none">시세를 불러오지 못했습니다. 연결이나 광고 차단 설정을 확인해 주세요.</div>';};
     box.firstChild.appendChild(s);
