@@ -51,6 +51,23 @@ const Market=(()=>{
       return '<tr><td>'+esc(x.name)+'</td><td class="'+c+'"><b>'+sg(x.pct)+Math.abs(x.pct).toFixed(2)+'%</b></td><td class="'+c+'">'+sg(x.change)+n0(x.change)+'</td><td>'+n0(x.price)+'</td></tr>';}).join('')
       +'</tbody></table><div class="mk-attr">한국거래소 · '+esc(at(q[0].at))+' 기준 · 자료: '+esc([...new Set(q.map(x=>x.via))].join(', '))+'</div>';
   }
+  // ── AI 뉴스 중요도: 여러 매체가 함께 다루는 정도 + 분야 + 큰 사건 낱말 + 주요 회사 + 최신성 (제목만으로 계산) ──
+  const COMMON=new Set('the a an and or of to in on for with from by at as is are was be its it this that how why what will can new about into over after more than your our you we ai says say said year years 2026 2027 model models tech company companies using use trump google openai anthropic meta microsoft nvidia gemini claude chatgpt gpt agents agent'.split(' '));
+  const BIG=/\b(ban(?:s|ned)?|export|bill|law|sues?|lawsuit|antitrust|acquires?|acquisition|merger|ipo|billion|trillion|layoffs?|breach|hack(?:s|ed|ing)?|shut(?:s|ting)? down|outage|resigns?|fired|steps down|emergency|superintelligence|agi)\b/i;
+  const LAUNCH=/\b(introducing|introduces|launch(?:es|ed)?|releas(?:es|ed|ing)|unveils?|announc(?:es|ing)|now available)\b|(?:gpt|claude|opus|sonnet|gemini|llama|grok|veo|lyria|muse)[- ](?:\w+ )?\d/i;
+  const MAJOR=/openai|chatgpt|gpt-|anthropic|claude|google|gemini|deepmind|\bmeta\b|microsoft|nvidia|\bxai\b|deepseek|apple|samsung/i;
+  const LIGHT=/\b(tips|prompts|ways to|resolutions|year in review|highlights|podcast|i['’]m|i['’]ve|my|in defense of|the year|was the year|how to|guide|gift|what artists|sonnet for|animating)\b/i;
+  const words=t=>new Set((t.toLowerCase().match(/[a-z][a-z0-9.-]{2,}/g)||[]).filter(w=>!COMMON.has(w)).map(w=>w.replace(/(?:es|s|ed|ing)$/,'')));
+  function rankAI(L){
+    const pool=L.map(a=>({o:a.outlet,w:words(a.title),d:+new Date(a.date)}));
+    state.feeds.filter(f=>f.source.lang==='en').forEach(f=>f.items.forEach(a=>{if(!a.opinion&&/\bAI\b|chip|openai|anthropic|nvidia|artificial/i.test(a.title))pool.push({o:f.source.name,w:words(a.title),d:+new Date(a.date)});}));
+    const W={'새 모델·제품':2,'규제·사회':2,'산업·투자·반도체':2,'연구·활용':1,'그 밖의 소식':0};
+    L.forEach(a=>{const w=words(a.title),d=+new Date(a.date),same=new Set([a.outlet]);
+      pool.forEach(p=>{let n=0;w.forEach(x=>{if(p.w.has(x))n++;});if(n>=3&&Math.abs(p.d-d)<3*86400000)same.add(p.o);});
+      a.cover=same.size;const light=LIGHT.test(a.title),age=Math.max(0,(Date.now()-d)/86400000);
+      a.score=Math.min(3,same.size-1)*2+(W[a.cat]||0)+(BIG.test(a.title)?2:0)+(!light&&LAUNCH.test(a.title)?2.5:0)+(MAJOR.test(a.title)||a.kind==='official'?1:0)-(light?3:0)-age*.6;});
+    return L.sort((a,b)=>b.score-a.score||b.date.localeCompare(a.date));
+  }
   function items(k){
     const seen=new Set(),cut=Date.now()-72*3600000;
     return (extra?.[k==='ai'?'ai':'econ']||[]).filter(a=>{const t=a.titleKo||a.title;if(k==='news'&&new Date(a.date)<cut||seen.has(t))return false;seen.add(t);return true;})
@@ -58,11 +75,11 @@ const Market=(()=>{
   }
   function list(k){
     const root=document.getElementById(k==='ai'?'ai-news':'mk-news');if(!root)return;
-    const f=F[k],all=items(k),L=all.filter(a=>f.cat==='전체'||a.cat===f.cat||(f.cat==='공식 발표'&&a.kind==='official'));
+    const f=F[k],all=k==='ai'?rankAI(items(k)):items(k),L=all.filter(a=>f.cat==='전체'||a.cat===f.cat||(f.cat==='공식 발표'&&a.kind==='official'));
     const cats=k==='ai'?['전체','공식 발표',...AI_CATS.filter(c=>c!=='그 밖의 소식'||all.some(a=>a.cat===c))]:['전체',...CATS.map(c=>c[0]),'기타'];
     root.querySelector('.mk-chips').innerHTML=cats.map(c=>'<button data-mkf="'+k+'" data-mkcat="'+c+'" class="chip'+(c===f.cat?' on':'')+'" aria-pressed="'+(c===f.cat)+'">'+c+'</button>').join('');
     root.querySelector('.mk-list').innerHTML=(L.length?L.slice(0,f.limit).map(a=>'<a class="mk-item" href="'+esc(/^https?:/.test(a.url)?a.url:'#')+'" target="_blank" rel="noopener noreferrer"><div dir="auto">'+esc(a.t)+'</div><small>'
-        +(a.kind==='official'?'<b class="mk-off">공식</b>':'')+esc([a.cat,a.country,a.outlet,rel(a.date)].filter(Boolean).join(' · '))+'</small></a>').join('')
+        +(a.kind==='official'?'<b class="mk-off">공식</b>':'')+esc([a.cat,a.country,a.outlet,a.cover>1?a.cover+'개 매체 보도':'',rel(a.date)].filter(Boolean).join(' · '))+'</small></a>').join('')
         :'<div class="none">'+(exLoading?'불러오는 중':exError?'소식을 불러오지 못했습니다.':extra?'해당 소식이 없습니다.':'아직 모은 소식이 없습니다.')+'</div>')
       +(L.length>f.limit?'<button class="mk-more" data-mkf="'+k+'" data-mkmore>더 보기</button>':'');
   }
@@ -72,7 +89,7 @@ const Market=(()=>{
     if(!on)return;
     loadExtra();
     if(v==='market'){if(built!==(dark()?'dark':'light'))build(m);korea();list('news');return;}
-    if(!ai.firstChild)ai.innerHTML='<section id="ai-news"><h2>AI 소식<small>회사 공식 발표 · 해외 기술 매체</small></h2><div class="mk-chips"></div><div class="mk-list"></div></section>';
+    if(!ai.firstChild)ai.innerHTML='<section id="ai-news"><h2>AI 뉴스<small>중요도순 · 회사 공식 발표와 해외 기술 매체</small></h2><div class="mk-chips"></div><div class="mk-list"></div></section>';
     list('ai');
   }
   document.addEventListener('click',e=>{const b=e.target.closest('[data-mk],[data-mkcat],[data-mkmore]');if(!b)return;

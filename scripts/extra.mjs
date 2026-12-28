@@ -140,7 +140,7 @@ async function main(){
   const previous=await read('public/data/extra.json');
   const collect=async(list,k)=>{const res=await Promise.all(list.map(feed)),log={};
     const items=list.flatMap((s,i)=>{if(res[i]){log[s.id]=res[i].via+' '+res[i].items.length;return res[i].items;}
-      const old=(previous?.[k]||[]).filter(a=>a.source===s.id&&+new Date(a.date)>Date.now()-s.days*DAY);log[s.id]='실패, 이전 '+old.length;return old;});
+      const old=(previous?.[k]||[]).filter(a=>a.source===s.id&&+new Date(a.date)>Date.now()-s.days*DAY&&(s.id!=='mittr'||AI_WORD.test(a.title)));log[s.id]='실패, 이전 '+old.length;return old;});
     return [items.sort((a,b)=>b.date.localeCompare(a.date)),log];};
   const [econ,econLog]=await collect(ECON,'econ'),[ai,aiLog]=await collect(AI,'ai');
   // 같은 글을 두 곳(예: Google·DeepMind)이 함께 올리면 하나만
