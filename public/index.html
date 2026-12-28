@@ -281,6 +281,11 @@ dialog td{padding:6px 4px;border-top:1px solid var(--line)}
 /* 경제·시장 */
 .mk-nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:8px 16px}
 .mk-nav button{flex:none;font-size:13.5px;font-weight:700;color:var(--sub);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 12px}
+.mk-sw{display:flex;gap:4px;margin:2px 0 6px;border-bottom:1px solid var(--line)}.mk-sw button{flex:1;min-height:44px;font-size:15.5px;font-weight:700;color:var(--faint);border-bottom:2.5px solid transparent}.mk-sw button.on{color:var(--ink);border-color:var(--green)}
+#marketUI[data-pane=q] #mk-news,#marketUI[data-pane=n] .mk-q{display:none}
+@media(min-width:1000px){.mk-sw{display:none}#marketUI[data-pane] #mk-news,#marketUI[data-pane] .mk-q{display:block}
+ .mk-cols{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px;align-items:start}
+ .mk-q .mk-nav{margin:0;padding:8px 0}#marketUI #mk-news{position:sticky;top:0;max-height:100vh;overflow-y:auto;padding:8px 4px 20px 0;scrollbar-width:thin}#marketUI #mk-news h2{margin-top:6px}}
 .mk-note{margin:2px 0 0;font-size:12.5px;color:var(--faint)}
 #marketUI section{scroll-margin-top:56px}#marketUI h2,#aiUI h2{font-size:18px;margin:20px 0 8px}#marketUI h2 small,#aiUI h2 small{font-size:12px;font-weight:500;color:var(--faint);margin-left:8px}
 .mk-w{min-height:120px}

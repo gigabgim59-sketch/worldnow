@@ -33,10 +33,10 @@ const Market=(()=>{
   }
   function build(root){
     built=dark()?'dark':'light';
-    root.innerHTML='<nav class="mk-nav">'+SECTIONS.map(([id,t])=>'<button data-mk="'+id+'">'+t+'</button>').join('')+'<button data-mk="news">경제 뉴스</button></nav>'
+    root.innerHTML='<div class="mk-sw" role="tablist"><button data-mkpane="q" role="tab">시세</button><button data-mkpane="n" role="tab">뉴스</button></div><div class="mk-cols"><div class="mk-q"><nav class="mk-nav">'+SECTIONS.map(([id,t])=>'<button data-mk="'+id+'">'+t+'</button>').join('')+'</nav>'
       +'<p class="mk-note">시세는 지연될 수 있고 종목마다 기준 시각이 다릅니다. 투자 권유가 아닌 참고 자료입니다.</p>'
       +SECTIONS.map(([id,t,note])=>'<section id="mk-'+id+'"><h2>'+t+'<small>'+note+'</small></h2>'+(KR[id]?'<div class="mk-kr" data-kr="'+id+'"></div>':'')+'<div class="mk-w"></div></section>').join('')
-      +'<section id="mk-news"><h2>경제 뉴스<small>경제전문지 10곳 · 최근 3일</small></h2><div class="mk-chips"></div><div class="mk-list"></div></section>';
+      +'</div><section id="mk-news"><h2>경제 뉴스<small>중요도순 · 경제전문지 10곳 · 최근 3일</small></h2><div class="mk-chips"></div><div class="mk-list"></div></section></div>';
     SECTIONS.forEach(([id,,,symbols])=>widget(root.querySelector('#mk-'+id+' .mk-w'),symbols));
   }
   async function loadExtra(){
@@ -81,6 +81,32 @@ const Market=(()=>{
       a.score=Math.min(3,same.size-1)*2+(W[a.cat]||0)+(BIG.test(a.title)?2:0)+(!light&&LAUNCH.test(a.title)?2.5:0)+(MAJOR.test(a.title)||a.kind==='official'?1:0)-(light?3:0)-age*.6;});
     return L.sort((a,b)=>b.score-a.score||b.date.localeCompare(a.date));
   }
+  // ── 경제 뉴스 중요도: 함께 다룬 매체 수 + 시장을 움직이는 주제 + 최신성. 인터뷰·칼럼·요약물은 아래로. 비슷한 제목이 몰리지 않게 섞는다 ──
+  const HOT=/금리|연준|FOMC|기준금리|중앙은행|일본은행|한국은행|인플레|물가|GDP|성장률|관세|수출통제|수출규제|제재|무역적자|무역전쟁|국채|환율|외환|부도|파산|디폴트|재정|예산/;
+  const MOVE=/급락|폭락|급등|폭등|사상 최[고대저]|최고치|최저|최대|붕괴|돌파|쇼크|충격|위기|하락 마감|상승 마감|공습|공격|전쟁|인수|합병|상장|파업/;
+  const MARKET=/뉴욕증시|미국 증시|나스닥|다우|S&P|코스피|닛케이|아시아 증시|유가|원유|금값|비트코인|달러/;
+  const SOFT=/사설|칼럼|기고|인터뷰|말하다|TODAY|투자위원회|주목할 \d|세계 속보|데일리|한눈에|돌아본|회고|이유$|\?$|교훈|"[^"]{6,}"$|추천|짐 크레이머|클럽/;
+  const JOSA=/(으로|에서|에게|까지|부터|보다|처럼|이라|라며|하며|은|는|이|가|을|를|에|의|로|과|와|도|만|서)$/;
+  const LOOSE=new Set('미국 중국 한국 일본 트럼프 대통령 시장 투자 투자자 경제 올해 내년 지난해 연말 전망 분석 우려 최대 최고 최저 상승 하락 영향 여파 이후 속 개월 만에 달러 기업 주식 증시 주가 2026년 2027년'.split(' '));
+  const kw=t=>new Set((t.replace(/美/g,'미국 ').replace(/中/g,'중국 ').replace(/공격|공습|타격|폭격/g,'공습').replace(/칩/g,'반도체').replace(/원\/달러|원·달러|달러-원/g,'원달러 환율').replace(/엔\/달러|달러-엔|엔화 환율|엔화/g,'엔달러 환율').match(/[가-힣A-Za-z]{2,}/g)||[]).map(w=>w.length>2?w.replace(JOSA,''):w).filter(w=>w.length>1&&!LOOSE.has(w)));
+  const near=(a,b)=>{let n=0;a.forEach(w=>{if(b.has(w))n++;});return n>=2;};
+  function rankEcon(L){
+    L.forEach(a=>{a.w=kw(a.t);});
+    L.forEach(a=>{const same=new Set([a.outlet]);L.forEach(b=>{if(b!==a&&near(a.w,b.w))same.add(b.outlet);});a.cover=same.size;
+      const h=Math.max(0,(Date.now()-new Date(a.date))/3600000);
+      a.score=Math.min(4,same.size-1)*1.5+(HOT.test(a.t)?2:0)+(MOVE.test(a.t)?1.5:0)+(MARKET.test(a.t)?1:0)-(SOFT.test(a.t)||a.outlet==='CNBC'&&a.cover<2&&!HOT.test(a.t)?2.5:0)-h*.09;});
+    // 이미 위에 놓은 기사와 같은 사건·같은 낱말일수록 뒤로 민다. 거의 같은 제목은 하나만 남긴다.
+    const share=(a,b)=>{let n=0;a.forEach(w=>{if(b.has(w))n++;});return n;};
+    const pool=L.sort((a,b)=>b.score-a.score),out=[];
+    while(pool.length){let bi=-1,bs=-1e9;for(let i=0;i<pool.length;i++){if(pool[i].score<=bs)break;
+        let s=pool[i].score;out.slice(-15).forEach(o=>{const n=share(o.w,pool[i].w);s-=n>=2?2.2:n?1.1:0;});if(s>bs){bs=s;bi=i;}}
+      const [x]=pool.splice(bi,1);out.push(x);
+      for(let i=pool.length-1;i>=0;i--){const n=share(x.w,pool[i].w);if(n>=3&&n/Math.min(x.w.size,pool[i].w.size)>=.75)pool.splice(i,1);}}
+    return out;
+  }
+  // 휴대폰은 '시세 | 뉴스' 중 하나만, 넓은 화면은 왼쪽 시세·오른쪽 뉴스를 함께 보인다(CSS가 나눔).
+  let pane='q';
+  function setPane(p){pane=p;const m=document.getElementById('marketUI');m.dataset.pane=p;m.querySelectorAll('[data-mkpane]').forEach(b=>{b.classList.toggle('on',b.dataset.mkpane===p);b.setAttribute('aria-selected',b.dataset.mkpane===p);});}
   function items(k){
     const seen=new Set(),cut=Date.now()-72*3600000;
     return (extra?.[k==='ai'?'ai':'econ']||[]).filter(a=>{const t=a.titleKo||a.title;if(k==='news'&&new Date(a.date)<cut||seen.has(t))return false;seen.add(t);return true;})
@@ -88,11 +114,11 @@ const Market=(()=>{
   }
   function list(k){
     const root=document.getElementById(k==='ai'?'ai-news':'mk-news');if(!root)return;
-    const f=F[k],all=k==='ai'?rankAI(items(k)):items(k),L=all.filter(a=>f.cat==='전체'||a.cat===f.cat||(f.cat==='공식 발표'&&a.kind==='official'));
+    const f=F[k],all=k==='ai'?rankAI(items(k)):rankEcon(items(k)),L=all.filter(a=>f.cat==='전체'||a.cat===f.cat||(f.cat==='공식 발표'&&a.kind==='official'));
     const cats=k==='ai'?['전체','공식 발표',...AI_CATS.filter(c=>c!=='그 밖의 소식'||all.some(a=>a.cat===c))]:['전체',...CATS.map(c=>c[0]),'기타'];
     root.querySelector('.mk-chips').innerHTML=cats.map(c=>'<button data-mkf="'+k+'" data-mkcat="'+c+'" class="chip'+(c===f.cat?' on':'')+'" aria-pressed="'+(c===f.cat)+'">'+c+'</button>').join('');
     root.querySelector('.mk-list').innerHTML=(L.length?L.slice(0,f.limit).map(a=>'<a class="mk-item" href="'+esc(/^https?:/.test(a.url)?a.url:'#')+'" target="_blank" rel="noopener noreferrer"><div dir="auto">'+esc(a.t)+'</div><small>'
-        +(a.kind==='official'?'<b class="mk-off">공식</b>':'')+esc([a.cat,a.country,a.outlet,a.cover>1?a.cover+'개 매체 보도':'',rel(a.date)].filter(Boolean).join(' · '))+'</small></a>').join('')
+        +(a.kind==='official'?'<b class="mk-off">공식</b>':'')+esc([a.cat,a.country,a.outlet,a.cover>1?'관련 보도 '+a.cover+'곳':'',rel(a.date)].filter(Boolean).join(' · '))+'</small></a>').join('')
         :'<div class="none">'+(exLoading?'불러오는 중':exError?'소식을 불러오지 못했습니다.':extra?'해당 소식이 없습니다.':'아직 모은 소식이 없습니다.')+'</div>')
       +(L.length>f.limit?'<button class="mk-more" data-mkf="'+k+'" data-mkmore>더 보기</button>':'');
   }
@@ -101,11 +127,12 @@ const Market=(()=>{
     m.hidden=v!=='market';ai.hidden=v!=='ai';document.querySelector('.tabs').hidden=on;
     if(!on)return;
     loadExtra();
-    if(v==='market'){loadLive();if(built!==(dark()?'dark':'light'))build(m);korea();list('news');return;}
+    if(v==='market'){loadLive();if(built!==(dark()?'dark':'light'))build(m);setPane(pane);korea();list('news');return;}
     if(!ai.firstChild)ai.innerHTML='<section id="ai-news"><h2>AI 뉴스<small>중요도순 · 회사 공식 발표와 해외 기술 매체</small></h2><div class="mk-chips"></div><div class="mk-list"></div></section>';
     list('ai');
   }
-  document.addEventListener('click',e=>{const b=e.target.closest('[data-mk],[data-mkcat],[data-mkmore]');if(!b)return;
+  document.addEventListener('click',e=>{const b=e.target.closest('[data-mk],[data-mkcat],[data-mkmore],[data-mkpane]');if(!b)return;
+    if(b.dataset.mkpane){setPane(b.dataset.mkpane);window.scrollTo({top:0});return;}
     if(b.dataset.mk){document.getElementById('mk-'+b.dataset.mk).scrollIntoView({behavior:'smooth',block:'start'});return;}
     const f=F[b.dataset.mkf];if(b.dataset.mkcat){f.cat=b.dataset.mkcat;f.limit=20;}else f.limit+=20;
     list(b.dataset.mkf);});
