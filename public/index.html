@@ -274,6 +274,10 @@ dialog .close{float:right;font-weight:700;color:var(--sub)}
 dialog table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
 dialog td{padding:6px 4px;border-top:1px solid var(--line)}
 
+/* 속보 */
+#breaking{background:var(--card);border-left:4px solid #d9414f;border-radius:10px;padding:10px 14px;margin:4px 0 12px}
+#breaking h2{margin:0;font-size:13px;font-weight:800;color:#d9414f}#breaking a{display:block;padding:8px 0 4px;font-size:15.5px;font-weight:700;line-height:1.45}
+#breaking a+a{border-top:1px solid var(--line)}#breaking small{display:block;margin-top:2px;font-size:12px;font-weight:500;color:var(--faint)}#breaking em{font-style:normal;color:#d9414f;margin-right:5px}
 /* 경제·시장 */
 .mk-nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 -16px;padding:8px 16px}
 .mk-nav button{flex:none;font-size:13.5px;font-weight:700;color:var(--sub);background:var(--card);border:1px solid var(--line);border-radius:99px;padding:6px 12px}
@@ -321,6 +325,7 @@ dialog td{padding:6px 4px;border-top:1px solid var(--line)}
 </div></header>
 <nav class="tabs" aria-label="지역"><div class="wrap" id="countries"></div></nav>
 <main class="wrap">
+  <section id="breaking" aria-label="속보" hidden></section>
   <div class="views" role="tablist"><button data-view="brief" role="tab">이슈 브리핑</button><button data-view="raw" role="tab">원자료 · 헤드라인</button><button data-view="market" role="tab">경제·시장</button><button data-view="ai" role="tab">AI</button></div>
   <div id="brief"></div>
   <div id="marketUI" hidden></div>
@@ -566,7 +571,7 @@ const WHOLE=v=>v==='market'||v==='ai'; // '전체'에서만 보이는 탭
 function render(){
   if(state.country!=='all'&&WHOLE(state.view))state.view='brief';
   document.querySelectorAll('[data-view]').forEach(b=>{b.hidden=WHOLE(b.dataset.view)&&state.country!=='all';b.classList.toggle('on',b.dataset.view===state.view);b.setAttribute('aria-selected',b.dataset.view===state.view)});
-  $('rawUI').hidden=state.view!=='raw';renderBrief();Market.render();
+  $('rawUI').hidden=state.view!=='raw';renderBrief();Market.render();if(typeof BRKREADY!=='undefined')breaking();
   $('countries').innerHTML=[['all','전체'],...Object.entries(COUNTRIES).map(([k,v])=>[k,v[0]])].map(([k,n])=>'<button data-country="'+k+'" class="'+(state.country===k?'on':'')+'" aria-pressed="'+(state.country===k)+'">'+n+'</button>').join('');try{const on=$('countries').querySelector('.on');if(on&&$('countries').scrollWidth>$('countries').clientWidth)on.scrollIntoView({block:'nearest',inline:'center'});}catch{}
   $('ecoBtn').classList.toggle('on',state.eco);$('ecoBtn').setAttribute('aria-pressed',state.eco);
   $('origBtn').classList.toggle('on',state.original);$('origBtn').setAttribute('aria-pressed',state.original);
@@ -683,6 +688,12 @@ function setToday(){try{if(state.feeds.length)$('footN').textContent=state.feeds
   if(!u||isNaN(u)){$('today').textContent=new Date().toLocaleDateString('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',weekday:'long'})+' · 세계 '+n;return;}
   const k=new Date(u.getTime()+9*3600000),p2=x=>String(x).padStart(2,'0');
   $('today').textContent='기사 갱신 '+(k.getUTCMonth()+1)+'.'+k.getUTCDate()+'('+'일월화수목금토'[k.getUTCDay()]+') '+p2(k.getUTCHours())+':'+p2(k.getUTCMinutes())+' · '+n;$('today').title='기사 목록을 마지막으로 모은 시각(한국 시간)';}
+// 속보 칸: 사이트 배포를 기다리지 않도록 저장소의 최신 파일을 먼저 읽는다. '전체'에서 48시간 동안 표시.
+let BRK=[];var BRKREADY=true;
+function breaking(){const el=$('breaking'),L=BRK.filter(x=>Date.now()-new Date(x.firstAt)<48*3600000).sort((a,b)=>a.level<b.level?-1:a.level>b.level?1:b.firstAt.localeCompare(a.firstAt)).slice(0,5);el.hidden=state.country!=='all'||!L.length;if(el.hidden)return;
+  el.innerHTML='<h2>속보</h2>'+L.map(x=>{const u=x.links?.[0]?.url||'';return '<a href="'+esc(/^https:/.test(u)?u:'#')+'" target="_blank" rel="noopener noreferrer">'+(x.level==='a'?'<em>긴급</em>':'')+esc(x.headline)+'<small>'+esc(rel(x.firstAt)+' 감지 · '+(x.outlets||[]).join(', ')+' 등 '+x.count+'곳')+'</small></a>';}).join('');}
+async function loadBreaking(){for(const u of ['https://raw.githubusercontent.com/gigabgim59-sketch/worldnow/main/public/data/breaking.json','data/breaking.json']){try{const r=await fetch(u+'?t='+Math.floor(Date.now()/60000),{cache:'no-store'});if(!r.ok)continue;BRK=(await r.json()).items||[];break;}catch{}}breaking();}
+loadBreaking();setInterval(()=>{if(!document.hidden)loadBreaking();},5*60*1000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadBreaking();});
 setToday();setInterval(setToday,60*1000);
 render();load();
 if('serviceWorker' in navigator&&(location.protocol==='https:'||location.hostname==='localhost'))navigator.serviceWorker.register('sw.js').catch(()=>{});loadBrief();

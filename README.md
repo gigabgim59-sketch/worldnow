@@ -18,6 +18,10 @@
 - AI 소식: 회사 공식 발표(OpenAI·Anthropic·Google·DeepMind·Meta·Microsoft·NVIDIA, 14일)와 기술 매체(TechCrunch·The Verge·MIT Technology Review·Ars Technica·VentureBeat, 4일). 분야는 제목 키워드로 나눕니다.
 - 번역은 브리핑용 수집과 같은 월 한도를 함께 씁니다. 주소 끝에 `#market` 또는 `#ai`를 붙이면 바로 열립니다.
 
+## 긴급 속보
+
+`scripts/alert.mjs`를 `.github/workflows/alert.yml`이 실행합니다. AI 없이 제목 규칙만 씁니다. 서로 다른 매체 3곳 이상이 3시간 안에 같은 사건을 보도하면 `public/data/breaking.json`에 기록하고 '전체' 화면 맨 위에 48시간 표시합니다. 긴급(전쟁 개시·공습, 지도자 유고, 쿠데타·계엄, 100명 이상 참사, 핵실험)만 ntfy로 알립니다. 이미 전쟁 중인 곳의 일상적 공습은 알리지 않고, 매체 6곳 이상이면 화면에만 표시합니다. 같은 사건은 72시간에 한 번만 알립니다. 알림 채널 이름은 저장소 Secret `NTFY_TOPIC`에 둡니다(공개 금지).
+
 ## 설치
 
 1. GitHub에 `world-news` 등 새 저장소를 만듭니다. GitHub Free의 Pages는 공개 저장소가 필요합니다.

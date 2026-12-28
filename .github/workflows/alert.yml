@@ -1,0 +1,54 @@
+name: Breaking news watch
+# 10분마다 깨우는 것이 목표. GitHub 자체 예약은 자주 밀리므로 외부 예약(workflow_dispatch)과 함께 쓴다.
+on:
+  workflow_dispatch:
+    inputs:
+      test:
+        description: '시험 알림만 보내기'
+        type: boolean
+        default: false
+  schedule:
+    - cron: '3-59/10 * * * *'
+permissions:
+  contents: write
+concurrency:
+  group: breaking-news-watch
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+    steps:
+      - name: Test notification
+        if: ${{ inputs.test }}
+        run: |
+          [ -n "$NTFY_TOPIC" ] || { echo "NTFY_TOPIC secret is missing"; exit 1; }
+          curl -fsS -o /dev/null -H "Priority: 5" -H "Tags: white_check_mark" -d "세계의 오늘 속보 알림이 연결되었습니다. (시험)" "https://ntfy.sh/$NTFY_TOPIC"
+      - uses: actions/checkout@v4
+        if: ${{ !inputs.test }}
+      - uses: actions/setup-node@v4
+        if: ${{ !inputs.test }}
+        with:
+          node-version: '22'
+      - name: Restore what was already seen
+        if: ${{ !inputs.test }}
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: alert-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: alert-v1-
+      - name: Watch
+        if: ${{ !inputs.test }}
+        run: node scripts/alert.mjs
+      - name: Save new events
+        if: ${{ !inputs.test }}
+        run: |
+          git add public/data/breaking.json
+          git diff --cached --quiet && exit 0
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git commit -qm "속보: $(date -u +%FT%TZ)"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && exit 0; sleep 3; done
+          exit 1
