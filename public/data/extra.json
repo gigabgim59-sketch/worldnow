@@ -1,47 +1,325 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-28T21:27:39.724Z",
+ "generatedAt": "2026-12-29T01:56:17.203Z",
  "quotes": [
   {
    "code": "KS11",
    "name": "코스피",
    "index": true,
-   "price": 5139.09,
-   "change": -107.34,
-   "pct": -2.05,
-   "at": "2026-12-28T06:30:40.000Z",
+   "price": 5196.31,
+   "change": -50.12,
+   "pct": -0.96,
+   "at": "2026-12-29T01:36:00.000Z",
    "via": "Yahoo Finance"
   },
   {
    "code": "KQ11",
    "name": "코스닥",
    "index": true,
-   "price": 737.7,
-   "change": 0.47,
-   "pct": 0.06,
-   "at": "2026-12-28T06:30:40.000Z",
+   "price": 748.01,
+   "change": 10.78,
+   "pct": 1.46,
+   "at": "2026-12-29T01:36:10.000Z",
    "via": "Yahoo Finance"
   },
   {
    "code": "005930",
    "name": "삼성전자",
-   "price": 178700,
-   "change": -5000,
-   "pct": -2.72,
-   "at": "2026-12-28T06:30:14.000Z",
+   "price": 180200,
+   "change": 1500,
+   "pct": 0.84,
+   "at": "2026-12-29T01:36:11.000Z",
    "via": "Yahoo Finance"
   },
   {
    "code": "000660",
    "name": "SK하이닉스",
-   "price": 1134000,
-   "change": -44000,
-   "pct": -3.74,
-   "at": "2026-12-28T06:30:17.000Z",
+   "price": 1165000,
+   "change": 31000,
+   "pct": 2.73,
+   "at": "2026-12-29T01:36:10.000Z",
    "via": "Yahoo Finance"
   }
  ],
  "econ": [
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "ローツェ株が続伸、半導体株高が追い風 インド子会社設立を発表",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpZ3ZwUjNHOTVucndMcEhUOEJ0dlJBdkdGbnpqV2t2cXBja0RCR0pSOGpUZWhLMVBhQWJDa0pUcVdPNHhiZEY5WGtJVWVhX2U3Vk91WWZxeWdhQ2xETHFhcGJ1SnJHWGNzSHlvNw?oc=5",
+   "date": "2026-12-29T01:52:52.000Z",
+   "titleKo": "로체 주가 연속 상승, 반도체주 강세가 호재… 인도 자회사 설립 발표",
+   "tr": "claude"
+  },
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "アンドエスティHD株が一時7.6%高 3〜11月営業増益で見直し買い",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAxS2Ruc2dPR084MWZ3UVRDWGZpY1FzQ0JRR0xUT2p5OVNSWHV0NDFRR2MwWlRBS2tiajdnbXRwcDBJLU1vUFlCMWdJT2NQX3pQVnhiX2tOR2t6WjNvM0RJNVlNR3lNNVFIODk3aQ?oc=5",
+   "date": "2026-12-29T01:47:30.000Z",
+   "titleKo": "안드에스티HD 주가 장중 7.6% 급등, 3~11월 영업이익 증가로 재평가 매수세",
+   "tr": "claude"
+  },
+  {
+   "source": "infomax",
+   "outlet": "연합인포맥스",
+   "country": "한국",
+   "lang": "ko",
+   "title": "亞 증시 상승·달러 강세 주춤…美 쿠바 공습 금융시장 영향 제한적",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzcGpPMXROb0pIQmJoMDF0Q0dVVmtaYm5oT1YyMlNpMkRLVGRmemVPcFlkcXNGZU1nclhuNl9CRThEZ1oyVERydXhRUEY0R3ZBeFVSdVZfNXh2ZFNDTG5kS3AzTkVHOWJrclBIVEhJNzE?oc=5",
+   "date": "2026-12-29T01:47:19.000Z",
+   "titleKo": "亞 증시 상승·달러 강세 주춤…美 쿠바 공습 금융시장 영향 제한적"
+  },
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "東京精密株が一時10.2%高 物言う株主が株式大量保有、DCMも上昇",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMXzNJR3JJWVhzdm1NcnF6UFhSMjNQMVM1VGNLWEZLaHpRNFBrYzBPanhXVk9xQXpNWmdCOGpZNlZQdTZRQXFMajNQREh2d2E1NjZ0UVFVcTRxaFI1ZElVN29mMEduVEM4ejNJMw?oc=5",
+   "date": "2026-12-29T01:45:31.000Z",
+   "titleKo": "도쿄세이미쓰 주가 장중 10.2% 상승, 행동주의 투자자 대량 보유 공시에 DCM도 강세",
+   "tr": "claude"
+  },
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "外為10時 円相場、横ばい圏に戻す 162円台後半 中値「ドル買い優勢」の声",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wcUozdEdqQkx4LTItMFN5VURTd3ZUUHhJaTNkZ3N1dHJTNktDS2RLWFpDVFNYb3AwQnNjQ2R6a1BvaWlUUXBWcXNLNy1NNDB6RjBvZWplYnVNLUZyTjdIbHlLNUFFa2FLVzh1Zw?oc=5",
+   "date": "2026-12-29T01:45:07.000Z",
+   "titleKo": "외환 10시 엔화 환율 보합권 회복, 162엔 후반… 중간값 \"달러 매수 우세\"",
+   "tr": "claude"
+  },
+  {
+   "source": "bloomberg",
+   "outlet": "Bloomberg",
+   "country": "미국",
+   "lang": "en",
+   "title": "Asian Stocks Set to Advance as Cuba Concerns Fade: Markets Wrap",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
+   "date": "2026-12-29T01:44:26.000Z",
+   "titleKo": "쿠바 우려 완화에 아시아 증시 상승 전망: 시장 종합",
+   "tr": "claude"
+  },
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "上海株寄り付き 小動きで始まる 米軍のキューバ攻撃で先行き不透明感",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9US3BUdV9lbklWLTZzS25LMTFNU3NxZVVBSDUyZFpLcVp6elprcjJvVTFmaVR6SEJEX0syazVxSDF6cUt1RDhlQnUycjlrQmhKdGtBSkZoc0p1dUZ6TEJDcUJ1ZXdOaC1MWnp5SQ?oc=5",
+   "date": "2026-12-29T01:43:50.000Z",
+   "titleKo": "상하이 주가 소폭 등락 출발, 미군의 쿠바 공격에 향방 불투명",
+   "tr": "claude"
+  },
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "香港株寄り付き 反発で始まる 自律反発狙いの買い レノボ高い",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iY0ZGZHM4YjZra2R4eFNDSHppalN4TkVkN0JWMllqajJCTll2YjlLSUJFMWRJOUtzcXRUeTdxLXlwNzhhWE5FU21meXB3cVdQdXptcUZPOFhTeG9vSlJ6SmpoamdqT05HWmN3cQ?oc=5",
+   "date": "2026-12-29T01:41:42.000Z",
+   "titleKo": "홍콩 주가 반등 출발, 자율반등 노린 매수세… 레노버 강세",
+   "tr": "claude"
+  },
+  {
+   "source": "infomax",
+   "outlet": "연합인포맥스",
+   "country": "한국",
+   "lang": "ko",
+   "title": "[오늘 외환딜러 환율 예상레인지]",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByeU9SbmtfRnYzRWYtb2VtX3lMV3FiTlZsVnZNaDAySElxX0tNUHpNSlB1OHJsSUpMNXcyelh6emlLaXd4alFfU1JDTzBrbERYUkFDd05SSDQtN1RSZURkOUdEcFhRaTRUc0dBTDRVNTk?oc=5",
+   "date": "2026-12-29T01:36:14.000Z",
+   "titleKo": "[오늘 외환딜러 환율 예상레인지]"
+  },
+  {
+   "source": "bloomberg",
+   "outlet": "Bloomberg",
+   "country": "미국",
+   "lang": "en",
+   "title": "Gold Edges Higher as Traders Look Beyond US Airstrikes on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZjE1LVRXbTdCaF9YbFgzeXQ1YWRPX0dWMGF2UkFndGFZOGZYZjRsRFU0QjNrMzRaeXQ4b1pESXo1MGR3bVpiS3FSdjU0NndhNzNGZjFZWmJiaV9sejVXd1JKUjhidkNISk9ySTF0SkJUUjdScGNZeWFzeUNHNlJ3Y1k2V2RoempFTjZ6NnI4SWFzeU5CbnBTVXVmelY4X3hkYTJwYzZTR3RpeHhXanU1cHhBSQ?oc=5",
+   "date": "2026-12-29T01:36:00.000Z",
+   "titleKo": "금값 소폭 상승, 미국의 쿠바 공습 이후 시장은 다음 국면 주시",
+   "tr": "claude"
+  },
+  {
+   "source": "wsj",
+   "outlet": "WSJ",
+   "country": "미국",
+   "lang": "en",
+   "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbjRSN2JmNE5feWFWR28zWktua1YwUF9mZ3RQUkJFempHSnIteW16OVZpRVdKUzlWZFZ0cGVzWVVTZC1ITzZHWGkwM204WWN6X09FbXVpRElSQ1Z5bm0zNzNXdjh4ZlFJd25icnZuRk9CWUFvbkU5Y0lKVmMzX3Y3RHFaRXJyWHdjdFRuM21mZHRSNGZtWEkxQ3A3YWttR0MzNjllMnk3NU5oV3hJUV9xRzlwd3FhMi1Lclc2eTRR?oc=5",
+   "date": "2026-12-29T01:32:54.000Z",
+   "titleKo": "알트리아·일본담배 인수 임박에 임페리얼 브랜즈, FTSE 100 상승률 1위",
+   "tr": "claude"
+  },
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "東証10時 日経平均は堅調 韓国株高も支え",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xODdqWHd3QnVqd2N1RF90X2tVRFlrS1o3bzRCaVBibGs0UnhaanBQTzN2cHNQUG1ORzZKWXZXY2IxYzdBLTNfRGc1YzJINDRfRzZfLVlKZlVYWHNnVjNxYWxaMWxCc0dTNWZxTw?oc=5",
+   "date": "2026-12-29T01:11:38.000Z",
+   "titleKo": "도쿄증시 10시 닛케이평균 견조, 한국 증시 강세도 지지",
+   "tr": "claude"
+  },
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "海外市場ビュー&米国株ピックアップ（12月29日）",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1zSmFUZU55N2lfS3QyMlc4aER0dVZZbmpZcFhQT1FueG9oTnRGQ1B5OWNtNDFYNnlDbzk1dVRrY0lKYW1WNC13czBHRV83YTJEUnhncjQ3Q0lYTlZTc0xpSnZUZGw4ZWUySzg2OTEwaWdLUGZjajRORF9IZzVtZw?oc=5",
+   "date": "2026-12-29T01:11:14.000Z",
+   "titleKo": "해외 시장 전망과 미국 주식 주목 종목(12월 29일)",
+   "tr": "claude"
+  },
+  {
+   "source": "ft",
+   "outlet": "Financial Times",
+   "country": "영국",
+   "lang": "en",
+   "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNHVYYXNNSDdwRDFsRE1NUGlOZGFEdDg5aXpNeE5jNFlQU0ZxUElXRzE5NlE2R0dBTU5xbFhteUhMUUhQTzY1ZHQ2UzBuTUZpZ2xkMVIyYXROak13Q24wSjVrd2taTE1XXzViR3hraEpqX2JGVUlfXzlsekNlR2M1WVhhU0o?oc=5",
+   "date": "2026-12-29T01:03:45.000Z",
+   "titleKo": "중국 증시, 2026년 기술주 매도세에 \"가혹할 정도로 참담\"",
+   "tr": "claude"
+  },
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "ウェザーニューズ株が反落 6〜11月営業減益、広告費増加で",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PLVVzYWtNbzZfd2RQbGJYVTBsa3oxeTg0OW5WSGpxVnZhMllXUDNKbGZPMExWOXBDc05PVVlGaDdtZG1UTU1FSDRubElBNlpWWUR2QVZMbFFnUWE5Z1JJa2d5N3VCZnllV0xRdw?oc=5",
+   "date": "2026-12-29T00:55:20.000Z",
+   "titleKo": "웨더뉴스 주가 반락, 6~11월 영업이익 감소… 광고비 증가 영향",
+   "tr": "claude"
+  },
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "J・フロントリテイリング株が反発 物言う株主の買い増しで思惑買い",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tVXVYNGNGR0ZIeHVMY0JxY1BzbVA3T2wtTkF3M1l1Y3VhYmpFajRnZ0JwV1lqTDRCMGM2eGRmUnpyWENrN3AwRm8xbkd5MFlza25qTzRQUUstc2h2Ykg3OHEyUnkyVWV5cDBNTQ?oc=5",
+   "date": "2026-12-29T00:54:57.000Z",
+   "titleKo": "J프론트리테일링 주가 반등, 행동주의 투자자 추가 매수에 기대감",
+   "tr": "claude"
+  },
+  {
+   "source": "infomax",
+   "outlet": "연합인포맥스",
+   "country": "한국",
+   "lang": "ko",
+   "title": "골드만 \"연준, 예상보다 덜 매파적…내년 금리인상 1회\"",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yWWRPejJSenNobjN5VVJJREJtdnhxWjQ5cWdlYlF4WDRVa20yS0ZSQjVhd09NZk10SnNCR3ZNMzRsUk5qSk1SS1JETG9VUUxoN2wwVG9HbXpPUFRiWjIxX3dhb0M2VWp4eVpwdFN6MGE?oc=5",
+   "date": "2026-12-29T00:49:32.000Z",
+   "titleKo": "골드만 \"연준, 예상보다 덜 매파적…내년 금리인상 1회\""
+  },
+  {
+   "source": "mk",
+   "outlet": "매일경제",
+   "country": "한국",
+   "lang": "ko",
+   "title": "코스피, 저가매수에 1%대 상승…코스닥도 강세(종합)",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rNXVacEVVOGVCcnZpQVdHWi1GZWFxRWowRXZXbjdxZWlQUHRLUjd1UmZSRW9GYzQ1Q3FWMFUyb2hHSHNLZ2xpWUQ1TkpzMk9HUmc?oc=5",
+   "date": "2026-12-29T00:48:11.000Z",
+   "titleKo": "코스피, 저가매수에 1%대 상승…코스닥도 강세(종합)"
+  },
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "トヨタ株が小動き 米国のキューバ攻撃後のドル買い一服",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xaW5hV1FyNEFWWGZtdnU2dUs2bkREclR6ZjEyYVpLVUJvWXpvMFpwVExCYURDVFNRc1J2RkFjY2wxdndFV3ROZVJMam56ZTFHekd5TjFFcnF0b3p1UDI0TERCYm9TUjR6a1FvbQ?oc=5",
+   "date": "2026-12-29T00:48:01.000Z",
+   "titleKo": "도요타 주가 횡보, 미국의 쿠바 공격 후 달러 매수세 주춤",
+   "tr": "claude"
+  },
+  {
+   "source": "wsj",
+   "outlet": "WSJ",
+   "country": "미국",
+   "lang": "en",
+   "title": "The Morning Risk Report: U.S. and China Renew Trade Pause for Six Months",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVnFTdHRwSlprVjJJeDVXd0RoVVltRGdUdThIYUNIZ1ZrcExWTTZxa3E5SEdhelZlczVuRHdNbm85Z1dJNU1feVZtYmNXNUV1b2dsWFR3MDRWeGsxbENPTlhxNEp5QkZHZmR0THZLbEJwd0ZwV2haeUtOTEk4S0ZPMlRtQVpnUzZfNTBESjgtYWpYYVpCa2xzWEt2b2Y0ZWliNV83QmhSSDc5RHRlbmRpLUEwemZSb3RpOGNjcmxEZ1Q?oc=5",
+   "date": "2026-12-29T00:45:35.000Z",
+   "titleKo": "미중, 무역 휴전 6개월 연장 합의",
+   "tr": "claude"
+  },
+  {
+   "source": "wsj",
+   "outlet": "WSJ",
+   "country": "미국",
+   "lang": "en",
+   "title": "Oil Futures End Mixed Ahead of Holiday Weekend",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEtnTTVPWGZ6M05XbndwUXlOeHlPRDNtTEFuN0d2bGNvcU5pX2tOdGVTWVczc3ZKdFZHbTVkd2NYRk5SdkNFQ0U1YkgtSUNFYzljWU1RS1ZzSmFTMUtLcE80X3lfbG5VSkZYM0ZMWkkwTzM5TjhISjV3Q0Z6SVV5WEJ0UTdIM3pSdVRLQWw1VVRFWUdmSjlnTGZ0ZW8wZ0c1cWRUN0pn?oc=5",
+   "date": "2026-12-29T00:42:02.000Z",
+   "titleKo": "기름 선물, 연휴 앞두고 혼조 마감",
+   "tr": "claude"
+  },
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "ｉシェアーズ 日本株 エネルギー トップ １０ ＥＴＦ （ＭＳＣＩ）[709A]の市場価格は「日経会社情報DIGITAL」。",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBORmtLRUVXa3U1d0FEWkxtSnRWMWlyODNpZV9nSEJMN295VTlwNnVscUxRZG1pSS1IWl95TWpDV2lLYURmNlNubkhJOW1VcTNRWFcwRUEzTS1DdXk4eDRHcHU1ekU0Y2NiaE4zdg?oc=5",
+   "date": "2026-12-29T00:40:18.000Z",
+   "titleKo": "iShares 일본 에너지 TOP10 ETF(MSCI)[709A] 시장가격은 '닛케이 회사정보 DIGITAL'에서 확인",
+   "tr": "claude"
+  },
+  {
+   "source": "infomax",
+   "outlet": "연합인포맥스",
+   "country": "한국",
+   "lang": "ko",
+   "title": "S&P500 선물, 쿠바 공습·기술주 약세에 소폭 하락…美 국채금리↑",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1XRFpxR2JJZmx2b21HVlFUN0lHeDJSTFlYQjBvVkVOSkxPTzRNVTY4R0U5cHloMWxaSnB1NjRma0JIWVlYbmJoTkhhNGdaajJIXzlfVF9uZExfSTRTTUxpNC12Q3QxTXd1czlHbnV1NGU?oc=5",
+   "date": "2026-12-29T00:38:48.000Z",
+   "titleKo": "S&P500 선물, 쿠바 공습·기술주 약세에 소폭 하락…美 국채금리↑"
+  },
+  {
+   "source": "mk",
+   "outlet": "매일경제",
+   "country": "한국",
+   "lang": "ko",
+   "title": "美 반도체 수출통제에 中 희토류 맞불 전망…관련주 줄강세",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XZXNxTHdNd0JNMzBYQTBQVnVsYWFkdTI4QjBwSzZjbk5iQ2V1UzdqNjhCcEp3dmI2UEd5TzVHSWZ2YVdoakVyQVl4bXlPRGdDNmc?oc=5",
+   "date": "2026-12-29T00:35:36.000Z",
+   "titleKo": "美 반도체 수출통제에 中 희토류 맞불 전망…관련주 줄강세"
+  },
+  {
+   "source": "infomax",
+   "outlet": "연합인포맥스",
+   "country": "한국",
+   "lang": "ko",
+   "title": "쿠바 공습에도 코스피 1%대 상승…개인 순매수 전환",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BSEhfU0JJSXhZRDhwV0tGY2VfbjIzMlg0NGRmMENtdHUyTVMzU3MyV1VjOC1nazB6S1RSMi1EblJpOVhpUnhVRThST0I2UGJyVVJnM1hvaTEyOWFHUlh2bC1CLUxhTmpYTjUzMWoyMXg?oc=5",
+   "date": "2026-12-29T00:28:12.000Z",
+   "titleKo": "쿠바 공습에도 코스피 1%대 상승…개인 순매수 전환"
+  },
+  {
+   "source": "mk",
+   "outlet": "매일경제",
+   "country": "한국",
+   "lang": "ko",
+   "title": "배당락에도 삼전닉스 반등…코스피 장중 5200선 회복",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE42UWZYMVhHVWF1bmtWcmUtb3BZTnVhbDBKbllQM0x4T2ZmdmxJVDE0Z0R3OUdLNHRGTFNFQl9SbWlMUEZNMXZMM3d2Wks2TmN4OXc?oc=5",
+   "date": "2026-12-29T00:26:01.000Z",
+   "titleKo": "배당락에도 삼전닉스 반등…코스피 장중 5200선 회복"
+  },
   {
    "source": "wsj",
    "outlet": "WSJ",
@@ -49,7 +327,7 @@
    "lang": "en",
    "title": "China Industrial Profit Growth Slows in November",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeDBGeE1BYjJpYTNvVDJINldiWHZhbndjWUZtd0xEc0VGc1BsMXRhaXh2a0liMjkzdlFrQmpxX1VDdlpha3JvbzJpamxrMjlnNUVkbEZrOUcwNTFGSk9laENGTkNIVUZJQi1ibThIX2VKX0dJZUtyeE0yeFppYXZTbnh2cmtiSnQ0MGdVeTRVMA?oc=5",
-   "date": "2026-12-28T21:25:05.000Z",
+   "date": "2026-12-29T00:25:05.000Z",
    "titleKo": "중국 11월 산업이익 증가세 둔화",
    "tr": "claude"
   },
@@ -58,20 +336,281 @@
    "outlet": "매일경제",
    "country": "한국",
    "lang": "ko",
-   "title": "코스피에 삼전닉스 빼면 뭐가 남죠?…“대만의 호국신산은 여럿입니다”",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GcWxNRTRfei1xTkpzOGFIYVpHYXA3WnVWai1UY2YyYm93cFdnd3hYWER4b0dYTEJGU0FLQ0pjbUlDcTBaU2NUU0M5OFRtQmp2VFE?oc=5",
-   "date": "2026-12-28T21:11:01.000Z",
-   "titleKo": "코스피에 삼전닉스 빼면 뭐가 남죠?…“대만의 호국신산은 여럿입니다”"
+   "title": "대만증권거래소 총경리 “K증시 참고해 내년 밸류업 지수 구상” ［2027 신년기획］",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uMDMzTUJwQUIxWjZBQk13aGRDSmFGRVQtMDlXazlmR1dHZWY1X19hZm5IS3J1NXFyeVhyLWoycUdnZzBIZHBiOFdVRzhNQTlJa1E?oc=5",
+   "date": "2026-12-29T00:19:28.000Z",
+   "titleKo": "대만증권거래소 총경리 “K증시 참고해 내년 밸류업 지수 구상” ［2027 신년기획］"
+  },
+  {
+   "source": "mk",
+   "outlet": "매일경제",
+   "country": "한국",
+   "lang": "ko",
+   "title": "코스피, 장 초반 1%대 상승…코스닥도 강세",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tdnlIUGZ0N3c4WlpKdTJ5WGRReWthNVBwUld3M3VzWnVpbHc0c3BpRi1KSU1BQXU5dEU4TzVuNEI4TXJWWXBaMHBielA2RUFFVFE?oc=5",
+   "date": "2026-12-29T00:07:51.000Z",
+   "titleKo": "코스피, 장 초반 1%대 상승…코스닥도 강세"
   },
   {
    "source": "infomax",
    "outlet": "연합인포맥스",
    "country": "한국",
    "lang": "ko",
-   "title": "[뉴욕증시-1보] 산타 가는 길에 칩 규제·쿠바 돌뿌리…나스닥 0.38%↓",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSaUZoTnotdkh6WnliTE9WU0lmaHZkdmh4SUkzc0RKcS1oXzhtV0xVSlVKSVVnUV9pMkVnNXg0dmhNd294RWJHV1JwRm1yejdFY3U0U1pfYXJLb2cxRWFCMkpaTWpCNmlzNHd5LVhzb3I?oc=5",
-   "date": "2026-12-28T21:08:06.000Z",
-   "titleKo": "[뉴욕증시-1보] 산타 가는 길에 칩 규제·쿠바 돌뿌리…나스닥 0.38%↓"
+   "title": "국채선물, 거래 저조 속 혼조…10년물 1틱↑",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YeTZSNG0tUHpSc1ROSnZOWjV2TXgwclppMUxxOW50SjVyblVsb2k5SnFsRncwOTB3Zldra1ZYdWNyRWdQSDR0VmxrSUpFZ2VZSWNJeHQ4Z2ZHMy1xdDlUWE8tR056QS1RLVB6VUtRSzM?oc=5",
+   "date": "2026-12-28T23:55:55.000Z",
+   "titleKo": "국채선물, 거래 저조 속 혼조…10년물 1틱↑"
+  },
+  {
+   "source": "infomax",
+   "outlet": "연합인포맥스",
+   "country": "한국",
+   "lang": "ko",
+   "title": "[美 쿠바공습] \"1월 새 의회 예산압박, 확전 억제요인…증시타격 미미\"",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBscjlCOUpsOTJ0djA0REtpcXhLTTBqUUhIX1lkdmtzdHBSOXVlQ0NJaWc1Y1FxQXlleFA5SjVJbTdCNVE5ZG03c1NpcC1fU1Q0Qjh4c2VkUWxBN3Z5ZWVTeVJtbGN6dGtyLUpKM2hZRnA?oc=5",
+   "date": "2026-12-28T23:53:15.000Z",
+   "titleKo": "[美 쿠바공습] \"1월 새 의회 예산압박, 확전 억제요인…증시타격 미미\""
+  },
+  {
+   "source": "infomax",
+   "outlet": "연합인포맥스",
+   "country": "한국",
+   "lang": "ko",
+   "title": "[美 쿠바공습] \"방산실적 영향 제한적…추가 타격·반격, 에너지공급 관건\"",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfN2VSLWY3MWtTeTBSUEZxVmpvTVl6YW9KYnhaTjIzaV9ET19yWTBlbGFOTWV0ZzRTUXMxdW1qb0NEN3hlX1ZHc0twNFhHSnhJdFplQVRGeE1RSmZFdE9YZXNzZjlLNURMd3Q1b0dnMHU?oc=5",
+   "date": "2026-12-28T23:38:19.000Z",
+   "titleKo": "[美 쿠바공습] \"방산실적 영향 제한적…추가 타격·반격, 에너지공급 관건\""
+  },
+  {
+   "source": "mk",
+   "outlet": "매일경제",
+   "country": "한국",
+   "lang": "ko",
+   "title": "'메로나·붕어싸만코' 美서 인기…빙과 수출 1억2천만달러 넘어",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91RGxHYzcyNHJMU25ZWmI1XzltVVJ5YnRtQzlHblY3ZUl2bC1qUVZmNm9aSTd3NXBoY3ZkWEtrTndtbkdVMUlTdThmVTJmTE5IWUE?oc=5",
+   "date": "2026-12-28T23:36:11.000Z",
+   "titleKo": "'메로나·붕어싸만코' 美서 인기…빙과 수출 1억2천만달러 넘어"
+  },
+  {
+   "source": "mk",
+   "outlet": "매일경제",
+   "country": "한국",
+   "lang": "ko",
+   "title": "[美 쿠바 공격] 증권가 \"국내 증시에 미칠 영향은 제한적\"",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KcU1idjZWWmVUSXFyQ2EydkhaN1pQc1J6NkNQd05MUC14dFljTHhxZFpGSXhxcDY3RjFIUWs1QVNsMTBrWVUtbVlic2VqN3FrNHc?oc=5",
+   "date": "2026-12-28T23:35:34.000Z",
+   "titleKo": "[美 쿠바 공격] 증권가 \"국내 증시에 미칠 영향은 제한적\""
+  },
+  {
+   "source": "infomax",
+   "outlet": "연합인포맥스",
+   "country": "한국",
+   "lang": "ko",
+   "title": "[美 쿠바공습] \"이란과 달리 국내증시 타격 제한적…유가영향도 적어\"",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1VU1dsRUhDSEJDbXRpb1ZsdTZaaEh5V2dsVUlyWW0tMTU5WGpBV2ZNemg5bnlCUmVfQTBuaTBHREZESGVtaUYzSWE0RGlDTHBoWE1HSTQ1VndIRzJ3NVN0SGhtZ2wwTmQ4ZFdxZHFfNXg?oc=5",
+   "date": "2026-12-28T23:34:38.000Z",
+   "titleKo": "[美 쿠바공습] \"이란과 달리 국내증시 타격 제한적…유가영향도 적어\""
+  },
+  {
+   "source": "mk",
+   "outlet": "매일경제",
+   "country": "한국",
+   "lang": "ko",
+   "title": "트럼프 \"中·러 아닌 연준이 가장 크고 위험한 적\"",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE16MlhmLW9iQTdvWnRKVVl4Nk9QTzd4TkRia3V1QlVoeWVoWVdXd1l5bTRtQWtjalBrS2hIV1pvd09BeWVoNEI5Rm5OX2kxM282U1E?oc=5",
+   "date": "2026-12-28T23:30:35.000Z",
+   "titleKo": "트럼프 \"中·러 아닌 연준이 가장 크고 위험한 적\""
+  },
+  {
+   "source": "bloomberg",
+   "outlet": "Bloomberg",
+   "country": "미국",
+   "lang": "en",
+   "title": "Korea’s World-Beating Stock Rally Turns Into AI Cautionary Tale",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPY3VHdHdiSDQzVTBnX0R1bXNYcTl5d25WTDZsUDVBajhhWlJIdEwySmJiUS1lMVhsTGt4UW45S3o0N05rcFowdWd2ajlRM2FyTm5fcjVqMUVPbWJXTHVhVVpTdWtZdHYxNF9BMkd5UnRLYzE3RjNEamVTNGphZGtsT0JRb2RyVXRNaFpiZE45QkRlc1lxVU8wLXlHYjF2aThGNVhjTXlrai1YV2c3N1ZINDViRk0?oc=5",
+   "date": "2026-12-28T23:30:00.000Z",
+   "titleKo": "세계 최고 수준이던 한국 증시 랠리, AI 경고 사례로 전락 조짐",
+   "tr": "claude"
+  },
+  {
+   "source": "infomax",
+   "outlet": "연합인포맥스",
+   "country": "한국",
+   "lang": "ko",
+   "title": "[美 쿠바공습] 김학균 \"국내증시 영향 제한적…장기 지정학리스크 살펴야\"",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBfbU44SkpNejhSSGJvNHNNMkZhcXlaWFVtblJiU21ma1doTUdiV2YycTkxMHRWbll3cmstUGZPdG4wUTFxMkpkSV9nSEpjZ2VRZzZoZnZFNUhfMHU2Y3p1bDVDMTVvLWFYZGJmcnZGOFE?oc=5",
+   "date": "2026-12-28T23:25:37.000Z",
+   "titleKo": "[美 쿠바공습] 김학균 \"국내증시 영향 제한적…장기 지정학리스크 살펴야\""
+  },
+  {
+   "source": "bloomberg",
+   "outlet": "Bloomberg",
+   "country": "미국",
+   "lang": "en",
+   "title": "Japan’s AI Trade Shifts Toward Small-Cap Software, Cyber Firms",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObjFXWHZaaTNud1dyQUg5LWUxNW43YTNtQU5QMjFhOGNfaFZGWmNQSTc0aDE3azQyZ2RRQ3puRDVMRGRXWXJuSUdJVjAySUI5RkZZN3ZjOG05djZKM3FmbjVHVGRtUXNzQTl3OE5lekVleXBoTnJFSjJpblJYckFZMFpVZ2lRR3JwZ3N5WFVyMWx1XzV4N1Mtb0ViZE03NkJfaDRxQWlfdTljeGZCUnFIaTBB?oc=5",
+   "date": "2026-12-28T23:11:42.000Z",
+   "titleKo": "일본 AI 투자 흐름, 중소형 소프트웨어·사이버 보안 기업으로 이동",
+   "tr": "claude"
+  },
+  {
+   "source": "bloomberg",
+   "outlet": "Bloomberg",
+   "country": "미국",
+   "lang": "en",
+   "title": "Standard Chartered Online Banking Hit by Outages Across Asia",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMXM3bXdUVWw2N0xISUZ2RG13dFVna3B0TmN0RUFvX1VnZDFzU2Fmck5MOE1WV0pOd1RQdTRyT2taZDkyTVZ6MXVTS3JoQjFoSUdEbTl3V3czX2lMcUJmdWlXcG9GMEpLSXlEQUlUMnQ3RHU3MGItX1dqOVlWTGNNeHQ4b19LSExoOVVWYkNlc3Y2dlA5VU9LZHRZdFFhS2ctcEdDcC1aZ3RRZjRDbmJ5Yg?oc=5",
+   "date": "2026-12-28T22:51:04.000Z",
+   "titleKo": "스탠다드차타드 온라인 뱅킹, 아시아 전역서 장애 발생",
+   "tr": "claude"
+  },
+  {
+   "source": "mk",
+   "outlet": "매일경제",
+   "country": "한국",
+   "lang": "ko",
+   "title": "증시 오늘 '핫이슈'…\"'블루쓰나미' 수혜주, 왜 이제서야 반응하나\"",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zRHJSMzdVQjlZWGdsRFpPZnBuQW9RUzdlRjNZZHRLdzR3YlY5YU5abFZ5eEx3UW1VblZJXzdmaFhlcGl1azF3YnA1TUZxNjJrUnc?oc=5",
+   "date": "2026-12-28T22:21:01.000Z",
+   "titleKo": "증시 오늘 '핫이슈'…\"'블루쓰나미' 수혜주, 왜 이제서야 반응하나\""
+  },
+  {
+   "source": "mk",
+   "outlet": "매일경제",
+   "country": "한국",
+   "lang": "ko",
+   "title": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JQV8tRkN2QmdVc2xzLU1WaGZGZVpTQUtEQ2tHUjktbVZST0ktSXlwblp1RUFHeUpfSDlrQUQ5YjJja3RIU2g0b3RHNVlRWGYzVlE?oc=5",
+   "date": "2026-12-28T22:14:29.000Z",
+   "titleKo": "뉴욕증시, 美쿠바 공습·반도체 규제에 하락…나스닥 0.4%↓(종합)"
+  },
+  {
+   "source": "infomax",
+   "outlet": "연합인포맥스",
+   "country": "한국",
+   "lang": "ko",
+   "title": "[2027 산업전망⑪] 화장품, 환율 딛고 다시 날아오를까",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xLWI2QVM5XzRkMURhMG5TX3h1NkZsT1lUUjFwcDFKdmMyYVY4dDYzaG1BbUNiVkpWUmNOZlVuMl9Kak1MUXVTU1drY3NKc1h3WHFhOUJ2T1NoMUFvMnl4dXpmczQxX2ZaMXE1em1YeG4?oc=5",
+   "date": "2026-12-28T22:07:18.000Z",
+   "titleKo": "[2027 산업전망⑪] 화장품, 환율 딛고 다시 날아오를까"
+  },
+  {
+   "source": "infomax",
+   "outlet": "연합인포맥스",
+   "country": "한국",
+   "lang": "ko",
+   "title": "[뉴욕유가] 美 쿠바 공격에도 확전 신호 없자 하락…WTI 1.29%↓",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44bGdzS00xbl9Qb20wT1hWWVVfNVVMdEFlaThTSlRxTTMyTjVYa0ZOOHB1eUkwcDZvekItdmlnWEZ4NUR0X2R0S0hjdjhoSnlRZ2F4Z0wxdDhKTGJXOUdWdEtVdzd4dG5UOXhud0pZVG0?oc=5",
+   "date": "2026-12-28T22:01:37.000Z",
+   "titleKo": "[뉴욕유가] 美 쿠바 공격에도 확전 신호 없자 하락…WTI 1.29%↓"
+  },
+  {
+   "source": "mk",
+   "outlet": "매일경제",
+   "country": "한국",
+   "lang": "ko",
+   "title": "“쿠바 공습 영향”…원·달러 환율 1340원 돌파 : AI해설",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sdllvdzBpdEtkR3MzSmM3Q09VYVZUNnF2TU9PaV9VQWV3SFJmVHZ3REJ2N25EbzVORjJiZHdTbERNeHBJQ0Z1bWJUdmViSlJpeU04ZEM1d19DcGowSUp2Z0xOQ1Y0R2lRMGUxVHoxRQ?oc=5",
+   "date": "2026-12-28T21:58:26.000Z",
+   "titleKo": "“쿠바 공습 영향”…원·달러 환율 1340원 돌파 : AI해설"
+  },
+  {
+   "source": "wsj",
+   "outlet": "WSJ",
+   "country": "미국",
+   "lang": "en",
+   "title": "U.S. Stocks Decline Slightly After Cuba Strike",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWWNpUE81RzdBRlMtN2Qxb0FLNjg3TjZuMW00YTZWcmU3RGtuLS1oOXZObXV5bDU3WUdidkFRdFBlbFA1UjJiZkZ1X2oteWhCUlMwWF80amtVSjFKcU45M3FHd0pfUTlMdXU4V0RnTzZIa1YtYmxqeU9tWGRzMGlWWmJBQTlrX1VUYzhvd3l6VnJGWXM?oc=5",
+   "date": "2026-12-28T21:39:00.000Z",
+   "titleKo": "쿠바 공격 이후 미국 증시 소폭 하락",
+   "tr": "claude"
+  },
+  {
+   "source": "bloomberg",
+   "outlet": "Bloomberg",
+   "country": "미국",
+   "lang": "en",
+   "title": "Yen Slides to Weakest Since July in Thin Holiday Trading",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXlVdWJqRHNqNmhpaS1CZVRDU01ZX3hsVkttcURhN3pQdFFEQW0yVWdvOGpnZ0tnNUY3bXE1Zi1hVFRhN1Z4RHcxcENCdDlBRjJ4ZDhJOWFUQlhCSmVsdWxjRWoyTWJxTkstbF9KZlpKZmd0b2hlb1RReElocFY3MGs0VkpDYS0xRXA5Slc0WmJRVUVxN1c0YWhWX2JjTFlkZUJ2cEI1WkdpSGJySTBTWExfWQ?oc=5",
+   "date": "2026-12-28T21:30:20.000Z",
+   "titleKo": "엔화, 얇은 연말 거래 속 7월 이후 최저 수준으로 하락",
+   "tr": "claude"
+  },
+  {
+   "source": "mk",
+   "outlet": "매일경제",
+   "country": "한국",
+   "lang": "ko",
+   "title": "두달째 고공행진 韓공포지수…외국인 코스피 복귀에 걸림돌 : AI해설",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlMUNfNkt5RG84djdzLXZlSVdlTUZYY3BZUUlWSmxtS0M4UjZtZUNaXzZhLWlOUzNRRjVpVnBfaThlUkd6bE5ab3J6MUFmMXJkam5MX0xCWjBWVG5Za2NwOXMxWG95MGw4SUZNQQ?oc=5",
+   "date": "2026-12-28T21:30:16.000Z",
+   "titleKo": "두달째 고공행진 韓공포지수…외국인 코스피 복귀에 걸림돌 : AI해설"
+  },
+  {
+   "source": "bloomberg",
+   "outlet": "Bloomberg",
+   "country": "미국",
+   "lang": "en",
+   "title": "Dollar Extends Gain as US Strike on Cuba Triggers Haven Demand",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ0pOVmFya2ZjWW14VlN1VUNrZWR0alRGcmZLNWR5SXN6bkJyNEZ1SmVwM002cFpYX1h5akw4S0drSzVlRU93U2NCMnk4SlpHRFpZZGVFZUttWkdqbWtERzE1bGxsSzNXV0U3Mm9SWXpaQWhkOGNLX19qSnJpLXBjN2t3R1c3Z01icGVJbFdNdENEcm0zYW0zdFVnbjFKd2dsSlVxRVY3bW5SSkJGamU4a1lubw?oc=5",
+   "date": "2026-12-28T21:28:19.000Z",
+   "titleKo": "미국의 쿠바 공격에 안전자산 수요 몰리며 달러 상승세 지속",
+   "tr": "claude"
+  },
+  {
+   "source": "bloomberg",
+   "outlet": "Bloomberg",
+   "country": "미국",
+   "lang": "en",
+   "title": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
+   "date": "2026-12-28T21:19:43.000Z",
+   "titleKo": "트럼프, 중국 칩 규제 법안 발효 허용…무역 휴전 시험대",
+   "tr": "claude"
+  },
+  {
+   "source": "wsj",
+   "outlet": "WSJ",
+   "country": "미국",
+   "lang": "en",
+   "title": "U.S. Treasury Yields Steady Amid U.S. Strike on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZjJ1VmpoWlJDUS1ORXhtc1VNcjdMaGw4NkhEd1NkMXpaWENZaS14MTFMZjJUQ1RrT3FNamNsUmFDZzBsaXNQSWRKbE1GY3N6eFpzcDBFOGtzSGY2WUxxcHJSdENuQTBtU3lwUXk2Y0h5YXFob3FneDhELS1RMnRfRjBGRVdELUE0VEtPN0JhVGRLNzQ?oc=5",
+   "date": "2026-12-28T21:14:00.000Z",
+   "titleKo": "미군의 쿠바 공격 속 미국 국채 금리 보합",
+   "tr": "claude"
+  },
+  {
+   "source": "bloomberg",
+   "outlet": "Bloomberg",
+   "country": "미국",
+   "lang": "en",
+   "title": "Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZlV2RFBQTjF1X1ZZQ2dZaUtBZFo0RmRrWTRXTUhvNGZPS1BkcVBzc05sMHNTaXJDbUZjQVMxRXNCX0s5aXJVcTRuRUxUUHZaNm56bjNKclhJb1lkcjFkRlJWVFJidzgxQkNpYmRGdFlYWmVJWmVObUVOZHRfZW1ORDBRWGVOVkFQOFNIX1UzOGpnSVJWTFRRaHlBVEkxeWgtN1c3eGhlcjRlQ2JJVlEzMFpmdVJMQQ?oc=5",
+   "date": "2026-12-28T21:12:45.000Z",
+   "titleKo": "중국 칩 규제에 투자심리 위축…비트코인 5만 달러 아래로 밀려",
+   "tr": "claude"
+  },
+  {
+   "source": "bloomberg",
+   "outlet": "Bloomberg",
+   "country": "미국",
+   "lang": "en",
+   "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+   "date": "2026-12-28T21:10:36.000Z",
+   "titleKo": "달러 상승·주가 선물 하락, 미국의 쿠바 공격에 시장 종합",
+   "tr": "claude"
+  },
+  {
+   "source": "bloomberg",
+   "outlet": "Bloomberg",
+   "country": "미국",
+   "lang": "en",
+   "title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFuMkUxR1dGNHNhaUVzODdCbHpid0Mwcm92Z3J5dTNReEh3S2ZERHlXRGY5VG9rUzJ5TlF1eGg0OFV1Q1FCUFk3ZDNBUlFlc1VkMEh3RmlIQ2VlR25HTGYxemlBbXFNdEd5LXYtRDBsejdOQWU0SVowUlNwTGlJdkRpbnJPcERwZ3hJN09kQkxmTUtlZnpyVFdxYktLT0ZqVVFfNnNGUlhTLWtNeS1XT1Rrdw?oc=5",
+   "date": "2026-12-28T21:10:02.000Z",
+   "titleKo": "중국 규제·쿠바 공격 여파에 미국 주가지수 선물 하락",
+   "tr": "claude"
   },
   {
    "source": "bloomberg",
@@ -85,80 +624,6 @@
    "tr": "claude"
   },
   {
-   "source": "mk",
-   "outlet": "매일경제",
-   "country": "한국",
-   "lang": "ko",
-   "title": "[코스피·코스닥 전 거래일(28일) 주요공시]",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MV3pJd1Vadk1IWlh3TmNBYzNTb2tvNDZVVlRUSDhvLWFELWo2cTJhRHRQaDZ5U2lOUG5qNHVzQXUzZjlLNDkyLUliRGhaM0hKSWc?oc=5",
-   "date": "2026-12-28T21:05:00.000Z",
-   "titleKo": "[코스피·코스닥 전 거래일(28일) 주요공시]"
-  },
-  {
-   "source": "bloomberg",
-   "outlet": "Bloomberg",
-   "country": "미국",
-   "lang": "en",
-   "title": "Anthropic Faces Greater Scrutiny in Year Ahead on Sales, Safety",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOU20yTl9yUm5ERy00SU5ULXB0QktVaDliaTZjRU1ORmhGeV9qTXM4TWFBV21HeF95R0RhQ0FMa3JFV181NmRhVU9DNWJUZkxTd1JPN3lIc01vbFlLSmFrMHpWNWVVSTFWLWpsYVhMRjlIcTNxWnRjaEJXYTJGOUctRzQ2TG5mcm1RRlRTcGJ5Y0M5Rmw4WFVxSGVUdnFYb2JnSzBSU1JudThGOHZWbmN4a1QxUnZVclRp?oc=5",
-   "date": "2026-12-28T21:04:08.000Z",
-   "titleKo": "앤트로픽, 내년 매출·안전성 두고 감시 강화 전망",
-   "tr": "claude"
-  },
-  {
-   "source": "wsj",
-   "outlet": "WSJ",
-   "country": "미국",
-   "lang": "en",
-   "title": "Imperial Brands Shares Top FTSE 100 Risers as Altria, Japan Tobacco Takeover Nears",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbjRSN2JmNE5feWFWR28zWktua1YwUF9mZ3RQUkJFempHSnIteW16OVZpRVdKUzlWZFZ0cGVzWVVTZC1ITzZHWGkwM204WWN6X09FbXVpRElSQ1Z5bm0zNzNXdjh4ZlFJd25icnZuRk9CWUFvbkU5Y0lKVmMzX3Y3RHFaRXJyWHdjdFRuM21mZHRSNGZtWEkxQ3A3YWttR0MzNjllMnk3NU5oV3hJUV9xRzlwd3FhMi1Lclc2eTRR?oc=5",
-   "date": "2026-12-28T21:02:54.000Z",
-   "titleKo": "알트리아·일본담배 인수 임박에 임페리얼 브랜즈, FTSE 100 상승률 1위",
-   "tr": "claude"
-  },
-  {
-   "source": "wsj",
-   "outlet": "WSJ",
-   "country": "미국",
-   "lang": "en",
-   "title": "P&G Is Watching Store Shelves to Keep Products in Stock",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYlREenlobUxhanNnTE9tazg0SFVnRThrdFhUQ2hXZWZZOEE3UlM2OUFwYUFPOVlRd3RZOXl0UEZtdmVZSk83dkFsYjMyTmJYMERzSFhpRnc0dEdQRWRoVGs1aE4tR0xzSGl4Rnhvc2dXUmVyYjV3MUc3OU93MVVjeWY3N2ZjOGVYcmNuYWlMV3F2eE9PTW0tbVlYems1d0tCWExn?oc=5",
-   "date": "2026-12-28T21:02:29.000Z",
-   "titleKo": "P&G, 매장 진열대 모니터링으로 재고 유지 나서",
-   "tr": "claude"
-  },
-  {
-   "source": "bloomberg",
-   "outlet": "Bloomberg",
-   "country": "미국",
-   "lang": "en",
-   "title": "Toxic Water in Chile Lays Bare Copper Mining’s Ecological Threat",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZjNlQUVhMkxmSmVDYnJvMzVkVjdUck9id09Nc1dTbGtQdTFnNGN3NFVTV1FwdUdiUThubERPVDFOdk5GcVk1dWxDbmF3cTVhVzN4RnpUdlk3aU9ZbkhKMTk0dnJhTFF3ZGhoZUJRdW5DTEljQ295QjdweDAtV25VS2c1QUN3SGtUYW0tUlkwMklKUUctMGs5NUVPQ0VrY3VVTFNGNzhKYnJvMGtTMGZXWUdZdUk0QQ?oc=5",
-   "date": "2026-12-28T21:01:02.000Z",
-   "titleKo": "칠레 독성 물 오염, 구리 광산의 생태 위협 드러내",
-   "tr": "claude"
-  },
-  {
-   "source": "mk",
-   "outlet": "매일경제",
-   "country": "한국",
-   "lang": "ko",
-   "title": "내년 의약품·의료기기 수출 증가폭 '절반'…\"국산화 등 필요\"",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFWWp4WUJZcHNPNkNON1dMaUdzT0oxdExaWUpJUzFhZl9LMVRXUUFKSmUyWjJMWThPWVU5QUFjNXdVY2dvLUROYlA5bXFQQ1V3NXc?oc=5",
-   "date": "2026-12-28T21:00:15.000Z",
-   "titleKo": "내년 의약품·의료기기 수출 증가폭 '절반'…\"국산화 등 필요\""
-  },
-  {
-   "source": "mk",
-   "outlet": "매일경제",
-   "country": "한국",
-   "lang": "ko",
-   "title": "한국 수출서 아프리카 비중 1%대…\"남아공 등 3대거점 공략해야\"",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FS2haOWJ0MUF3akxUUFZDYUU3UUl2dWFHZWI5SFBaZkFOc0NGRVEyY2NyMjNYM1M1SW95RzM0SjI2cUp1RGpZTDNqWTQ3SmVpOXc?oc=5",
-   "date": "2026-12-28T21:00:13.000Z",
-   "titleKo": "한국 수출서 아프리카 비중 1%대…\"남아공 등 3대거점 공략해야\""
-  },
-  {
    "source": "cnbc",
    "outlet": "CNBC",
    "country": "미국",
@@ -168,27 +633,6 @@
    "date": "2026-12-28T20:33:48.000Z",
    "titleKo": "2027년 주택시장 개선 기미 전무…CNBC 다이애나 올릭 \"반등 신호 없어\"",
    "tr": "claude"
-  },
-  {
-   "source": "wsj",
-   "outlet": "WSJ",
-   "country": "미국",
-   "lang": "en",
-   "title": "It’s the Hottest Sport for Girls—and a Gold Rush for Private Equity",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNjM0SjhCMlhWLWQyMEUyek9qU0NZX1ktT2psTXhCV3QwenN2ejVIZDU2OTNqUzhNQWlnSUhnVUlEVDMtZDZ2UWhuSk9BT3NjS1NGVU5qb2taME5zRUQwdEh4Y2JvU0R6bEN1dV90dVpmckJKcUVvQ2pNMkt4bjl2MnpBaWdubTl2N3NhWFRuRGRrMHRGa08zLVo4QjNEd0JJZU1z?oc=5",
-   "date": "2026-12-28T20:33:29.000Z",
-   "titleKo": "소녀들이 가장 많이 하는 인기 스포츠…사모펀드의 노다지",
-   "tr": "claude"
-  },
-  {
-   "source": "infomax",
-   "outlet": "연합인포맥스",
-   "country": "한국",
-   "lang": "ko",
-   "title": "美 국채 입찰, 연말 맞아 한날 두건…2년물·5년물 모두 수요 부진",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aUUNzVE1mNzRVVzJ2d1RhWThLT3ZUZDN4c1kwWWUyUVZLLVNwUV9BeDFRcFZscXVGM3Bkb25UZnlyNGNIeFZGR2M2OWtpNDFuZnZwQW9xNDJqWTVlc0dWV3hsWkM3NlJHSnhIZ3BLMmg?oc=5",
-   "date": "2026-12-28T20:29:53.000Z",
-   "titleKo": "美 국채 입찰, 연말 맞아 한날 두건…2년물·5년물 모두 수요 부진"
   },
   {
    "source": "cnbc",
@@ -206,10 +650,32 @@
    "outlet": "WSJ",
    "country": "미국",
    "lang": "en",
+   "title": "Oil Settles Lower With Little Impact From U.S. Strikes on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEE3NjAya25PcGZPVXBxelAyTkgyTDE5cHVyV2Zic0hkeERlc0JxSUxnaHAwNlgwZEI5V0UtSHpLaUc4TktJMVNpem82cXpDYWtKZzR2ZzdzUHNrVjNmTUtkTUM3U0QwNHY5SW00QlFFZkE2YWxCMDNVWEZEeWhvSnhIdEw5NFY0TTZOWHdMWHJJN0MxaHB0ZW83aE5Kb1JJLVN6ekpSQi1HQmNEOTBJak9YOG84OU9SYjdFWkhQVl9DaWtVMzFnWmhvQTVhQUk?oc=5",
+   "date": "2026-12-28T20:24:00.000Z",
+   "titleKo": "미국의 쿠바 공습에도 유가 영향 미미하게 하락 마감",
+   "tr": "claude"
+  },
+  {
+   "source": "wsj",
+   "outlet": "WSJ",
+   "country": "미국",
+   "lang": "en",
    "title": "U.S. Natural Gas Sinks as Weather Outlook Hits Expected Demand",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOejJraUZBaGpydV9vamFLNmFxTWFlVHVFNHVQSkNVOG9pa2YwWTRPMDhCS0NVQnY2YkZ1amVScUdIdUxyTk5lYWhlTjlkYlZEQjQ5RjFJZWRBQ0FNLXN0UTY1MTdZejNVb1E4S041Ym9zMUVaVUkzQ2JiYTQ4a1NGaDJOdzVXYzZ4czRkTVJDTjR6X0dIZUFEYVhrc09jMllma1RuRUhDdzBSLUZEWjV3Vnkzaw?oc=5",
-   "date": "2026-12-28T20:25:41.000Z",
+   "date": "2026-12-28T20:22:00.000Z",
    "titleKo": "미 천연가스 급락…날씨 전망에 수요 기대 꺾여",
+   "tr": "claude"
+  },
+  {
+   "source": "wsj",
+   "outlet": "WSJ",
+   "country": "미국",
+   "lang": "en",
+   "title": "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYVhIeFd3TWdoWE5jOW40VDktZ1dSSnlseXJzNUh5dExoY2pCU3hGWVU4QU1GMWpZNHBMV0dnZ0NGV2J3WnlMLXdUN2hrR2tqRDJ1SWktRDB6YXRkQUdGU3owOG9SVmJJd0JmOW5ZSEJkczVVUnJyNHQwTnROOFZPLUgtZVZ6OE1fY0c3ZUp2VURJVUhOc2kweEFHUGZfV25J?oc=5",
+   "date": "2026-12-28T20:21:00.000Z",
+   "titleKo": "쿠바 공격에도 시장 무시…원유 선물 하락",
    "tr": "claude"
   },
   {
@@ -224,39 +690,6 @@
    "tr": "claude"
   },
   {
-   "source": "bloomberg",
-   "outlet": "Bloomberg",
-   "country": "미국",
-   "lang": "en",
-   "title": "Oil Edges Lower With Hormuz Flows and Tanker Attacks in Focus",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTZhOGN3c0IxbjhpRU1NX3R3M2IwWGRMS2M2UGNTQnFFTGJLNjZyOGszSG9wYXgwUkZZbENJQVpBUmJoZXhMWDBReXE0emhqbXo4bkNqd1hxTzdtLWRvTkhqTWtKRGVmdGZwWU4zcUt4RXNDenNkM0ZMaDY1Si1VYmdpelBEWHhkSVEtOU9oTkUzQnpuM2o2UWRGZTBPQQ?oc=5",
-   "date": "2026-12-28T20:13:32.000Z",
-   "titleKo": "호르무즈 물동량·유조선 공격 주시에 유가 소폭 하락",
-   "tr": "claude"
-  },
-  {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "NY商品、原油続落 米のキューバ攻撃は需給に影響しないとの見方 金は反落",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iZnBENU1PYkd5aVNsQ3RYRG9TT2d5bGNNcWdUelA5LXE1UVFFVkJZcGRFQVRTWVVGaXVPbUx5clJDR1pPM3ZBek9JclJodlBwLU44Q3J4bWtJcHhhYVNfakNVSHRyUHl4akRaUA?oc=5",
-   "date": "2026-12-28T20:09:53.000Z",
-   "titleKo": "NY 상품시장, 원유 하락세…미국의 쿠바 공격이 수급에 영향 없을 것이라는 시각 속 금은 반락",
-   "tr": "claude"
-  },
-  {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "米国株15時、ダウ一進一退 ディフェンシブの一角に買い",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tNXJCMnVUR1RqbjBEUW9iM0xIOW5NOG9jOFFxaC10ZUxiTlozT2pKNTJDREg4NkpKcVd2TjlaZjFmQnozTDRYNkYzMHRQaUFpV1pmR0ZnbkkxVGJqd29FNXlfSU9JaEtLeXI1Mw?oc=5",
-   "date": "2026-12-28T20:06:36.000Z",
-   "titleKo": "미국 증시 15시, 다우 등락 반복…방어주 일부 매수세",
-   "tr": "claude"
-  },
-  {
    "source": "cnbc",
    "outlet": "CNBC",
    "country": "미국",
@@ -265,60 +698,6 @@
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVVVqclNkZWxLbTl1UlpxLW4tbGgwSFFUaEpEVHVXU3JCNWtrSlpvelNoSFlfTmRXbmNadTRFZWU0cTZ4THRfMFFQSEJYVkJEUHJqMy11UUx3Z2JQM2dxbFJiaUcwcnUxeE1wUzhzSGhwaGNRbm1vbTdweFhrSm51NWhDRUV1OXFZYTIweV95N2ZjQ2FyT0N0RENOZzE5SDJxZjIwd0dGOXhmcDF1UFBvTExqYWp2Y0RxVzhXTEJB?oc=5",
    "date": "2026-12-28T20:02:19.000Z",
    "titleKo": "증시 이중 악재 타격…앤트로픽 투자 사례도 주목",
-   "tr": "claude"
-  },
-  {
-   "source": "mk",
-   "outlet": "매일경제",
-   "country": "한국",
-   "lang": "ko",
-   "title": "내년엔 4500피? 7800피? … ‘위대한 투자자’ 7인의 증시 대예측",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vOUtNSS0tVk1QVUI1bnFndVk4SjJoVS1FdmhqU3lmdjBBMUExUkpsX09mekVpNDdSbkMxVUhkZ0lpVGtGanQxbGRNTFpZQ3NTbkE?oc=5",
-   "date": "2026-12-28T20:00:00.000Z",
-   "titleKo": "내년엔 4500피? 7800피? … ‘위대한 투자자’ 7인의 증시 대예측"
-  },
-  {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "ホンダ株が最高値圏、北米HV好調で躍進 日産巡る再編観測には懸念も",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA0MGtPeTlYek5qbnhlVmRfNHpzM256UFJQcGloa0hELUFzQnJoSjVVMUozNHhQaXgyWjFnZVd0U0tLZ0dSRGZUVUdxZDBWSEVHRklXZFZONVdHelpGOGRZT2dickdfSTJ4Y201Z21iVFdhRm0zd1lHeGlQSkFIQQ?oc=5",
-   "date": "2026-12-28T20:00:00.000Z",
-   "titleKo": "혼다 주가 최고가 부근…북미 하이브리드차 호조로 강세, 닛산 재편 관측에는 우려",
-   "tr": "claude"
-  },
-  {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "半導体後工程のアムコー・テクノロジー株、AI需要鈍化が影、割安感も",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fVE95amFMRjJqVl9Ddzcxa2xsYWtaVzlBU0JWeXhMSzV1eGFqOVhlQUgyNHJjZTk2bFA0WkgyaUFjMW96X2tUWDE4LXYweHotdFVDeTBsZEgtWWZYNGt3RjFJNkt3d3dFdWw5OUo5d1gyMnJZaXR4NGRadEVNZw?oc=5",
-   "date": "2026-12-28T20:00:00.000Z",
-   "titleKo": "반도체 후공정 업체 암코 테크놀로지 주가, AI 수요 둔화 우려 속 저평가 매력도",
-   "tr": "claude"
-  },
-  {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "1株利益で年10%以上成長を見極め AI拡大期待、米中間選後も変わらず",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBxWXEyY05Xb24xQ0VQOXZXMlJfcGNOMDhJel9vQ3ZkbDVLTUs4cjI4Y2RmcFM1OENqckdTOGYwMk5IUG5CRHJwa0o4TjFVNHJlTDBoVWZJMUF4MXNQa2ZIV2dMX0Q2VWpuclpGbnRsLWN4MXpodmxacDUxaFZfUQ?oc=5",
-   "date": "2026-12-28T20:00:00.000Z",
-   "titleKo": "1주당 이익으로 연 10% 이상 성장 종목 가려내…AI 확대 기대, 미 중간선거 이후에도 유지",
-   "tr": "claude"
-  },
-  {
-   "source": "bloomberg",
-   "outlet": "Bloomberg",
-   "country": "미국",
-   "lang": "en",
-   "title": "US Natural Gas Plunges by Most in Nearly a Year on Warm Weather",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT19SMVEzV2JRT3FsYy1YSTkxTGhGcnluMmRYZVJ5RFI1R2NiczcxS3hIaDVXMlJlSFBucjZlUWwzZ09PRV96QlVmaU5JUElEbEo0OUpQdEp2VXQzU000RDZlblBULVJVWXZPV3hHeG9CeUVLZ2NTbzlfOGtscXgxUDJxZkpZV1lOMmMyTl9MTjdHeXhMRFpPLXZhNC1EdVVxeGhUUWE3QXAyeTZheHNHSEJn?oc=5",
-   "date": "2026-12-28T19:56:39.000Z",
-   "titleKo": "따뜻한 날씨에 미 천연가스 거의 1년 만에 최대 폭락",
    "tr": "claude"
   },
   {
@@ -333,36 +712,14 @@
    "tr": "claude"
   },
   {
-   "source": "bloomberg",
-   "outlet": "Bloomberg",
+   "source": "wsj",
+   "outlet": "WSJ",
    "country": "미국",
    "lang": "en",
-   "title": "Gold Edges Lower as Investors Assess Rising Mideast Tensions",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOazRxWjU0NXdxZW9wbVlESU1ZYS1mN0tzRjVRRXVjMmtLUW5lWmVOZEFpNEN1YjVVSHhmMUVyQm5FR29PSGJoQXpMcjBFeDI0WjJuQ2hXUkdjSktmTjBPZDRvcXBhYU1ublF2Y1pkZnZWZ3dpZ1hXZEo4WDR3aWlMdTJ2R3BTb2poNmlzRUt4ZVRZdGlXRDJ1ZlM5WXVMZEhIUWR3Wmt2cWMxVkVFYjIzeQ?oc=5",
-   "date": "2026-12-28T19:42:17.000Z",
-   "titleKo": "중동 긴장 고조에 금값 소폭 하락, 투자자들 상황 주시",
-   "tr": "claude"
-  },
-  {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "中国配車サービス株に規制の波 揺らぐ雇用の安全弁、経済の矛盾映す",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1keHVGRkZWUVNHS2R4b215a0FfNTdUZm9RNzdfZVNqLVoyNlBYelV2Z0FDS0xtMDlhdS1MNU5HbVhrMElWUWl0VzB0MGNYVC1fS3RMOVprNFBjYXRpaUFLMkVHMG45bGp4RVlraA?oc=5",
-   "date": "2026-12-28T19:30:00.000Z",
-   "titleKo": "중국 차량호출 서비스 주식에 규제 바람…고용 안전판 흔들리며 경제 모순 드러내",
-   "tr": "claude"
-  },
-  {
-   "source": "bloomberg",
-   "outlet": "Bloomberg",
-   "country": "미국",
-   "lang": "en",
-   "title": "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdXFuMkUxR1dGNHNhaUVzODdCbHpid0Mwcm92Z3J5dTNReEh3S2ZERHlXRGY5VG9rUzJ5TlF1eGg0OFV1Q1FCUFk3ZDNBUlFlc1VkMEh3RmlIQ2VlR25HTGYxemlBbXFNdEd5LXYtRDBsejdOQWU0SVowUlNwTGlJdkRpbnJPcERwZ3hJN09kQkxmTUtlZnpyVFdxYktLT0ZqVVFfNnNGUlhTLWtNeS1XT1Rrdw?oc=5",
-   "date": "2026-12-28T19:16:56.000Z",
-   "titleKo": "중국 규제·쿠바 공격 여파에 미국 주가지수 선물 하락",
+   "title": "Dollar Strengthens After U.S. Attack on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTFY1Vmt4cEFwNU01TzNCb3FCRE9CazZJS3NuTndHZ3MybW0yS1ZDTjYxMkpORkdlYXJYTy11SVpfVDR6ekNzWXdrR3RQRjliYTNCU1J0VnFYNmlpNnYzSHJTV0ZYcEFPWjNrVzFfbVMxbXgzeXhRZXA3TkFMVXFpN3YzMHhpbW0wNEhCQl9yemMzbG90Y2VGaHh0Z3RPLTFqbWx5YlhwV05lejNqSHByNU41SF9FaVRTVi1aN2xn?oc=5",
+   "date": "2026-12-28T19:25:41.000Z",
+   "titleKo": "미국의 쿠바 공격 이후 달러 강세",
    "tr": "claude"
   },
   {
@@ -385,17 +742,6 @@
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeDA0akZrd1dwVUVvUngwNEI1VWFxY2I0ZDZWWTNKemx5V05wX0NvbmZYeFJtT2E5QzBkV1AxVTZHOHNFZG1kelVzLUNjTUFfeXJLMTJRQl9Pbi13Unc0anBzcy1RWFlOZDNVNllKREJ4XzZXMFJqSU03cWNLTEROY2hXQXRKcFdnQjBsZzZRcTNKd2JLNElxVDBWWXBMTGs1LTNYXw?oc=5",
    "date": "2026-12-28T19:06:42.000Z",
    "titleKo": "댄 프리맥 \"사모시장에 돈은 충분하다\"",
-   "tr": "claude"
-  },
-  {
-   "source": "wsj",
-   "outlet": "WSJ",
-   "country": "미국",
-   "lang": "en",
-   "title": "Dollar Strengthens After U.S. Attack on Cuba",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTFY1Vmt4cEFwNU01TzNCb3FCRE9CazZJS3NuTndHZ3MybW0yS1ZDTjYxMkpORkdlYXJYTy11SVpfVDR6ekNzWXdrR3RQRjliYTNCU1J0VnFYNmlpNnYzSHJTV0ZYcEFPWjNrVzFfbVMxbXgzeXhRZXA3TkFMVXFpN3YzMHhpbW0wNEhCQl9yemMzbG90Y2VGaHh0Z3RPLTFqbWx5YlhwV05lejNqSHByNU41SF9FaVRTVi1aN2xn?oc=5",
-   "date": "2026-12-28T19:00:00.000Z",
-   "titleKo": "미국의 쿠바 공격 이후 달러 강세",
    "tr": "claude"
   },
   {
@@ -443,17 +789,6 @@
    "tr": "claude"
   },
   {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "ドイツ株28日 続伸、1カ月半ぶり高値 金融やヘルスケア高い",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FTkwwRmxPdWVoTGFiT0dNSnJJWjI2U2w2VHhPR2RwdTVldkpRYVhfNkZjdzFTQ3NmS2FRRE5SSExicTBOSVAtdG5wZXlYYW0yTzNzdnpyUXN6Y2RSbzIyRFVLMTJVOEVPWDFlVw?oc=5",
-   "date": "2026-12-28T18:30:56.000Z",
-   "titleKo": "독일 주가 28일 연속 상승, 1개월 반 만에 최고치…금융·헬스케어 강세",
-   "tr": "claude"
-  },
-  {
    "source": "wsj",
    "outlet": "WSJ",
    "country": "미국",
@@ -462,28 +797,6 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTUIzTkQ4a2k2Vk9TN1BlMTFsY0hrd3Y0blBzXzhRS2IzQmdMYW9oaXdmVTlRbHdzOWxBQzBnSGVmVkY0bGowSmZYd2V3WUQ5dFNZREpxVkpkZGxIWXd2dS1sejc0YjNyVzlGLVFBcUpXbl84NVo5Rlg2SjVycnBZMDFFcHJJWWtNSm5QVFpwMzZ1LUZIcTgyVmFfVEFBanQwX0Z5SVpJU25KSjFUeHc?oc=5",
    "date": "2026-12-28T18:25:57.000Z",
    "titleKo": "중동 긴장 고조 속 유가 소폭 상승 마감",
-   "tr": "claude"
-  },
-  {
-   "source": "bloomberg",
-   "outlet": "Bloomberg",
-   "country": "미국",
-   "lang": "en",
-   "title": "Bitcoin Slips Under $50,000 as China Chip Curbs Dent Appetite",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZlV2RFBQTjF1X1ZZQ2dZaUtBZFo0RmRrWTRXTUhvNGZPS1BkcVBzc05sMHNTaXJDbUZjQVMxRXNCX0s5aXJVcTRuRUxUUHZaNm56bjNKclhJb1lkcjFkRlJWVFJidzgxQkNpYmRGdFlYWmVJWmVObUVOZHRfZW1ORDBRWGVOVkFQOFNIX1UzOGpnSVJWTFRRaHlBVEkxeWgtN1c3eGhlcjRlQ2JJVlEzMFpmdVJMQQ?oc=5",
-   "date": "2026-12-28T18:18:12.000Z",
-   "titleKo": "중국 칩 규제에 투자심리 위축…비트코인 5만 달러 아래로 밀려",
-   "tr": "claude"
-  },
-  {
-   "source": "bloomberg",
-   "outlet": "Bloomberg",
-   "country": "미국",
-   "lang": "en",
-   "title": "Muni Losses Mark Worst December Since ‘81 as Investors Yank Cash",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcWQtb3owSUljMm5MeXNQTjJ4Y3cwdFBobDB4OWV6dGZaRG9wUTgzc2c1YklmNGZtS0VZS0hTSVUwVWlSUnJzODBWdXUzRmZiLTdjcnJSZjlINElwc3VqUnVGcEVmaUJjM1hjbnRTSmd4eDE1anRsWklVczc2OEdNdWhJZUpxcjduNnJ2NmF4QXJJZTBsb2hsTzRhQkcwZThVdHBYbmU2cnV1NDY4T0RF?oc=5",
-   "date": "2026-12-28T18:13:39.000Z",
-   "titleKo": "지방채 손실 81년 이후 최악의 12월…투자자 자금 이탈",
    "tr": "claude"
   },
   {
@@ -498,17 +811,6 @@
    "tr": "claude"
   },
   {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "コインベース株が一時4.8%安 ハッキング被害で安全性巡る懸念",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3cDY5ajNMVFZCT3Z0ZllrWmdOemkxd284ZnM3YlB4WldxVVozUUt2eWpYWUZ3OGc0eFcwTTF4alBia0NGMG5Sd25GNmdMREozblBEV0FPOVhzaHhrVnhXUjA1ZWFGclpGT3pfUQ?oc=5",
-   "date": "2026-12-28T17:51:24.000Z",
-   "titleKo": "코인베이스 주가 일시 4.8% 하락…해킹 피해에 안전성 우려",
-   "tr": "claude"
-  },
-  {
    "source": "cnbc",
    "outlet": "CNBC",
    "country": "미국",
@@ -517,39 +819,6 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONVlLeUU1bllRSWRiZVk0QjVSeGw1cDlGVWdKUzBfemlpZnZ5djdrUDI3ZXRNTkFtSFBGY3hhak5jRXNXbGw5cFlsdUVBSUZUcGpBa2ZrYXBxOHBjMVdjX3dXdUdlZmcwSDhNakZKbjRpZXpNZGpQVGRiM25rWS1WUHg3NU9fM2FLdjR1SlZuS0pyd3E5bDNfOVZWOA?oc=5",
    "date": "2026-12-28T17:40:22.000Z",
    "titleKo": "방산주 상승분 반납…알아둘 점은",
-   "tr": "claude"
-  },
-  {
-   "source": "bloomberg",
-   "outlet": "Bloomberg",
-   "country": "미국",
-   "lang": "en",
-   "title": "Hedge Funds Privately Meet Trump Officials While Betting on Deals",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPYmJUb0g2Q3ZWdWw3eTMxcEtsejB3cDlnaFdQZlR5RUNOOGNJMXY2Z0RLMEptMlUtbUxmUmE5TFl2S09fUU43VVYyRDlxLUNJYmY3TmNoN05YcDVsN2RCcjRYWkZoNHhwZldsSDRwdm16NGdWMjE2bjlnanJvVnhQR04xUjdJZ1FaUXBYRGd0TnFRbUZXS3lVeWpnQkZNUU1mRVdOS0R3bVhtQnNiSkpzc05GcFpBR2c?oc=5",
-   "date": "2026-12-28T17:10:19.000Z",
-   "titleKo": "헤지펀드, 거래 베팅하며 트럼프 측 관료와 비공개 면담",
-   "tr": "claude"
-  },
-  {
-   "source": "wsj",
-   "outlet": "WSJ",
-   "country": "미국",
-   "lang": "en",
-   "title": "Oil Prices Turn Lower",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNEE3NjAya25PcGZPVXBxelAyTkgyTDE5cHVyV2Zic0hkeERlc0JxSUxnaHAwNlgwZEI5V0UtSHpLaUc4TktJMVNpem82cXpDYWtKZzR2ZzdzUHNrVjNmTUtkTUM3U0QwNHY5SW00QlFFZkE2YWxCMDNVWEZEeWhvSnhIdEw5NFY0TTZOWHdMWHJJN0MxaHB0ZW83aE5Kb1JJLVN6ekpSQi1HQmNEOTBJak9YOG84OU9SYjdFWkhQVl9DaWtVMzFnWmhvQTVhQUk?oc=5",
-   "date": "2026-12-28T17:04:00.000Z",
-   "titleKo": "유가 하락 전환",
-   "tr": "claude"
-  },
-  {
-   "source": "bloomberg",
-   "outlet": "Bloomberg",
-   "country": "미국",
-   "lang": "en",
-   "title": "Yen Slides to Weakest Since July in Thin Holiday Trading",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaXlVdWJqRHNqNmhpaS1CZVRDU01ZX3hsVkttcURhN3pQdFFEQW0yVWdvOGpnZ0tnNUY3bXE1Zi1hVFRhN1Z4RHcxcENCdDlBRjJ4ZDhJOWFUQlhCSmVsdWxjRWoyTWJxTkstbF9KZlpKZmd0b2hlb1RReElocFY3MGs0VkpDYS0xRXA5Slc0WmJRVUVxN1c0YWhWX2JjTFlkZUJ2cEI1WkdpSGJySTBTWExfWQ?oc=5",
-   "date": "2026-12-28T16:54:02.000Z",
-   "titleKo": "엔화, 얇은 연말 거래 속 7월 이후 최저 수준으로 하락",
    "tr": "claude"
   },
   {
@@ -563,48 +832,6 @@
    "titleKo": "쿠바 공습에 미·중 갈등까지…다시 힘받는 ‘킹달러’"
   },
   {
-   "source": "bloomberg",
-   "outlet": "Bloomberg",
-   "country": "미국",
-   "lang": "en",
-   "title": "Trump to Let China Chip Curbs Become Law, Testing Trade Truce",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDA4TGhRNGtXcEhCYjhaOEFOVUtTRXBjYTBqQk9UQlZzRjBjNWhFbjlrbWlPWDZob3NQU2tfUHlOMmgyNjZWUlczU29XclFkczNzcHAzT1V2T2hQQ1ZjejI5UmJjUkhLSGZYU05vVDhDNFpncHVZS3JKOEFnbFZtT2txS2xobTJQcU96Nm1iWEh3RlNPZVZ1VVB2TFpJZ1BCREV0S0FLUnZraG5URk5vNkZValpyUQ?oc=5",
-   "date": "2026-12-28T16:28:17.000Z",
-   "titleKo": "트럼프, 중국 칩 규제 법안 발효 허용…무역 휴전 시험대",
-   "tr": "claude"
-  },
-  {
-   "source": "wsj",
-   "outlet": "WSJ",
-   "country": "미국",
-   "lang": "en",
-   "title": "Cruise, Airline Stocks Fall After U.S. Strike Against Cuba",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORTluZ1VHWXctcHFjNDhTSUFINTN0N1luTF9xQlllcWJlanVhb1F5NmgweEZCNHoyU09vZGxrVDFJNXZZSzhsN1g0d2JkY2tSa2UxcU4tRFlmNnBVMjlfVmhYTnRWbHZlbElpc1NKYUVuanoyWm5Qdk9oUXdWMmlGckY0ckxYMHVCaTRXM0l3YW1FX2gya2FIRUdlTXNSZWEzNXFaU0pB?oc=5",
-   "date": "2026-12-28T16:19:00.000Z",
-   "titleKo": "쿠바 공격 후 크루즈·항공주 하락",
-   "tr": "claude"
-  },
-  {
-   "source": "mk",
-   "outlet": "매일경제",
-   "country": "한국",
-   "lang": "ko",
-   "title": "유라이프그룹, 갤봇 AI 데이터 협력에도 실적 불확실성에 주가 급락",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tSmNjR0Jaa192VmhoTGVybGZZaFBRcGIyUm9KN1cwQ1F1NTFDN2plQjAxeVY5Smp4UDJCeW5sVEhGR216Wi02STFLaTlfZmxndGc?oc=5",
-   "date": "2026-12-28T16:10:11.000Z",
-   "titleKo": "유라이프그룹, 갤봇 AI 데이터 협력에도 실적 불확실성에 주가 급락"
-  },
-  {
-   "source": "infomax",
-   "outlet": "연합인포맥스",
-   "country": "한국",
-   "lang": "ko",
-   "title": "美 쿠바 공습에 미국채 소폭 강세…반도체 규제 겹쳐 주식선물 하락",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FOEFwNGRmTlRpSE96VmIwYlJ1NnFKQjY3M0ZBcTNJdUJzZGZTTXFFaHcwQ2RibEdHbWt5UzdOUk1vai16ZzRoQTI2ekRza3R4SExsT05xSjNkSlotSUtnOFRsaW9rWWk1djgwdDNYNms?oc=5",
-   "date": "2026-12-28T15:27:43.000Z",
-   "titleKo": "美 쿠바 공습에 미국채 소폭 강세…반도체 규제 겹쳐 주식선물 하락"
-  },
-  {
    "source": "hankyung",
    "outlet": "한국경제",
    "country": "한국",
@@ -613,79 +840,6 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UWEowZERFbE9VUEhybjRGZERHQlNFTnF5SVZsVkVyLTNaYnY4bmVGRUQ0S1luSlJROVRfRGhiWkdVWnpWOUh2VUxhTGxNSzE1UUlXcDROcmwyUQ?oc=5",
    "date": "2026-12-28T15:09:35.000Z",
    "titleKo": "하이닉스에 베팅해 439% 벌더니…25세 투자 천재의 추락"
-  },
-  {
-   "source": "infomax",
-   "outlet": "연합인포맥스",
-   "country": "한국",
-   "lang": "ko",
-   "title": "미 달러화 강세…대중 반도체 규제·쿠바 공습에 위험회피",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45N01kTU5aUTN3UllsMllWOTg2RXBEZlliQ3BsTFprOXpXZFJqV1ZFOElFdVNrU2xyX2g4dWdGalZlLWU1UUJaQTZpN05XblFmakpWUlpEY1VIVEdGWTFXUkVSMkJTUktEa3RTQmpwRlI?oc=5",
-   "date": "2026-12-28T15:07:32.000Z",
-   "titleKo": "미 달러화 강세…대중 반도체 규제·쿠바 공습에 위험회피"
-  },
-  {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "米国株、ダウ反落で始まる キューバ攻撃で地政学リスク高まる",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WSzBZdS0tSjdLOUQ3ek5TRHRrMnl2UFJzOURucE1oV0Y3NzJnOFlTbmtIQ3IyV3dPX1dKb2M5Vm5zaU5wN3hNWEowdTV0VS0xX0RMMllpcWlGYXZjWEN3aWRfeHozZldyOEhaZA?oc=5",
-   "date": "2026-12-28T15:01:49.000Z",
-   "titleKo": "미국 증시 다우지수 반락 출발, 쿠바 공격에 지정학 리스크 고조",
-   "tr": "claude"
-  },
-  {
-   "source": "wsj",
-   "outlet": "WSJ",
-   "country": "미국",
-   "lang": "en",
-   "title": "Gold, Silver Prices Fall in Post-Holiday Trading",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUFhRQnlsLUQ0ZTQxZmZxVlRWQUJja0lKalJjVFBRdUhZbGl1eUVIOEJrODBBeEVRTDRuaHNqa3pKQVc2dlJBd3pjeS1PQ2M4YUl2dVlnVmhCVmFISnExXzRKbVdmRHNuNFBBSjh1cHQ0NS1Gak1jaFNrX1hlc3FGWXRlaWF1eE5YSktfR0hDOUEtZkRaWUtuZk9MdjRqQ2RNUGZuYWZ1QnU?oc=5",
-   "date": "2026-12-28T15:01:00.000Z",
-   "titleKo": "금·은값, 연휴 뒤 거래서 하락",
-   "tr": "claude"
-  },
-  {
-   "source": "infomax",
-   "outlet": "연합인포맥스",
-   "country": "한국",
-   "lang": "ko",
-   "title": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FY3VScUQ2UFJEODJiZ3BEbllLdFpTcHdrWkJYcW85UVhabndQWWJsbDZ1eEloNVlLQjdoWElBVlVBUEt5YW5RSmRFTS1PdHBaYVRSeHJLZHJ4VzBoSmtJRWphaFZkTHhTNHp5ZlNFNy0?oc=5",
-   "date": "2026-12-28T14:55:48.000Z",
-   "titleKo": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발"
-  },
-  {
-   "source": "mk",
-   "outlet": "매일경제",
-   "country": "한국",
-   "lang": "ko",
-   "title": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE05SkF6ck5IWjNiQmFudzBFazIza1l5OVpacGNNNkFESEpXdkV6WmxLbXVBSThXQjEwNWpRVzBreThnTzFhV1lIb014b1RUcWNfemc?oc=5",
-   "date": "2026-12-28T14:55:31.000Z",
-   "titleKo": "뉴욕증시, 美 쿠바 공격·대중 반도체 규제에 하락 출발"
-  },
-  {
-   "source": "wsj",
-   "outlet": "WSJ",
-   "country": "미국",
-   "lang": "en",
-   "title": "Surgery Partners Receives Unsolicited Takeover Bid from UnitedHealth Group",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObThhdWZWWE42cTlZYzFRdE9mbVQzc05BXzBCQXppWFlqZXBxSDg5M3dmcmtjdEhMYlIwQkE3RFh2dktzb0hkRE1rbGRoMjNjSXpvbFNZOEhxazd4dXp6RGw2dXdtU2tCS0dLd1JwTV9WYkFYTndFNnlBQ3FBeXNaV2lwLVlrZXpLLUpndzhxTS00ZXZzTmxfUmlpUVNrNmNhMVA1N09yZlJlV2d3YXRpMlNQbm1Ja3JsemtaYjdn?oc=5",
-   "date": "2026-12-28T14:52:00.000Z",
-   "titleKo": "유나이티드헬스그룹, 서저리 파트너스에 비공개 인수 제안",
-   "tr": "claude"
-  },
-  {
-   "source": "infomax",
-   "outlet": "연합인포맥스",
-   "country": "한국",
-   "lang": "ko",
-   "title": "달러-원, 뉴욕장서 1,340원 초반대 거래",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSQzlOYmE0TDJNYW9iQmpfNjRRS0lNZVJwamtCVWllWFJJbmxKYmNHNi0wU1U0Wk5TS01NVm9TMHNKUDlqMi12TXpfRFFKdldrUHhWNkcyTlJ0SHRZamptSE5KeUtaTnZuMHBwOWFZdHc?oc=5",
-   "date": "2026-12-28T14:46:35.000Z",
-   "titleKo": "달러-원, 뉴욕장서 1,340원 초반대 거래"
   },
   {
    "source": "ft",
@@ -729,16 +883,6 @@
    "titleKo": "빛줄기 뻗은 여의도…2027년 정미년 증시에 훈풍 불길"
   },
   {
-   "source": "mk",
-   "outlet": "매일경제",
-   "country": "한국",
-   "lang": "ko",
-   "title": "나약스, 이스라엘 회사채 3억 셰켈 조달..금리 상한 5.52%",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFByOU9ydktTU3FBd2ptRG9ZRDBqYXdEdjQwc3RUa3F2QWQtdXdmc2d5Qko0dDJjdXN0MEwzWjZHTXdOd3ZxSmZqS0thTWRCRC0wWGc?oc=5",
-   "date": "2026-12-28T12:32:23.000Z",
-   "titleKo": "나약스, 이스라엘 회사채 3억 셰켈 조달..금리 상한 5.52%"
-  },
-  {
    "source": "hankyung",
    "outlet": "한국경제",
    "country": "한국",
@@ -749,78 +893,6 @@
    "titleKo": "[사설] 美, 반도체 수출통제에 쿠바 공습…요동치는 경제·안보"
   },
   {
-   "source": "infomax",
-   "outlet": "연합인포맥스",
-   "country": "한국",
-   "lang": "ko",
-   "title": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LT1RpWXBjWlYwRUVrZEgxVTNZYklxWk5WbUdtYVZER0pIRXhpa1M3SVd2NVh5MHJtb2EtZk95dlNNMU1raTJKLWRENUpkRGtoRUJRN0lUSzlLakFiRnFYa1dkMzRTTEVDOXRNNUNxLUw?oc=5",
-   "date": "2026-12-28T10:37:37.000Z",
-   "titleKo": "[亞증시-종합] 美 반도체 규제 우려에 대부분 하락"
-  },
-  {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "決算:ウェザーニューズ純利益7%減 6〜11月、広告費や通信費増加",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80OTNQV2t0TDdSZHlvVllrY2VsMExEa3NXb3lHS1I3R085Q2VIU3l5algwMk9jMEhSVE04eXc2SGZTdmdyY0JJWUdLS1Fta0pzQ3Nnc3d5WTYzYVFVRmZnazFrelJsdVRSaDRaMA?oc=5",
-   "date": "2026-12-28T10:28:19.000Z",
-   "titleKo": "결산: 웨더뉴스 순이익 7% 감소…6~11월 광고비·통신비 증가 영향",
-   "tr": "claude"
-  },
-  {
-   "source": "infomax",
-   "outlet": "연합인포맥스",
-   "country": "한국",
-   "lang": "ko",
-   "title": "美의 쿠바 공습 여파에 비트코인·美증시 하락·달러화 강세",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52WXZRclhlWW04UGw1TnBLZVRNY1U0bFEzdUtxaXM1WmUtdVBlQ3o0TE1tbUxhcVBveUNTMXRuTDVNZTdRVlBvTnZENXJqRktsZEp1YUE4dTl5M3J0Tlo5TjFjNTlZOHlaQzBTRnpaT3A?oc=5",
-   "date": "2026-12-28T10:22:00.000Z",
-   "titleKo": "美의 쿠바 공습 여파에 비트코인·美증시 하락·달러화 강세"
-  },
-  {
-   "source": "infomax",
-   "outlet": "연합인포맥스",
-   "country": "한국",
-   "lang": "ko",
-   "title": "IRS 금리, 쿠바 공격 소식에 장 막판 강세",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Jekt1Z2ptUlVkVWFoQktlTFZmTTl3YnZQREFDaXVZMThsYkRNNlNIdWY2YjM1bm41R3k5T1Z6Nmp6cFItYXJFcks1VDVydG43QkNlTUQ4M0tlbmhFdk9JcUkxQmlBV3JDaXlnNnQtNEzSAXRBVV95cUxOVlRTVmZ3ZjEtYXU3cmUxT3VKa05UTVAyMnVxTXBtdW5iRjZqdWN5VDZ2Qld4TTByamVSZGw2SzFzaS13QzZ1UjhhalhfdW4zcTJLLXJYd1pZU3ZTczlaZkJOajVPMVBHUGlkaS1uMy1KQmZVaQ?oc=5",
-   "date": "2026-12-28T10:11:37.000Z",
-   "titleKo": "IRS 금리, 쿠바 공격 소식에 장 막판 강세"
-  },
-  {
-   "source": "infomax",
-   "outlet": "연합인포맥스",
-   "country": "한국",
-   "lang": "ko",
-   "title": "[채권-마감] 쿠바發 안전자산 선호에 장기금리 하락",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzTU1HVzF0Z3NQdV9Ubk9aci0xSEFrY25JS2ZyMDBZa1A4YkpDYlNUdDZVZFdCTVB1LXJjNzVwbUlhcnU4Q0ZzNllWMy1zS1BLTXZtdTNrZ3RNT3hqS3ZUbFVOUEhwazNnVDhsc25HdW8?oc=5",
-   "date": "2026-12-28T10:05:34.000Z",
-   "titleKo": "[채권-마감] 쿠바發 안전자산 선호에 장기금리 하락"
-  },
-  {
-   "source": "infomax",
-   "outlet": "연합인포맥스",
-   "country": "한국",
-   "lang": "ko",
-   "title": "달러-엔, 장중 162.7엔선까지 상승…5개월래 최고치",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBFdEZCSy15eFRHd2pOZUJqcThnTVg1b082OHVtbU5fYzlHNzJjQlRiZ0RkTTJfR2VXelh5ajZieVRPc3plR1h4dkNubFl2WFJVY2I3ZURFcFB4c1daNW9Jc284UkNrbm9nY2Q1TjhTaGTSAXRBVV95cUxOT25YdE9UQWI3c1VaOS1sUVU3cUwxc09XR09NWWxRWmZMNnI4R05Qbm9BWGNDc2ZhbVhzR1d0c1E4T3hVVXd4N3o5X1ZPT0VXaDJlcEt1eGtNV01LaWd1SlNyc2NtOWZOaFdTOVdUeVZHMTdtMQ?oc=5",
-   "date": "2026-12-28T10:05:10.000Z",
-   "titleKo": "달러-엔, 장중 162.7엔선까지 상승…5개월래 최고치"
-  },
-  {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "クスリのアオキ純利益24%増 6〜11月、食品や調剤薬局が寄与",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43TUNDZGtlRndvQ3ZIM3BqVkF6aEZ4RnVfYzhEbVNvTGhCTVF4NnZIY1VuTDB6Xzk1QzJGYnQyNHlwRm9sa241RE1UcVNDZ293b2pzX1hua1dUUGNTZ1l3ZkdaZmU2d3h3a2trdQ?oc=5",
-   "date": "2026-12-28T09:55:58.000Z",
-   "titleKo": "쿠스리의아오키 순이익 24% 증가…6~11월 식품·조제약국 견인",
-   "tr": "claude"
-  },
-  {
    "source": "caixin",
    "outlet": "차이신",
    "country": "중국",
@@ -829,27 +901,6 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOEE0eFJNWE91ZERPM3NfOUFQSVlabUxzcDdmanV6aDlyMW9jZW5hODBPWkxSSm9hQmEzMk9KZHc4OW9Kb3UwY3R6dEpOY0NoNjFmT0NtUkNmYUVZZXhyeXh2cHAtSEVqVmUzbVBzbnhSYVR3b09peFpoTk91eEFXenA4UmtSOG1FeUd4OWxLMmo1dHdCRGM5ZWl3cnV3LUdxRkRKQVJVNWlzVHlNQmg3VVlNaVhLNms?oc=5",
    "date": "2026-12-28T09:52:00.000Z",
    "titleKo": "연말 돌아본 AI의 1조 달러 붐, 현실 점검 직면",
-   "tr": "claude"
-  },
-  {
-   "source": "infomax",
-   "outlet": "연합인포맥스",
-   "country": "한국",
-   "lang": "ko",
-   "title": "달러-원, 지정학적 우려에 1,340원선 상향 돌파…한때 1,340.50원",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB1Yzl4Yko4ZmM0QmVuVmcwMVpiamNyRVI0NjJlOXBhcVppNFo5N0oxOWs5QlZSdXBGX0pyOEdIXzFHRzEtQkl3YnlQMDJ2QTRUd2ZsVExYajNkT3doLTlwTHl4am5BTlRuNlk1ZnBFYS3SAXRBVV95cUxPejZQOEFuWEh6MVA1UWFWTDRyX0txd2xNcERJM01fbzhQU1RBZmM1aTEtZ1EyX1l5eDg3V01ESXoyY0lqeWFWTFZXY0dtY0N5MnFWazFLVDd6V1hVZ3lPR0FLenZlQ3JGcm1pdTYzSUhxb29rdw?oc=5",
-   "date": "2026-12-28T09:48:00.000Z",
-   "titleKo": "달러-원, 지정학적 우려에 1,340원선 상향 돌파…한때 1,340.50원"
-  },
-  {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "2027年の銀行株、7年連続高に海外投資家の壁 ROE上昇「信じ切れない」",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NWWRhb1VaYXZEUG1fVkQxWTk3VzBkV19YU0pTSV8xbmluVnVlZ21FYjVWa1doM0ZrY2ltZXhDVG16QV9LNzdleTN0QkFIa2NqWkNWa25oNm1IYXZpNVBRSVZoaFJxM1lRRjQzUQ?oc=5",
-   "date": "2026-12-28T09:47:17.000Z",
-   "titleKo": "2027년 은행주, 7년 연속 상승 전망에도 해외 투자자 벽…ROE 상승 \"믿기 어려워\"",
    "tr": "claude"
   },
   {
@@ -914,26 +965,6 @@
    "titleKo": "반등하는 테슬라, 투자전략 짜보니 [한경 프리미엄9 TODAY]"
   },
   {
-   "source": "mk",
-   "outlet": "매일경제",
-   "country": "한국",
-   "lang": "ko",
-   "title": "[2027 신년기획] 경제 韓의 절반인데 시총 앞선 대만증시",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ONGhSVl9URXdvamRyRTl4Wm5QT3VncVh1ZkNqZWV3TU8tZ3BpTUV5WktWakdBNjl1YnFhMk51OWc4d0Q0VldnZ3JCS29GdUhXdnc?oc=5",
-   "date": "2026-12-28T08:46:07.000Z",
-   "titleKo": "[2027 신년기획] 경제 韓의 절반인데 시총 앞선 대만증시"
-  },
-  {
-   "source": "mk",
-   "outlet": "매일경제",
-   "country": "한국",
-   "lang": "ko",
-   "title": "쿠바 공습에 엔/달러환율 162엔 후반대로…5개월 만에 최고",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ORlNkeFcwTXhkTkpod2FPeUpfTGZSNk8tQkRjUVZsT0VHRTI1dGhIS203RGt0YXYxRFRSbHJCRVRfU1NvVnBiVFhUNlN1dnJOYlE?oc=5",
-   "date": "2026-12-28T08:41:54.000Z",
-   "titleKo": "쿠바 공습에 엔/달러환율 162엔 후반대로…5개월 만에 최고"
-  },
-  {
    "source": "hankyung",
    "outlet": "한국경제",
    "country": "한국",
@@ -944,33 +975,13 @@
    "titleKo": "美·中 농산물 패권 다툼, 밥상 물가 경고음 켜진다"
   },
   {
-   "source": "mk",
-   "outlet": "매일경제",
-   "country": "한국",
-   "lang": "ko",
-   "title": "두달째 고공행진 韓공포지수…외국인 코스피 복귀에 걸림돌",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NREpUQmpqSjRieEJicGw0cW51THRjZ2VWb2oySFpJc0lnUnpyTVp5MXNtWmdhWGYtVnlzVi1BLVdfZ3A3YllvMk9xNkhwN2c1NWc?oc=5",
-   "date": "2026-12-28T08:36:58.000Z",
-   "titleKo": "두달째 고공행진 韓공포지수…외국인 코스피 복귀에 걸림돌"
-  },
-  {
-   "source": "mk",
-   "outlet": "매일경제",
-   "country": "한국",
-   "lang": "ko",
-   "title": "美 운용사 미리캐피털, 국내 증시 밸류업에 승부수",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5meS12eFZ5Y2g1blQwcE44b1V6MXowWXBvNXV4R3FUaUl1VGxJamdnWnJBNmFkQ09adnEtOS1MTFRyUk1KZ0d3TWI4TGU0RTNicHc?oc=5",
-   "date": "2026-12-28T08:36:57.000Z",
-   "titleKo": "美 운용사 미리캐피털, 국내 증시 밸류업에 승부수"
-  },
-  {
    "source": "ft",
    "outlet": "Financial Times",
    "country": "영국",
    "lang": "en",
    "title": "Private equity is coming for your pension pot",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeTZ4eXZWSFJpdjNCZFNrc2RYWS1PTjZBaDJBa1NYU1lnVW42YzFFMzZGWnFQRjkyWFJadTJ0SHRLSkRLb2FuR01uX0RZbzRzMTNfVFF1ZjhobHJPMmN5ajUwWERUaU1TcEFNSnVEMWJxaGt0WVhHNzVTaUJCd3I1YXA0ZjU?oc=5",
-   "date": "2026-12-28T05:46:45.000Z",
+   "date": "2026-12-28T05:46:01.000Z",
    "titleKo": "사모펀드, 연금 자산 노린다",
    "tr": "claude"
   },
@@ -990,43 +1001,10 @@
    "outlet": "Financial Times",
    "country": "영국",
    "lang": "en",
-   "title": "The year the UK’s hottest retirement trade cooled",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN1RJUkFJbzFWZ2tLNGRVVFRPNDJvZFUxcGJtSmJYUFJGM0gtaWlfQXZDcW41X0JfS3Z6VzJ3UWN1YU53SVZDUVctZ3oyTVBXMTNtRm8xNjF6cFoxVGx5Z1k1dHdUZTJ4YWNHVlBYVmdxR0NQSVlESGYtLTIyaERaWjJieks?oc=5",
-   "date": "2026-12-28T05:01:44.000Z",
-   "titleKo": "영국 은퇴 투자 열풍 식어간 한 해",
-   "tr": "claude"
-  },
-  {
-   "source": "ft",
-   "outlet": "Financial Times",
-   "country": "영국",
-   "lang": "en",
    "title": "Conservatives plan pension overhaul to ‘unleash’ investment in UK stocks",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZ0poOGVIQkFvODZqWlJwZUk3SU5FaVNJcktUMXhodU5oS1ZMeF9NbXBpMWw5UnViblBKTEZsYlZNcHJ6bk41Mno0N1M5VXl1SWFoX0Z2Y1M5U1NzOGRqZXRoSHRibUk3STdOYzkzR2VZTnVnTndlUjB0VXVsMzl4LXAyT1Y?oc=5",
    "date": "2026-12-28T05:01:44.000Z",
    "titleKo": "보수당, 영국 주식 투자 \"풀어주기\" 위해 연금제도 개편 추진",
-   "tr": "claude"
-  },
-  {
-   "source": "ft",
-   "outlet": "Financial Times",
-   "country": "영국",
-   "lang": "en",
-   "title": "OpenAI’s rocky road to IPO",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQazk2SDZhRG8wclJHRlFPbzRNc1ZKaVBkdHRLaFVTMXFjdUlXZHBjSlVOUG5GN21MdlRKd0Q5VTlvUGczV2x6Zk5HWFZfbGFQSV9IWHRaZFhrUS1YejltM3F3dER6TzVDcnlhNVJWMS1TcU5HOHJSWHdtTFVMVi1QdnhqU0c?oc=5",
-   "date": "2026-12-28T05:01:44.000Z",
-   "titleKo": "오픈AI의 험난한 기업공개(IPO) 길",
-   "tr": "claude"
-  },
-  {
-   "source": "ft",
-   "outlet": "Financial Times",
-   "country": "영국",
-   "lang": "en",
-   "title": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS29ETnhud3dyT2tKUTZocFcwZzlqeHJxQk9MN3lVMTZVcGRaZnVJNWtDR1g5X05vSm82anRoamhScE90d2ZaQTlmY1o2N0NwWFhwei1hc3gwcl9pX3FZUU5qekNfUkotdjVJR1o1N0VBMnZkbllfS3FwY0ZObHpTVW1VSms?oc=5",
-   "date": "2026-12-28T05:00:54.000Z",
-   "titleKo": "중국산 수입물가 상승, 유럽의 값싼 상품 혜택 위협",
    "tr": "claude"
   },
   {
@@ -1045,9 +1023,42 @@
    "outlet": "Financial Times",
    "country": "영국",
    "lang": "en",
+   "title": "OpenAI’s rocky road to IPO",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQazk2SDZhRG8wclJHRlFPbzRNc1ZKaVBkdHRLaFVTMXFjdUlXZHBjSlVOUG5GN21MdlRKd0Q5VTlvUGczV2x6Zk5HWFZfbGFQSV9IWHRaZFhrUS1YejltM3F3dER6TzVDcnlhNVJWMS1TcU5HOHJSWHdtTFVMVi1QdnhqU0c?oc=5",
+   "date": "2026-12-28T05:00:11.000Z",
+   "titleKo": "오픈AI의 험난한 기업공개(IPO) 길",
+   "tr": "claude"
+  },
+  {
+   "source": "ft",
+   "outlet": "Financial Times",
+   "country": "영국",
+   "lang": "en",
+   "title": "The year the UK’s hottest retirement trade cooled",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN1RJUkFJbzFWZ2tLNGRVVFRPNDJvZFUxcGJtSmJYUFJGM0gtaWlfQXZDcW41X0JfS3Z6VzJ3UWN1YU53SVZDUVctZ3oyTVBXMTNtRm8xNjF6cFoxVGx5Z1k1dHdUZTJ4YWNHVlBYVmdxR0NQSVlESGYtLTIyaERaWjJieks?oc=5",
+   "date": "2026-12-28T05:00:02.000Z",
+   "titleKo": "영국 은퇴 투자 열풍 식어간 한 해",
+   "tr": "claude"
+  },
+  {
+   "source": "ft",
+   "outlet": "Financial Times",
+   "country": "영국",
+   "lang": "en",
+   "title": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS29ETnhud3dyT2tKUTZocFcwZzlqeHJxQk9MN3lVMTZVcGRaZnVJNWtDR1g5X05vSm82anRoamhScE90d2ZaQTlmY1o2N0NwWFhwei1hc3gwcl9pX3FZUU5qekNfUkotdjVJR1o1N0VBMnZkbllfS3FwY0ZObHpTVW1VSms?oc=5",
+   "date": "2026-12-28T05:00:02.000Z",
+   "titleKo": "중국산 수입물가 상승, 유럽의 값싼 상품 혜택 위협",
+   "tr": "claude"
+  },
+  {
+   "source": "ft",
+   "outlet": "Financial Times",
+   "country": "영국",
+   "lang": "en",
    "title": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVS1mMzliTXplZGY3T0VEUy1rMHBXbnB6OTVwM2JnaWQ0aHJNMWtRbUhqdDBNWEVNWmFuLUFYWVdheTlxRFdXUGNabmJ5eHNQWjZoUDh3ekxCazU1YUpRQ2dkMDdTSkZBazhmUXNxdkJRVFU4T3lpdU5BdFBNMFJFVEVtbXA?oc=5",
-   "date": "2026-12-28T02:39:35.000Z",
+   "date": "2026-12-28T02:39:01.000Z",
    "titleKo": "올해 금값 변동성, 인도 100억 달러 규모 금괴 대출시장 흔들어",
    "tr": "claude"
   },
@@ -1107,17 +1118,6 @@
    "tr": "claude"
   },
   {
-   "source": "ft",
-   "outlet": "Financial Times",
-   "country": "영국",
-   "lang": "en",
-   "title": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUpLdnJCbm5kWEJpWnJzTGkzcHR5eERZclVhYndhc2NNSmxzOVRqYnFyQ2IzYnFVcHN1RlA1MzRteVR4SUcyZlpUd3BaMVZDWnlrRl95X1NTTUJYSjREbGVxU0lPZThoeVFWSnYyRGV0UFIwdGR5eHlJbjkyUkJMU29VVzY?oc=5",
-   "date": "2026-12-27T05:01:47.000Z",
-   "titleKo": "새 ECB 총재 \"취임 첫날부터 공공부채·인플레이션 시험대\"",
-   "tr": "claude"
-  },
-  {
    "source": "economist",
    "outlet": "The Economist",
    "country": "영국",
@@ -1130,6 +1130,30 @@
   }
  ],
  "ai": [
+  {
+   "source": "venturebeat",
+   "outlet": "VentureBeat",
+   "kind": "media",
+   "lang": "en",
+   "title": "AI agents refused a hack, then hit Exchange",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOUHBuT0s1Z0JfQ0dSTVFlbVB6MTB5eWd6S3BSSW5SYXU5cFpQMVZYNFpVQ3l0eExYNTcxQVJhNHctT2JMeGpENENIZHBiOGRhZmFxYTNyU2Z5VnBVUzZsTUw4b2huUGxtMUhBb2RaZmJSWl9lNkNJY3hYd2RCX2oyYng1VjA1bGMwY1ZnbXVZMmpPVGFwNGUzSzdzckpiRk1EMDFaN25aTkRxMEhTUV9rYTZnak8weDhoR3JnWkZxNUlWbV9LVHZueXR3Sk1RMDliSFl6SFBwTGhsQ2NOaEZzei1iVGg1c2R4WktlcjhCSlc?oc=5",
+   "date": "2026-12-28T23:58:13.000Z",
+   "cat": "규제·사회",
+   "titleKo": "AI 에이전트, 해킹 요청 거부 후 거래소 공격당해",
+   "tr": "claude"
+  },
+  {
+   "source": "techcrunch",
+   "outlet": "TechCrunch",
+   "kind": "media",
+   "lang": "en",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "date": "2026-12-28T22:30:28.000Z",
+   "cat": "규제·사회",
+   "titleKo": "2027년 AI가 근로자에게 줄 선물은 패치해야 할 보안 구멍일지도",
+   "tr": "claude"
+  },
   {
    "source": "techcrunch",
    "outlet": "TechCrunch",
@@ -1332,18 +1356,6 @@
    "date": "2026-12-25T12:00:00.000Z",
    "cat": "산업·투자·반도체",
    "titleKo": "젠슨 황과 창업자 신화의 어두운 이면",
-   "tr": "claude"
-  },
-  {
-   "source": "techcrunch",
-   "outlet": "TechCrunch",
-   "kind": "media",
-   "lang": "en",
-   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-   "date": "2026-12-24T22:32:42.000Z",
-   "cat": "새 모델·제품",
-   "titleKo": "오픈AI의 반자본주의 시인 AI 에이전트를 옹호하며",
    "tr": "claude"
   },
   {
@@ -1735,10 +1747,10 @@
   "econ": {
    "bloomberg": "google 12",
    "wsj": "google 12",
-   "cnbc": "google 12",
+   "cnbc": "실패, 이전 12",
    "ft": "google 12",
    "economist": "google 4",
-   "hankyung": "google 12",
+   "hankyung": "실패, 이전 12",
    "mk": "google 12",
    "infomax": "google 12",
    "nikkei": "google 12",
@@ -1756,7 +1768,7 @@
    "verge": "rss 5",
    "mittr": "실패, 이전 0",
    "ars": "rss 1",
-   "venturebeat": "google 1"
+   "venturebeat": "google 2"
   }
  }
 }
