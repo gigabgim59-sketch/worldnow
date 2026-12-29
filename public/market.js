@@ -107,6 +107,8 @@ const Market=(()=>{
   // 휴대폰은 '시세 | 뉴스' 중 하나만, 넓은 화면은 왼쪽 시세·오른쪽 뉴스를 함께 보인다(CSS가 나눔).
   let pane='q';
   function setPane(p){pane=p;const m=document.getElementById('marketUI');m.dataset.pane=p;m.querySelectorAll('[data-mkpane]').forEach(b=>{b.classList.toggle('on',b.dataset.mkpane===p);b.setAttribute('aria-selected',b.dataset.mkpane===p);});}
+  // 휴대폰에서 옆으로 밀기: 왼쪽으로 밀면 뉴스, 오른쪽으로 밀면 시세. 바뀌면 새 화면 이름을 돌려준다.
+  function swipe(dir){const p=dir>0?'n':'q';if(p===pane||matchMedia('(min-width:1000px)').matches)return '';setPane(p);window.scrollTo({top:0});return p==='n'?'뉴스':'시세';}
   function items(k){
     const seen=new Set(),cut=Date.now()-72*3600000;
     return (extra?.[k==='ai'?'ai':'econ']||[]).filter(a=>{const t=a.titleKo||a.title;if(k==='news'&&new Date(a.date)<cut||seen.has(t))return false;seen.add(t);return true;})
@@ -146,5 +148,5 @@ const Market=(()=>{
     const f=F[b.dataset.mkf];if(b.dataset.mkcat){f.cat=b.dataset.mkcat;f.limit=20;}else f.limit+=20;
     list(b.dataset.mkf);if(b.closest('.ai-sec')||b.classList.contains('mk-more')&&b.dataset.mkcat)window.scrollTo({top:0});});
   setInterval(()=>{if(!document.hidden&&state.view==='market')loadLive();},5*60*1000);
-  return {render,refresh:()=>{exAt=0;liveAt=0;render();},theme:()=>{if(state.view==='market')render();}};
+  return {render,swipe,refresh:()=>{exAt=0;liveAt=0;render();},theme:()=>{if(state.view==='market')render();}};
 })();

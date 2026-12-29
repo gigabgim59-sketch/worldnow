@@ -30,7 +30,7 @@ button{cursor:pointer;background:none;border:0;padding:0}
 /* 나라 탭: 모바일 6열 두 줄, PC 한 줄. 높이는 setTH가 이동 위치에 반영한다. */
 .tabs{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
 @keyframes swl{from{transform:translateX(28px);opacity:.4}to{transform:none;opacity:1}}@keyframes swr{from{transform:translateX(-28px);opacity:.4}to{transform:none;opacity:1}}
-main.sw-l{animation:swl .22s ease-out}main.sw-r{animation:swr .22s ease-out}
+.sw-l{animation:swl .22s ease-out}.sw-r{animation:swr .22s ease-out}
 #swtip{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:rgba(20,30,25,.86);color:#fff;font-size:14px;font-weight:700;padding:8px 16px;border-radius:999px;opacity:0;pointer-events:none;z-index:50}#swtip.on{animation:swtip 1.1s ease-out}@keyframes swtip{0%,70%{opacity:1}100%{opacity:0}}
 .tabs .wrap{display:flex;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}.tabs .wrap::-webkit-scrollbar{display:none}
 .tabs .wrap{justify-content:space-between}.tabs button{flex:none;min-width:0;min-height:44px;padding:9px 11px 8px;font-size:14px;font-weight:600;color:var(--faint);border-bottom:2.5px solid transparent;white-space:nowrap}
@@ -294,6 +294,8 @@ dialog td{padding:6px 4px;border-top:1px solid var(--line)}
 .mk-note{margin:2px 0 0;font-size:12.5px;color:var(--faint)}
 #marketUI section{scroll-margin-top:calc(var(--th,49px) + 56px)}#marketUI h2,#aiUI h2{font-size:18px;margin:20px 0 8px}#marketUI h2 small,#aiUI h2 small{font-size:12px;font-weight:500;color:var(--faint);margin-left:8px}
 .mk-w{min-height:120px}
+/* 시세 위젯(다른 사이트 iframe)은 손짓을 가로채므로, 휴대폰에서는 손짓이 페이지로 오게 한다 */
+@media(max-width:999px) and (pointer:coarse){.mk-w iframe{pointer-events:none!important}}
 .mk-kr{margin-bottom:10px}.mk-kr table{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;font-size:15px}
 .mk-kr th{font-size:12px;font-weight:500;color:var(--faint);text-align:right;padding:9px 6px}.mk-kr td{text-align:right;padding:12px 6px;border-top:1px solid var(--line);white-space:nowrap;font-variant-numeric:tabular-nums}
 .mk-kr th:first-child,.mk-kr td:first-child{text-align:left;padding-left:14px}.mk-kr th:last-child,.mk-kr td:last-child{padding-right:14px}.mk-kr .up{color:#0a8f6a}.mk-kr .dn{color:#d9414f}
@@ -646,15 +648,20 @@ let allY=0;
 document.addEventListener('click',e=>{const a=e.target.closest('.bjump');if(!a)return;e.preventDefault();const c=a.dataset.jc,i=a.dataset.ji;
   if(state.country!==c){allY=scrollY;try{history.pushState({wd:1},'','#'+c)}catch{}state.country=c;state.view='brief';state.topic=null;state.issue=null;}
   pendingJump=i!=null?'b-'+c+'-'+i:null;render();if(pendingJump)jumpIfPending();else window.scrollTo({top:0});});
-// 모바일: 옆으로 밀어서 이슈 브리핑 ↔ 원자료·헤드라인 전환
+// 모바일: 옆으로 밀어서 이슈 브리핑 ↔ 원자료·헤드라인, 경제·시장의 시세 ↔ 뉴스 전환
 // 가로로 스크롤되는 영역(나라 탭, 원자료 칸 등)은 끝까지 스크롤된 뒤에만 전환한다.
 (()=>{let sx=0,sy=0,st=0,sc=null,sl=0,on=false;
   const scroller=el=>{for(;el&&el!==document.body;el=el.parentElement){if(el.scrollWidth>el.clientWidth+2){const o=getComputedStyle(el).overflowX;if(o==='auto'||o==='scroll')return el;}}return null;};
+  // 넘어간 화면 이름을 잠깐 띄우고, 민 방향으로 살짝 움직인다
+  const swiped=(label,dx,m)=>{let tip=document.getElementById('swtip');if(!tip){tip=document.createElement('div');tip.id='swtip';document.body.appendChild(tip);}
+    tip.textContent=label;tip.classList.remove('on');void tip.offsetWidth;tip.classList.add('on');
+    if(m){m.classList.remove('sw-l','sw-r');void m.offsetWidth;m.classList.add(dx<0?'sw-l':'sw-r');}};
   document.addEventListener('touchstart',e=>{if(e.touches.length!==1||e.target.closest('input,select,textarea,dialog,.tabs,[data-noswipe]')){on=false;return;}
     const t=e.touches[0];sx=t.clientX;sy=t.clientY;st=Date.now();sc=scroller(e.target);sl=sc?sc.scrollLeft:0;on=true;},{passive:true});
   document.addEventListener('touchend',e=>{if(!on)return;on=false;const t=e.changedTouches[0],dx=t.clientX-sx,dy=t.clientY-sy;
     if(Math.abs(dx)<70||Math.abs(dx)<Math.abs(dy)*2||Date.now()-st>700)return;
     if(sc){const canL=sl>1,canR=sl+sc.clientWidth<sc.scrollWidth-1;if((dx>0&&canL)||(dx<0&&canR))return;}
+    if(state.view==='market'){const n=Market.swipe(dx<0?1:-1);if(n)swiped('경제·시장 · '+n,dx,document.querySelector('.mk-cols'));return;}
     // 한 줄로 이어진 화면: 전체 브리핑 → 전체 원자료 → (다음 나라) 브리핑 → 원자료 → …
     const order=[...document.querySelectorAll('.tabs [data-country]')].map(b=>b.dataset.country);
     const pages=order.flatMap(c=>[[c,'brief'],[c,'raw']]);
@@ -663,10 +670,7 @@ document.addEventListener('click',e=>{const a=e.target.closest('.bjump');if(!a)r
     const [nc,nv]=pages[j];
     if(nc!==state.country){state.country=nc;state.topic=null;state.issue=null;try{history.replaceState(null,'',nc==='all'?location.pathname:'#'+nc)}catch{}}
     state.view=nv;window.scrollTo({top:0});save();render();
-    
-    let tip=document.getElementById('swtip');if(!tip){tip=document.createElement('div');tip.id='swtip';document.body.appendChild(tip);}
-    tip.textContent=(nc==='all'?'전체':COUNTRIES[nc]?.[0]||nc)+' · '+(nv==='brief'?'이슈 브리핑':'원자료');tip.classList.remove('on');void tip.offsetWidth;tip.classList.add('on');
-    const m=document.querySelector('main');if(m){m.classList.remove('sw-l','sw-r');void m.offsetWidth;m.classList.add(dx<0?'sw-l':'sw-r');}},{passive:true});})();
+    swiped((nc==='all'?'전체':COUNTRIES[nc]?.[0]||nc)+' · '+(nv==='brief'?'이슈 브리핑':'원자료'),dx,document.querySelector('main'));},{passive:true});})();
 addEventListener('popstate',()=>{if(!location.hash){state.country='all';state.view='brief';render();requestAnimationFrame(()=>window.scrollTo(0,allY));}});
 document.addEventListener('click',e=>{const a=e.target.closest('.bnav a');if(!a)return;e.preventDefault();
   const t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;const d=t.closest('details');if(d)d.open=true;navHold();t.scrollIntoView({behavior:'smooth',block:'start'});});
