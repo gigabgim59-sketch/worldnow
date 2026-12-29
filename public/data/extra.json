@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-29T21:21:26.673Z",
+ "generatedAt": "2026-12-29T21:27:12.234Z",
  "quotes": [
   {
    "code": "KS11",
@@ -42,6 +42,16 @@
   }
  ],
  "econ": [
+  {
+   "source": "hankyung",
+   "outlet": "한국경제",
+   "country": "한국",
+   "lang": "ko",
+   "title": "美 국채 10년물 연 5.06%로 상승…뉴욕증시 이틀 연속 하락 [월가 업&다운]",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hWmdfc2NLU2R6WFplbElGN20wUU4xUnlsNUFTVlBIamhKYkVacGVOeDJrS3FqdmYxX2xVRnBKaTV0TkJaYkhpYkxpZ3ViTjBDM2dWcEFSaldWdw?oc=5",
+   "date": "2026-12-29T21:24:11.000Z",
+   "titleKo": "美 국채 10년물 연 5.06%로 상승…뉴욕증시 이틀 연속 하락 [월가 업&다운]"
+  },
   {
    "source": "wsj",
    "outlet": "WSJ",
@@ -1130,16 +1140,6 @@
    "tr": "claude"
   },
   {
-   "source": "hankyung",
-   "outlet": "한국경제",
-   "country": "한국",
-   "lang": "ko",
-   "title": "“내 대출이자는?” 엇갈린 주담대 금리",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9mVTlDcFB1NGNaR2lSa29yQTFuZmdPdDk3RzJnNnpQaVlXLUQxNW03eFV5czFoQlA3TEMyV3FJTFlYR2xhNGhTeFFzQlVmVXV1c1hrajVsdHlXaUFFby1IdVVTZXVKenljbHhaMA?oc=5",
-   "date": "2026-12-29T04:43:00.000Z",
-   "titleKo": "“내 대출이자는?” 엇갈린 주담대 금리"
-  },
-  {
    "source": "caixin",
    "outlet": "차이신",
    "country": "중국",
@@ -1251,6 +1251,18 @@
   }
  ],
  "ai": [
+  {
+   "source": "venturebeat",
+   "outlet": "VentureBeat",
+   "kind": "media",
+   "lang": "en",
+   "title": "Oh My Pi maintainers missed their AI bot’s request to review a security fix. A researcher exploited the flaw 26 days later.",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPVGJWM1dvNkpLbEp0X1NhZWVCeHgwcHVWdWlXVGQxYS1lMFdkMUVDbzNmWmlJekIzMGxJaVg3OXBMa2hiSVJ1NElZSWZ2Zk1xOVB5ZDZPRHdQenZmSHhQT2t0QndDUkx0UEFRMFVURDVKR1pFbTBiWHhNWEZ3dTJlUWhFbTR0ZzFoa1E1VUZfYlZNSHpGUTE3MGlTcHFNRU5sSkZSYzRUdzczY3ZkZTlqM3l1NDRtSHU3Zm1zbXNRRklSSTVKbXpkVVlsLWR4UDFxOWhMakFmT2FKQjc5VnRXZ21DQnNxQ01v?oc=5",
+   "date": "2026-12-29T21:03:13.000Z",
+   "cat": "연구·활용",
+   "titleKo": "Oh My Pi 관리자, AI 봇의 보안 패치 검토 요청 놓쳐… 연구자가 26일 뒤 취약점 악용",
+   "tr": "claude"
+  },
   {
    "source": "techcrunch",
    "outlet": "TechCrunch",
@@ -1919,7 +1931,7 @@
    "cnbc": "google 12",
    "ft": "google 12",
    "economist": "google 7",
-   "hankyung": "실패, 이전 12",
+   "hankyung": "google 12",
    "mk": "google 12",
    "infomax": "google 12",
    "nikkei": "google 12",
@@ -1937,7 +1949,7 @@
    "verge": "rss 8",
    "mittr": "실패, 이전 0",
    "ars": "rss 1",
-   "venturebeat": "실패, 이전 2"
+   "venturebeat": "google 3"
   }
  }
 }
