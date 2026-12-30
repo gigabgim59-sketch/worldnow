@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T21:21:18.449Z",
+  "generatedAt": "2026-12-30T21:27:06.771Z",
   "feeds": [
     {
       "source": {
@@ -112,7 +112,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:57.899Z",
+      "fetchedAt": "2026-12-30T21:26:54.471Z",
       "status": "ok"
     },
     {
@@ -216,11 +216,12 @@
           "topics": [
             "정치·선거"
           ],
-          "titleKo": "공개: 트럼프의 허영 프로젝트에 드는 비용 급증",
-          "tr": "google"
+          "titleKo": "[단독] 트럼프의 과시성 프로젝트 비용 급증 실태",
+          "tr": "claude",
+          "titleKoAlt": "공개: 트럼프의 허영 프로젝트에 드는 비용 급증"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:57.821Z",
+      "fetchedAt": "2026-12-30T21:26:54.403Z",
       "status": "ok"
     },
     {
@@ -243,8 +244,8 @@
           "topics": [
             "경제·물가"
           ],
-          "tr": "claude",
-          "titleKo": "영국 주택가격, 2023년 이후 처음 연간 하락 — 네이션와이드 발표"
+          "titleKo": "영국 주택가격, 2023년 이후 처음 연간 하락 — 네이션와이드 발표",
+          "tr": "claude"
         },
         {
           "id": "ft-1",
@@ -254,56 +255,45 @@
           "topics": [
             "산업·시장"
           ],
-          "tr": "claude",
-          "titleKo": "2027년 시장을 흔들 '그레이 스완' 10가지"
+          "titleKo": "2027년 시장을 흔들 '그레이 스완' 10가지",
+          "tr": "claude"
         },
         {
           "id": "ft-2",
-          "title": "The year the UK’s hottest retirement trade cooled",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN1RJUkFJbzFWZ2tLNGRVVFRPNDJvZFUxcGJtSmJYUFJGM0gtaWlfQXZDcW41X0JfS3Z6VzJ3UWN1YU53SVZDUVctZ3oyTVBXMTNtRm8xNjF6cFoxVGx5Z1k1dHdUZTJ4YWNHVlBYVmdxR0NQSVlESGYtLTIyaERaWjJieks?oc=5",
-          "date": "2026-12-28T05:01:44.000Z",
-          "topics": [
-            "산업·시장"
-          ],
-          "tr": "claude",
-          "titleKo": "영국 최고 인기 은퇴 투자 열기 식은 한 해"
-        },
-        {
-          "id": "ft-3",
           "title": "Denise Coates payout rises to £275mn even as Bet365 growth stalls",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQm9lc1A3UHpoX1dnRGpGU2NRYVNqY2MtZVRaSHcyallaX3NsSGtIS0YtQ0tNWTJYekVXRkxueDFqV05IOTgzQ3dCZkNQVzJkNjQ1YUgwTzU2ZlJLZ1BCTnVVVktUaWw4bmd0dDcxQ29WblhqR1lJNTZ6X2ZoS1d5Q2JHd0I?oc=5",
           "date": "2026-12-30T11:33:28.000Z",
           "topics": [
             "경제·물가"
           ],
-          "tr": "claude",
-          "titleKo": "데니스 코츠 보수 561억 원 증가… Bet365 성장세 둔화 속에도"
+          "titleKo": "데니스 코츠 보수 561억 원 증가… Bet365 성장세 둔화 속에도",
+          "tr": "claude"
+        },
+        {
+          "id": "ft-3",
+          "title": "The year the UK’s hottest retirement trade cooled",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN1RJUkFJbzFWZ2tLNGRVVFRPNDJvZFUxcGJtSmJYUFJGM0gtaWlfQXZDcW41X0JfS3Z6VzJ3UWN1YU53SVZDUVctZ3oyTVBXMTNtRm8xNjF6cFoxVGx5Z1k1dHdUZTJ4YWNHVlBYVmdxR0NQSVlESGYtLTIyaERaWjJieks?oc=5",
+          "date": "2026-12-28T05:01:44.000Z",
+          "topics": [
+            "산업·시장"
+          ],
+          "titleKo": "영국 최고 인기 은퇴 투자 열기 식은 한 해",
+          "tr": "claude"
         },
         {
           "id": "ft-4",
-          "title": "Private equity is coming for your pension pot",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeTZ4eXZWSFJpdjNCZFNrc2RYWS1PTjZBaDJBa1NYU1lnVW42YzFFMzZGWnFQRjkyWFJadTJ0SHRLSkRLb2FuR01uX0RZbzRzMTNfVFF1ZjhobHJPMmN5ajUwWERUaU1TcEFNSnVEMWJxaGt0WVhHNzVTaUJCd3I1YXA0ZjU?oc=5",
-          "date": "2026-12-28T05:46:45.000Z",
-          "topics": [
-            "예산·재정",
-            "산업·시장"
-          ],
-          "tr": "claude",
-          "titleKo": "사모펀드, 당신의 연금을 노린다"
-        },
-        {
-          "id": "ft-5",
           "title": "What next for tech in 2027?",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb3o4M05YWE5FMHhxVlQxcGpsOTU0Q1ZFcUo4Wkszd3Y0blJQejdkOWVOVW4tUHBQZnpJUHd0QUFNVTIwQ093Z2l0SVpqemE3eGlYSlRRSEpNd04wd1FpT1puMk4wRm5lTTQ1eHdNNWpOWS1oMEFCUGQxazR1c3NsR0Vleko?oc=5",
           "date": "2026-12-30T05:00:00.000Z",
           "topics": [
             "산업·시장"
           ],
-          "titleKo": "2027년 기술의 다음 단계는 무엇입니까?",
-          "tr": "google"
+          "titleKo": "2027년 기술 산업은 어디로?",
+          "tr": "claude",
+          "titleKoAlt": "2027년 기술의 다음 단계는 무엇입니까?"
         },
         {
-          "id": "ft-6",
+          "id": "ft-5",
           "title": "From The Economics Show: The right way to tax the rich",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUFFQcTJQNDdOYTY1UXRfU2JmNFFOeDhpNF9sWnJVSllWamJYWjZmOHBUZ2VPUmJxWGMzVkR0bWJtcTdlb3dRSFF5Z3Y2eDVRRGlqMndHeUtuaXVjWkhWNEhZSS1MVWxFRXpwcklfeXBoeHB1WV9FdnlRMk4tcE8wOGtfelY?oc=5",
           "date": "2026-12-29T21:00:00.000Z",
@@ -311,11 +301,12 @@
             "예산·재정",
             "경제·물가"
           ],
-          "titleKo": "The Economics Show에서: 부자에게 세금을 부과하는 올바른 방법",
-          "tr": "google"
+          "titleKo": "[경제쇼] 부유층 과세의 올바른 방법",
+          "tr": "claude",
+          "titleKoAlt": "The Economics Show에서: 부자에게 세금을 부과하는 올바른 방법"
         },
         {
-          "id": "ft-7",
+          "id": "ft-6",
           "title": "Amazon AI health assistant duped into helping list own bugs and errors",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVFYwc3N6SUlLeEprblo3RW93QzVZNDlnaWV1aU4zaG9TVEdNSVlTbVh3MWQ2VnVJcWpTMmR1c1lhOVVtZVIyTkF1cG9CSVNrOEdDdXFjb3h6SHlmckVjY3BKTnh0WEVBLXNITXRkcWRYYV91SEZLV1JRM2pqYjN3ZWlEQVo?oc=5",
           "date": "2026-12-28T05:01:44.000Z",
@@ -324,14 +315,23 @@
             "산업·시장",
             "사회·생활"
           ],
-          "tr": "claude",
-          "titleKo": "아마존 AI 건강 도우미, 자사 버그와 오류 목록 작성에 동원돼"
+          "titleKo": "아마존 AI 건강 도우미, 자사 버그와 오류 목록 작성에 동원돼",
+          "tr": "claude"
+        },
+        {
+          "id": "ft-7",
+          "title": "Ericsson boss urges consolidation in face of threat from Musk’s Starlink",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vXzdpLS1NTl80NUFNRXY5bUpUXzljRmk2QVRsTzRmVXBGWm5LcVNuYjhmZDVPX3VIdjFMdVpuMzJWaFhQRURrYVg1Qk1MUU5LR1hMUFF1d2JOWWVpUnpkUm9OUGlLTlluRWRrc242MHk?oc=5",
+          "date": "2026-12-28T05:01:44.000Z",
+          "topics": [
+            "산업·시장"
+          ],
+          "titleKo": "에릭슨 수장, 머스크 스타링크 위협에 업계 통합 촉구",
+          "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T15:13:39.695Z",
-      "status": "stale",
-      "lastAttemptAt": "2026-12-30T21:20:57.317Z",
-      "error": "이번 수집에 실패해 마지막 성공본을 표시합니다."
+      "fetchedAt": "2026-12-30T21:26:54.342Z",
+      "status": "ok"
     },
     {
       "source": {
@@ -431,11 +431,12 @@
           "topics": [
             "정치·선거"
           ],
-          "titleKo": "피해 및 낙서 - 베를린의 SPD 및 FDP 사무실이 손상됨 - 파노라마 - SZ.de",
-          "tr": "google"
+          "titleKo": "파손과 낙서…베를린 SPD·FDP 사무실 피해",
+          "tr": "claude",
+          "titleKoAlt": "피해 및 낙서 - 베를린의 SPD 및 FDP 사무실이 손상됨 - 파노라마 - SZ.de"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:57.748Z",
+      "fetchedAt": "2026-12-30T21:26:54.274Z",
       "status": "ok"
     },
     {
@@ -503,8 +504,9 @@
           "topics": [
             "산업·시장"
           ],
-          "titleKo": "독일: 기업들이 2027년을 더 낙관적으로 바라보는 이유",
-          "tr": "google"
+          "titleKo": "독일 기업들, 2027년 전망 낙관적으로 돌아서…이유는",
+          "tr": "claude",
+          "titleKoAlt": "독일: 기업들이 2027년을 더 낙관적으로 바라보는 이유"
         },
         {
           "id": "handelsblatt-5",
@@ -530,8 +532,9 @@
             "정치·선거",
             "외교·안보"
           ],
-          "titleKo": "에너지: 정부: 현재까지 쿠바 위기는 가스 공급에 영향을 미치지 않았습니다.",
-          "tr": "google"
+          "titleKo": "에너지: 정부 \"쿠바 사태, 지금까지 가스 공급에 영향 없어\"",
+          "tr": "claude",
+          "titleKoAlt": "에너지: 정부: 현재까지 쿠바 위기는 가스 공급에 영향을 미치지 않았습니다."
         },
         {
           "id": "handelsblatt-7",
@@ -545,7 +548,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:58.293Z",
+      "fetchedAt": "2026-12-30T21:26:54.873Z",
       "status": "ok"
     },
     {
@@ -613,8 +616,9 @@
           "topics": [
             "외교·안보"
           ],
-          "titleKo": "베를린은 미국의 쿠바 공습으로부터 더 멀어지고 있다",
-          "tr": "google"
+          "titleKo": "베를린, 미국의 쿠바 공격에 거리두기 강화",
+          "tr": "claude",
+          "titleKoAlt": "베를린은 미국의 쿠바 공습으로부터 더 멀어지고 있다"
         },
         {
           "id": "faz-5",
@@ -648,11 +652,12 @@
           "topics": [
             "사회·생활"
           ],
-          "titleKo": "2026년 기후 검토: 독일에서 두 번째로 더운 여름과 16,300명의 더위 사망",
-          "tr": "google"
+          "titleKo": "2026년 기후 회고: 독일 여름 역대 두 번째로 더워…폭염 사망 1만 6300명",
+          "tr": "claude",
+          "titleKoAlt": "2026년 기후 검토: 독일에서 두 번째로 더운 여름과 16,300명의 더위 사망"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:58.372Z",
+      "fetchedAt": "2026-12-30T21:26:54.778Z",
       "status": "ok"
     },
     {
@@ -761,7 +766,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:58.496Z",
+      "fetchedAt": "2026-12-30T21:26:54.980Z",
       "status": "ok"
     },
     {
@@ -818,8 +823,9 @@
           "topics": [
             "정치·선거"
           ],
-          "titleKo": "그리스: 정부는 장관들이 도청 스캔들 재판에서 증언하는 것을 금지했습니다.",
-          "tr": "google"
+          "titleKo": "그리스 정부, 도청 스캔들 재판에 장관들의 증언 금지",
+          "tr": "claude",
+          "titleKoAlt": "그리스: 정부는 장관들이 도청 스캔들 재판에서 증언하는 것을 금지했습니다."
         },
         {
           "id": "figaro-4",
@@ -840,8 +846,9 @@
           "topics": [
             "정치·선거"
           ],
-          "titleKo": "에마뉘엘 마크롱이 2032년 대선에 다시 출마할 수 있을 것이라고 생각하시나요?",
-          "tr": "google"
+          "titleKo": "마크롱, 2032년 대선 재출마 가능할 것으로 보나?",
+          "tr": "claude",
+          "titleKoAlt": "에마뉘엘 마크롱이 2032년 대선에 다시 출마할 수 있을 것이라고 생각하시나요?"
         },
         {
           "id": "figaro-6",
@@ -866,7 +873,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:58.607Z",
+      "fetchedAt": "2026-12-30T21:26:55.080Z",
       "status": "ok"
     },
     {
@@ -975,7 +982,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:58.791Z",
+      "fetchedAt": "2026-12-30T21:26:55.268Z",
       "status": "ok"
     },
     {
@@ -1083,7 +1090,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:58.860Z",
+      "fetchedAt": "2026-12-30T21:26:55.336Z",
       "status": "ok"
     },
     {
@@ -1196,7 +1203,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:58.992Z",
+      "fetchedAt": "2026-12-30T21:26:55.537Z",
       "status": "ok"
     },
     {
@@ -1213,6 +1220,55 @@
       "items": [
         {
           "id": "wsj-0",
+          "title": "U.S. Crude Oil Stockpiles Post Large Weekly Increase",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWE04dW9QY0xRNWx2X1ZLN1YxWk9STHVLN1NHRk1wWVMyaEREVHZhN0pORmpqZW9VMW9RX2dNUUtDTjcyeEhkS1lDMW53TERNV3ZPUmhfbEFqRGsxdEZmajV3ZU9ERGV3cDREYzZ4dDIwX1VZMVMyemptbWl0YVN1WTV5YWtLNVpnaE14MmN2REtzbUpLTlpGMWNkM0VwZ2pBNWc?oc=5",
+          "date": "2026-12-30T16:11:00.000Z",
+          "topics": [
+            "에너지·원유",
+            "산업·시장"
+          ],
+          "titleKo": "미 원유 재고 주간 대폭 증가",
+          "tr": "claude"
+        },
+        {
+          "id": "wsj-1",
+          "title": "Opinion | Why Gov. Wes Moore Rejects a Federal Tax Credit",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR21qOW90NmJORU5fTFYzQllqTXJXLXpTeGhScjl4WTBETlZnUFJnMU5qRVdmaG5USktLVlhPZmV5aEhfaktOa2M4R0ZSVWVfMFo2d1Y2bWx1UGp5ak1rd1UwLURmUFAxanZDZTJwN0N6OWw4NHYwWE5sZmJGSjhJM3RmSG9mMU9KSVBN?oc=5",
+          "date": "2026-12-30T15:57:00.000Z",
+          "topics": [
+            "예산·재정"
+          ],
+          "opinion": true,
+          "titleKo": "[칼럼] 웨스 무어 메릴랜드 주지사가 연방 세액공제를 거부하는 이유",
+          "tr": "claude"
+        },
+        {
+          "id": "wsj-2",
+          "title": "Oil Prices Fall as U.S. Inventory Build Outweighs Risks in the Middle East",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
+          "date": "2026-12-30T20:56:00.000Z",
+          "topics": [
+            "에너지·원유",
+            "경제·물가",
+            "산업·시장"
+          ],
+          "titleKo": "미 재고 증가가 중동 리스크 압도…국제유가 하락",
+          "tr": "claude"
+        },
+        {
+          "id": "wsj-3",
+          "title": "U.S. Natural Gas Futures Steady With February As Front Month",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVDJnazlNeEJXX2QwUG0zZVppNUMwTy05M2pkejBuYjJ4WThHYlNpZFJ5NXJRYkZGd19ZYzJtNXR3RUNFcnhPd09jc096S19mbWFWLWRpNUxMc1EwM3N0T0FlNUEyeG5jc25FWXA1YlpVcUozbmJIV003TjJDZlp1RXdYOU9wUEdkMFZqc0dvMGR3RGRfUmZJY29acWxMek95Y2dGR3ZZYm9jbkFnSFFTY04tMXFSSmM?oc=5",
+          "date": "2026-12-30T14:30:00.000Z",
+          "topics": [
+            "에너지·원유",
+            "산업·시장"
+          ],
+          "titleKo": "미국 천연가스 선물, 2월물 선도 기준 보합세",
+          "tr": "claude"
+        },
+        {
+          "id": "wsj-4",
           "title": "U.S. Stocks Fall Amid Higher Treasury Yields, Light Trading",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQekJvOXZFdmdoVTZfd2RTdEhtNG95Unk5SlJ0THFmTF9LRVN6LXJQQm51bGs5MmxRRFRKQ2hwRFRta0dKWF9HdXlEckZ6S2t4MWZWSjJxTTVCMTNGbDFwRGtia0RPcURmUGF4VDlnZFhVOVF3WGRhNzFadkVfWFRUbGtBckxWS2pvbmplcElYZklvV0Nuc1M5eXJrUDItR2xqWlhB?oc=5",
           "date": "2026-12-29T21:35:00.000Z",
@@ -1220,11 +1276,11 @@
             "금리·물가",
             "산업·시장"
           ],
-          "tr": "claude",
-          "titleKo": "미국 증시 하락, 국채 금리 상승 속 거래 한산"
+          "titleKo": "미국 증시 하락, 국채 금리 상승 속 거래 한산",
+          "tr": "claude"
         },
         {
-          "id": "wsj-1",
+          "id": "wsj-5",
           "title": "With Trump Criticism, U.S. Chip Bill Strikes Nerves in China and Taiwan",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORGEtcERZd1FEX2ZvckttN2FyNDBUcEF0cXNkNnJ2RXNTWDJUWWRJOUs5eEt5ZldsYU9UamIzbVY5YjIwY1hxSEZPU0pwSFRfSVowQTI1WE1lbmxzdjZPQTFNWjlEMjNuSUlLblRhRllYSWlLMEhpdWtpWUlleV91SC1FOXJzUnRnTUtYQXRfQjliVllWLTZuSno2Njl1RFpwT1gtVG9JLTk4dWZ6OHRj?oc=5",
           "date": "2026-12-28T12:33:00.000Z",
@@ -1234,89 +1290,36 @@
             "외교·안보",
             "산업·시장"
           ],
-          "tr": "claude",
-          "titleKo": "트럼프 비판 속 미국 반도체 법안에 중국·대만 긴장"
-        },
-        {
-          "id": "wsj-2",
-          "title": "Trump Warns Chinese Attack on Taiwan ‘Inevitable’ Due to Chip Bill",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
-          "date": "2026-12-28T05:43:00.000Z",
-          "topics": [
-            "AI·반도체",
-            "전쟁·휴전",
-            "정치·선거",
-            "외교·안보",
-            "산업·시장"
-          ],
-          "tr": "claude",
-          "titleKo": "트럼프 \"칩 법안 때문에 중국의 대만 공격은 불가피\" 경고"
-        },
-        {
-          "id": "wsj-3",
-          "title": "Exclusive | Trump to Appoint Puerto Rico Board Members as Utility Bankruptcy Lingers",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaGFaUWxuZTh1S1BKcDJYZUtfRERjWEJtV0dQaXVYUTlvWnJsd3o4VERNYlBnZTVtOEY3LTNyVjExQmE0YXNwdm9YTWszSEFENS1CM3g1aUhqcEFkSFl0X3haZTJMZEl5ODVtYmRlQzNVMFNDYWZNc2tEdW90V1BhZEp2RTBRbl81R1NBTExJbkozdkM2YVFpME5pcjVQalFwMUJDLVFQdGxNdGlEQ2RjZV9mdk83Sk0?oc=5",
-          "date": "2026-12-28T18:31:00.000Z",
-          "topics": [
-            "정치·선거",
-            "산업·시장"
-          ],
-          "tr": "claude",
-          "titleKo": "[단독] 트럼프, 공공요금 파산 장기화 속 푸에르토리코 이사회 인사 임명 방침"
-        },
-        {
-          "id": "wsj-4",
-          "title": "U.S. Stocks Slip as Treasury Yields Climb",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVlnQW1NeUZKOGkxeWExQlgxX0JDZ1oyVDZZVXpHX010RGFJdEN2TzlkNFhOckZlWFVpZUs0R0hCUlctNVJYMjkxU3Y1emgtNFhSbk1iQVh6SGMyTEp6bnVEcGJidFpYT0c1YzlrS21hbGVjSElrWElsdmNTZ3VIdnZKb2ZGSTNRaDdkUg?oc=5",
-          "date": "2026-12-29T19:21:00.000Z",
-          "topics": [
-            "금리·물가",
-            "산업·시장"
-          ],
-          "tr": "claude",
-          "titleKo": "미 국채 금리 상승에 뉴욕증시 하락"
-        },
-        {
-          "id": "wsj-5",
-          "title": "Oil Markets Shift Focus to Supply Disruptions",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWdQdjUtdmpzMlpIZGlPbTlDNzlKN0h0aUlEYVJGRU1uYW8tZVVOTzh1RUxuYXBsSEpBXzZONDZZLVFTem1jTGpfQVpodXlvblNzX19PZ2lSSW9UWHFKOTdvZk9sdG5Gc3paWlM4N01BWW5JcXBTSF85dkFaQ09tcjZpWG5KUGRFU3Jqb2F1ZUk4VWNodW51SjJ5bXJEaExEd1h0RHl5SW94VU5XNVQ1V1h3?oc=5",
-          "date": "2026-12-30T03:56:00.000Z",
-          "topics": [
-            "에너지·원유",
-            "산업·시장"
-          ],
-          "titleKo": "석유 시장은 공급 중단에 초점을 맞췄습니다.",
-          "tr": "google"
+          "titleKo": "트럼프 비판 속 미국 반도체 법안에 중국·대만 긴장",
+          "tr": "claude"
         },
         {
           "id": "wsj-6",
-          "title": "Pentagon to Remove CXMT From Military-Linked Companies List",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV0tTcFl1TWpwZzBVX1M1SDZCaWRMZDc2bTdwa2ZSMjlFUVdEVktpQVhHTFQwNWE3clVocnVZMEFoWWFlbGR6bDU4dzlQWm5MNkl0anltaEtqdWJ5Z0hZeXdKRkpsYldRSGg1VXMyd3VwdHJwN3RBOEJMSTBFYWlNVWo4Z1UzNzJrQ0VuTkJ5ZHhWVndqZnU5amIwVjBtMXdxZGc?oc=5",
-          "date": "2026-12-29T10:14:00.000Z",
+          "title": "Fed Officials Worried This Month That Inflation Progress Has Stalled",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOYUJRUXQtUVllaFJMYnFoR19WT3BBcGY3Q1pMVG52V3RuM3pWWGJiN1MyOHhCcU9HN1BNbU80STJyWHlYNWNoTWNTY1c4ZzRHNnNsV0VkelMzekNkMjFGZm9semdKOEpHQ3dTcVZNLTl1WmRzN2Z3a283dTd5ZWFOa2pISHBYamxYS2NNU0pIYWU5NXd0Q09FWVlkZzJXU2E4QklYTnlRU1VWOFY3bjdVTzB1Y3JPUVhEVklmQlpn?oc=5",
+          "date": "2026-12-30T19:54:00.000Z",
           "topics": [
-            "외교·안보",
-            "산업·시장"
+            "금리·물가",
+            "경제·물가"
           ],
-          "tr": "claude",
-          "titleKo": "국방부, 중국 CXMT를 군사 연계 기업 명단에서 제외 추진"
+          "titleKo": "연준 관계자들, 이달 물가 안정 진전 정체 우려",
+          "tr": "claude"
         },
         {
           "id": "wsj-7",
-          "title": "U.S. Natural Gas Futures Mixed as January Contract Expires",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONWRRNkhYR25peWlWeWdzZE9jMTY1eC1ETlIyU1FUM0kyV0NpZnpFU1VaaDg2UFhSeTVTUlpFQ1FzWVZQZjJoU0lkTnFXM2VTRDlkY3BOZDBKQlQ2bTBtaVNTbzRKaU9RYzRsN0hsZTJNVmo4Tm5GeWVhbHFIQzZUTkpmaHZCQXJIcWxGSGhpR3QtODBkdTlNdDJsTndwQ0kxcVlhTg?oc=5",
-          "date": "2026-12-29T20:54:00.000Z",
+          "title": "Oil Futures Fall on Reported Build in U.S. Inventories",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeWdQdjUtdmpzMlpIZGlPbTlDNzlKN0h0aUlEYVJGRU1uYW8tZVVOTzh1RUxuYXBsSEpBXzZONDZZLVFTem1jTGpfQVpodXlvblNzX19PZ2lSSW9UWHFKOTdvZk9sdG5Gc3paWlM4N01BWW5JcXBTSF85dkFaQ09tcjZpWG5KUGRFU3Jqb2F1ZUk4VWNodW51SjJ5bXJEaExEd1h0RHl5SW94VU5XNVQ1V1h3?oc=5",
+          "date": "2026-12-30T14:47:00.000Z",
           "topics": [
             "에너지·원유",
             "산업·시장"
           ],
-          "tr": "claude",
-          "titleKo": "1월물 만기 앞두고 미국 천연가스 선물 혼조"
+          "titleKo": "미 재고 증가 보고에 국제유가 선물 하락",
+          "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T15:13:40.735Z",
-      "status": "stale",
-      "lastAttemptAt": "2026-12-30T21:20:58.861Z",
-      "error": "이번 수집에 실패해 마지막 성공본을 표시합니다."
+      "fetchedAt": "2026-12-30T21:26:55.588Z",
+      "status": "ok"
     },
     {
       "source": {
@@ -1343,6 +1346,18 @@
         },
         {
           "id": "tass-1",
+          "title": "Putin-Trump conversation lasted 40 minutes — Kremlin aide",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nUW1sUTVCT0kzVlU3OGd3dGEtT3htMHJPWWlta0ZNaWRwMkh0MlhlenFoZXB2MmN0ZDNwaWZNNjFFcGZ4ZEQxY9IBTkFVX3lxTE9BYTFrZUprVW5RRXNJdkstLVNvRmJ1cHBESE1ZanFWdnlfZXVMdEllRmU4Q3lzWnhhcDVPX1VSRU5YVjNOeDFKQ2xUMjF0UQ?oc=5",
+          "date": "2026-12-30T15:50:41.000Z",
+          "topics": [
+            "정치·선거",
+            "외교·안보"
+          ],
+          "titleKo": "푸틴-트럼프 통화 40분간 진행 — 크렘린 관계자",
+          "tr": "claude"
+        },
+        {
+          "id": "tass-2",
           "title": "Senior Russian diplomat speaks on Sarmat ICBM system, arms control",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzQmRxcHZoQ3h5VVRBalVzQ21TcDBlbUljenM5bDNYNnVvRVpjZElWV19VelhQZ2dPbmFhLXZsN0dIUkhtR2JPNtIBTkFVX3lxTFBJMlJGeG1IMmZiR0wzV1phVFBfVjdkTVNiaGpBR2Y0d1VDclJodUpORmN6WjdNVE9mMmxIeHIyVE1NMEhZckdpeDdSaWxKZw?oc=5",
           "date": "2026-12-29T11:58:30.000Z",
@@ -1353,7 +1368,7 @@
           "tr": "claude"
         },
         {
-          "id": "tass-2",
+          "id": "tass-3",
           "title": "Russian forces strike defense industry, power facilities in, outside Kiev, Lvov Region",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBiekp0RXNuaXJCMk4xaU05a0RDUzcwWjE1ejRFUmgtQXZ6ZV9nX1IwRUROVS1VYlR1WkhmV3RFcmtucTh1VjhvVdIBTkFVX3lxTE5aWGdjVXR2aFJlNjBjZ29ldURtNHFDc2g3c3VRQklSaFFxNVhpQW5GTnh1NjRnX0E2eDRVMUNjTDVhSUhDZm1FemxvMHJqQQ?oc=5",
           "date": "2026-12-30T05:25:27.000Z",
@@ -1366,7 +1381,7 @@
           "tr": "claude"
         },
         {
-          "id": "tass-3",
+          "id": "tass-4",
           "title": "Russian delegation arrives in Belarus for prisoner swap with Ukraine — news agency",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9xNkVLcUlFTzFTRndTQzlzcmxoRllmWHoxQ0JJTm11OVc4UDlsRnFZODZmenh6Z2I0dkd0bkN4QnNXSVJMclA4NtIBTkFVX3lxTE90SWhOa0xrTTNUdnEtZXVEQVZzX1JibHBPMHJ2SUVzT2s0UXVHRzVucWFfYVIwN1d2QVVpNWQ5aUZqZ2JRWXVRSWFnZGg2QQ?oc=5",
           "date": "2026-12-30T08:39:00.000Z",
@@ -1378,7 +1393,7 @@
           "tr": "claude"
         },
         {
-          "id": "tass-4",
+          "id": "tass-5",
           "title": "Russia, Ukraine each exchange 350 prisoners of war",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnenh0RlRaLTZGbmx1bWVNbzI5VWZ4aktuY2ZuaDhMakVVRkI0R01FWHdGNzJyOHVHdTMzc3FwNEJ0M0Y0eE5jMtIBTkFVX3lxTE1kWHJPYWZqSmlPUEhJQjFzcWVWQmtPTUVDUENRZV9RdlZQWWxRaWpXNEVhc19ua3B5T1QxZVB3NnpLZWtWQ1NqUHcyTzRfdw?oc=5",
           "date": "2026-12-30T13:41:00.000Z",
@@ -1390,7 +1405,7 @@
           "tr": "claude"
         },
         {
-          "id": "tass-5",
+          "id": "tass-6",
           "title": "Kremlin says Russia never seeks to influence Musk’s decisions on Starlink in Ukraine",
           "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91VFZkQ0stSFJtelRmOFVSSUJFXzlsNS1fME51aFRWRDExZWI1SnBTdHhUVjNuTGEtUC1IYUo2UTRGRjJiTXpHMNIBTkFVX3lxTE5IdEpIYTlFSS1xd2d0b1ppUDlsbWF5R0pvZEwyeXNuSGliR01zMDZ4a090NHp3LThOdEtSWHA4LThJUkhGODh1ZjhkMXZ6Zw?oc=5",
           "date": "2026-12-30T07:03:20.000Z",
@@ -1399,11 +1414,12 @@
             "외교·안보",
             "산업·시장"
           ],
-          "titleKo": "크렘린궁은 러시아가 우크라이나의 스타링크에 대한 머스크의 결정에 결코 영향을 미치려고 하지 않는다고 말했습니다.",
-          "tr": "google"
+          "titleKo": "크렘린 \"우크라이나 내 스타링크 결정에 영향 미치려 한 적 없어\"",
+          "tr": "claude",
+          "titleKoAlt": "크렘린궁은 러시아가 우크라이나의 스타링크에 대한 머스크의 결정에 결코 영향을 미치려고 하지 않는다고 말했습니다."
         },
         {
-          "id": "tass-6",
+          "id": "tass-7",
           "title": "Russian investigators uncover details about drones used in Ukrainian attack on Starobelsk",
           "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBWcnBfdWNPaGR3QVZZNG9ITk9GUjlXRTQ1VUgzazduT2MxZmlTcEwyZVhRZUhJblBocGdxdnd1aW5kajc2eDFV0gFMQVVfeXFMTWpHR1JvNXJUc2h0VnVtTXZ3cEkyS0F4SllEWTBHRVdqclBNTE1iazJ0U1lyOXlaS2t0VERzY3J5T2JYLWlfdF8xdzVpbA?oc=5",
           "date": "2026-12-30T13:25:12.000Z",
@@ -1413,22 +1429,9 @@
           ],
           "titleKo": "러시아 수사당국, 스타로베우스크 우크라이나 공격에 쓰인 드론 세부 내용 공개",
           "tr": "claude"
-        },
-        {
-          "id": "tass-7",
-          "title": "Putin holds phone call with Cuban leader after US strikes",
-          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5aR0xTdEZMclJPNEJxZ2taTUhzWm1JeDNia3RTbnhLcVVQNzJ6c1QtUkMwSlcwSkdJbF9pRF85Z1lEb21SdWJsWNIBTkFVX3lxTE0zZG5qUlFmOE45ay11U3dlVWxLWWVaMVlkaHlCSDZQMTg4NDZta21ud3doakxTRTBQZWhQMjRWSjlicC1KaVBRQ2VaYldCUQ?oc=5",
-          "date": "2026-12-29T14:59:18.000Z",
-          "topics": [
-            "전쟁·휴전",
-            "정치·선거",
-            "외교·안보"
-          ],
-          "titleKo": "푸틴, 미국 공습 후 쿠바 지도자와 전화 통화",
-          "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:59.214Z",
+      "fetchedAt": "2026-12-30T21:26:55.759Z",
       "status": "ok"
     },
     {
@@ -1546,7 +1549,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:59.310Z",
+      "fetchedAt": "2026-12-30T21:26:55.709Z",
       "status": "ok"
     },
     {
@@ -1655,7 +1658,7 @@
           "titleKoAlt": "수입대체란 무엇이며 생산과 가격에 어떻게 영향을 미치나요?"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:59.400Z",
+      "fetchedAt": "2026-12-30T21:26:56.128Z",
       "status": "ok"
     },
     {
@@ -1684,6 +1687,17 @@
         },
         {
           "id": "reuters_ru-1",
+          "title": "How Turkey's disposal of its Russian S-400 defence systems can reshape ties with the US",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTE9zS1lzeHgzUk9kNjNjRnAzT0VRNGFDRjlNSWZxcWFtaXBMbkhBTkwxSG9LODRocnF5T1BLWXRFaUxoYkU5LWtvNG1HajJBM1VGSUNGeUMxR2k3U0FOYkxUa2dndzJONFBiTEZDNVNIMmlIdmNpMlpKbkl4RXI0dTZHWEQzQURDRkozYVdwYWF3ZXNKaEJydmNHdFZsekIzX2QxTHFObEc0Nm0zYlVSZWNPVDN0b0NFYWcyV2Nfdms3Q0c3cXNlR2pWazNURHhhX1UyaC1rRFpnUQ?oc=5",
+          "date": "2026-12-30T11:14:25.000Z",
+          "topics": [
+            "외교·안보"
+          ],
+          "titleKo": "튀르키예, 러시아제 S-400 방공체계 처분…미국과의 관계 재편 가능성",
+          "tr": "claude"
+        },
+        {
+          "id": "reuters_ru-2",
           "title": "Trump says he speaks to Putin about prisoner swap as Russia pounds Ukraine",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUF4d3FwdkZNaElnNTNibEFDcXVXMG5Yc2hhd0tlZlZiU0dTN3NzNTRENHlLNzhDM0tzUWk4QkhRaVpNZWlzcUllRHpvUW03Q1lvZEd5MW9sd1FMMV9rcGR1REdCUjIweEJJTkpkNEpKdGFTbnZEd1NuQjRZUFZJMDNTRE1uaWYyN3FQRHhfbFBQQ2c0V1BHaE1YUGZ5V3JHQTEyaVVLYVRSYWpHVTNTcjAtTTg2NmY4?oc=5",
           "date": "2026-12-30T14:13:48.000Z",
@@ -1693,17 +1707,6 @@
             "외교·안보"
           ],
           "titleKo": "트럼프 \"푸틴과 포로 교환 논의\"… 러시아는 우크라이나 맹폭",
-          "tr": "claude"
-        },
-        {
-          "id": "reuters_ru-2",
-          "title": "How Turkey's disposal of its Russian S-400 defence systems can reshape ties with the US",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQTE9zS1lzeHgzUk9kNjNjRnAzT0VRNGFDRjlNSWZxcWFtaXBMbkhBTkwxSG9LODRocnF5T1BLWXRFaUxoYkU5LWtvNG1HajJBM1VGSUNGeUMxR2k3U0FOYkxUa2dndzJONFBiTEZDNVNIMmlIdmNpMlpKbkl4RXI0dTZHWEQzQURDRkozYVdwYWF3ZXNKaEJydmNHdFZsekIzX2QxTHFObEc0Nm0zYlVSZWNPVDN0b0NFYWcyV2Nfdms3Q0c3cXNlR2pWazNURHhhX1UyaC1rRFpnUQ?oc=5",
-          "date": "2026-12-30T11:14:25.000Z",
-          "topics": [
-            "외교·안보"
-          ],
-          "titleKo": "튀르키예, 러시아제 S-400 방공체계 처분…미국과의 관계 재편 가능성",
           "tr": "claude"
         },
         {
@@ -1768,7 +1771,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:59.490Z",
+      "fetchedAt": "2026-12-30T21:26:56.236Z",
       "status": "ok"
     },
     {
@@ -1832,7 +1835,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:59.668Z",
+      "fetchedAt": "2026-12-30T21:26:56.139Z",
       "status": "ok"
     },
     {
@@ -1858,7 +1861,7 @@
           "tr": "original"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:59.783Z",
+      "fetchedAt": "2026-12-30T21:26:56.220Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-30"
@@ -1888,7 +1891,7 @@
           "tr": "original"
         }
       ],
-      "fetchedAt": "2026-12-30T21:20:59.964Z",
+      "fetchedAt": "2026-12-30T21:26:56.690Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-30"
@@ -1917,7 +1920,7 @@
           ]
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:00.045Z",
+      "fetchedAt": "2026-12-30T21:26:56.600Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-30"
@@ -1949,7 +1952,7 @@
           "tr": "original"
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:00.242Z",
+      "fetchedAt": "2026-12-30T21:26:56.779Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-30"
@@ -1989,7 +1992,7 @@
           "tr": "original"
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:00.309Z",
+      "fetchedAt": "2026-12-30T21:26:56.846Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-30"
@@ -2006,7 +2009,7 @@
         "color": "#17447c"
       },
       "items": [],
-      "fetchedAt": "2026-12-30T21:21:00.454Z",
+      "fetchedAt": "2026-12-30T21:26:57.101Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-30"
@@ -2049,7 +2052,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:00.467Z",
+      "fetchedAt": "2026-12-30T21:26:57.003Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-30"
@@ -2067,9 +2070,8 @@
         "titleMust": "south korea|south korean|seoul|samsung|hyundai|sk hynix"
       },
       "items": [],
+      "fetchedAt": "2026-12-30T21:26:57.104Z",
       "status": "approved",
-      "error": "현재 기사를 가져오지 못했습니다.",
-      "fetchedAt": "2026-12-30T21:21:00.699Z",
       "koreaReview": {
         "date": "2026-12-30"
       }
@@ -2099,7 +2101,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:00.594Z",
+      "fetchedAt": "2026-12-30T21:26:57.110Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-30"
@@ -2117,7 +2119,7 @@
         "titleMust": "south korea|south korean|seoul|samsung|hyundai|sk hynix"
       },
       "items": [],
-      "fetchedAt": "2026-12-30T21:21:00.724Z",
+      "fetchedAt": "2026-12-30T21:26:57.230Z",
       "status": "approved",
       "koreaReview": {
         "date": "2026-12-30"
@@ -2224,11 +2226,12 @@
           "topics": [
             "경제·물가"
           ],
-          "titleKo": "미쓰비시는 기린맥주, 미쓰이는 삿포로맥주, 스미토모는 아사히맥주",
-          "tr": "google"
+          "titleKo": "「미쓰비시는 기린맥주, 미쓰이는 삿포로맥주, 스미토모는 아사히맥주」 35년 경제기자가 털어놓은 3대 재벌 뒷이야기",
+          "tr": "claude",
+          "titleKoAlt": "미쓰비시는 기린맥주, 미쓰이는 삿포로맥주, 스미토모는 아사히맥주"
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:00.975Z",
+      "fetchedAt": "2026-12-30T21:26:57.535Z",
       "status": "ok"
     },
     {
@@ -2340,7 +2343,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:01.126Z",
+      "fetchedAt": "2026-12-30T21:26:57.612Z",
       "status": "ok"
     },
     {
@@ -2448,7 +2451,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:01.251Z",
+      "fetchedAt": "2026-12-30T21:26:57.691Z",
       "status": "ok"
     },
     {
@@ -2549,11 +2552,12 @@
           "topics": [
             "정치·선거"
           ],
-          "titleKo": "MANJU LODHA, VIJAYTA RAHEJA, NAWAZ MODI SINGHANIA 및 NARGIS DUTT 재단이 2026년 뭄바이 GAURAV 시상식에서 수상했습니다.",
-          "tr": "google"
+          "titleKo": "2026 뭄바이 가우라브 상 시상식서 만주 로드하, 비제이타 라헤자, 나와즈 모디 싱하니아, 나르기스 더트 재단 수상",
+          "tr": "claude",
+          "titleKoAlt": "MANJU LODHA, VIJAYTA RAHEJA, NAWAZ MODI SINGHANIA 및 NARGIS DUTT 재단이 2026년 뭄바이 GAURAV 시상식에서 수상했습니다."
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:01.307Z",
+      "fetchedAt": "2026-12-30T21:26:57.740Z",
       "status": "ok"
     },
     {
@@ -2641,8 +2645,9 @@
           "topics": [
             "외교·안보"
           ],
-          "titleKo": "몰디브는 인도 고등 판무관과의 접촉에 대한 새로운 억제를 거부하고 외교 프로토콜에는 변화가 없다고 말합니다",
-          "tr": "google"
+          "titleKo": "몰디브 \"인도 고등판무관부 접촉 신규 제한 없어…외교 의전 변화 없음\" 부인",
+          "tr": "claude",
+          "titleKoAlt": "몰디브는 인도 고등 판무관과의 접촉에 대한 새로운 억제를 거부하고 외교 프로토콜에는 변화가 없다고 말합니다"
         },
         {
           "id": "republic-7",
@@ -2656,7 +2661,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:01.416Z",
+      "fetchedAt": "2026-12-30T21:26:57.931Z",
       "status": "ok"
     },
     {
@@ -2752,8 +2757,9 @@
             "예산·재정",
             "경제·물가"
           ],
-          "titleKo": "Par Panel은 예산 격차, 가격 투명성이 의료 관광의 장애물이라고 언급합니다.",
-          "tr": "google"
+          "titleKo": "의회 패널, 의료관광 걸림돌로 예산 격차·가격 불투명성 지적",
+          "tr": "claude",
+          "titleKoAlt": "Par Panel은 예산 격차, 가격 투명성이 의료 관광의 장애물이라고 언급합니다."
         },
         {
           "id": "et-7",
@@ -2769,7 +2775,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:01.650Z",
+      "fetchedAt": "2026-12-30T21:26:58.112Z",
       "status": "ok"
     },
     {
@@ -2818,6 +2824,17 @@
         },
         {
           "id": "hindu-3",
+          "title": "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbjR1c2pDN2gwRWs5bHJMXzktZnBJVlYyRU5BZWtMUUFhM3ZVWVVPX2hHYnJFdk9vY1RLd1BqaHVJZkZmcUFhSkVYU083alc1VGh4MXBmekUzNC1jblB6SWZYYl9uVkJxcTNVS0ZsNnRvUDN3MEVaM0RnV1pkWDA4M00takp4RWNLOVhhY1ZscnBjY2VoVDNxTzFjVVNBS3dtTUN2a21ZUWhGdWFsakJtZ25jdHdobkl0WWZtOV9FWVltNzhCVk9ldGwxSTBvY2FGMU1HSUVLWDdNNHhvYU1PajdPSWhlbDVKQnpYdE1PNzZpdFEtWGpz0gH-AUFVX3lxTE1GcEpnUzRjWFZ0OHhXRjQwd2g3bHRDdTFORTlaR2F5VWhMMVBVb0Nyd1puXzZDOU9kR1BGZ2ViSVZaWGc5MlRJZlFyLW9vMEpKbHNaQnRyTW1fWjYxU1ZrUnc3dENqdWJqM3FPbnVmdmg5ei1TMU5rRndEY2l0RkVPYnluSnBBUmFNZUQyZ1BVaHJ2b0dHQ3FtSmlnbDlPVFhJSURjTE1TcE14Y29kN0pVbEw0eE1yV3o1dFpVckY0OWxicnZjMkVZUURZQWFHQkN1c3BEOGEwdGdfb3BNNU1NQkJmaGVURjhGNGY5YTYtNVlobkFqNzN2cld1YjN3?oc=5",
+          "date": "2026-12-30T13:16:32.000Z",
+          "topics": [
+            "산업·시장"
+          ],
+          "titleKo": "인도 상무부 \"인도가 미국 상품 5000억 달러어치 구매 안 해도 무역협정 페널티 없어\"",
+          "tr": "claude"
+        },
+        {
+          "id": "hindu-4",
           "title": "Why has urban India declared a war on illegal hoardings? | Explained",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZDF1LUhZZ2U0LTJxM3pQODVSUWFiVWctckVZeVpyNXN1ZHg1Yi1TVG5RbmpfSDBaS0JDbThpS3hsaXotOUZuckVwdEk0ZzVZR0pkX1h4U0Y3VjZmZ05raV9uQkxEZG01cXRabkdnVy1ISGNIcDRKYXlLT2x2UlB3VXY0dEtNS3ljbWxCdXNkdlJVNkE4WE1EWlMwWTB2Z1JWem5vS2JOQkVVd3kwVDVTU0FoU3pLZnFNS25Vb2x6c0prZ9IByAFBVV95cUxOTHJ6NktTaU12WW5raHNUMURKUUFab1JDWGlJeWRnQnNvaFBrNnJmTW14aE1Gd0R0UnFZTGV5REdHb0VpUS16Q3ZBSFdLYWtuQlhuZ1c1cXRtN2x2M1R4NzZiVHBPUG9URld6ampVd0hUanNQWG9qMk9mSkl0S1E5Wm5mVlB6SDJYZjZUdGE5UE13R3BDaWpMNTdFaEN0WXp0U2tlMTFrZ3ZIa0pUMGg2a1BfaTZxaDBOd1FRb3ZxN2w5bWQyN3dwVQ?oc=5",
           "date": "2026-12-29T14:38:05.000Z",
@@ -2826,17 +2843,6 @@
             "외교·안보"
           ],
           "titleKo": "도시 인도가 불법 간판과 전쟁을 선포한 이유는? | 해설",
-          "tr": "claude"
-        },
-        {
-          "id": "hindu-4",
-          "title": "No penalty in trade deal with U.S. if India doesn’t purchase $500 billion worth of goods: Commerce Ministry",
-          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQbjR1c2pDN2gwRWs5bHJMXzktZnBJVlYyRU5BZWtMUUFhM3ZVWVVPX2hHYnJFdk9vY1RLd1BqaHVJZkZmcUFhSkVYU083alc1VGh4MXBmekUzNC1jblB6SWZYYl9uVkJxcTNVS0ZsNnRvUDN3MEVaM0RnV1pkWDA4M00takp4RWNLOVhhY1ZscnBjY2VoVDNxTzFjVVNBS3dtTUN2a21ZUWhGdWFsakJtZ25jdHdobkl0WWZtOV9FWVltNzhCVk9ldGwxSTBvY2FGMU1HSUVLWDdNNHhvYU1PajdPSWhlbDVKQnpYdE1PNzZpdFEtWGpz0gH-AUFVX3lxTE1GcEpnUzRjWFZ0OHhXRjQwd2g3bHRDdTFORTlaR2F5VWhMMVBVb0Nyd1puXzZDOU9kR1BGZ2ViSVZaWGc5MlRJZlFyLW9vMEpKbHNaQnRyTW1fWjYxU1ZrUnc3dENqdWJqM3FPbnVmdmg5ei1TMU5rRndEY2l0RkVPYnluSnBBUmFNZUQyZ1BVaHJ2b0dHQ3FtSmlnbDlPVFhJSURjTE1TcE14Y29kN0pVbEw0eE1yV3o1dFpVckY0OWxicnZjMkVZUURZQWFHQkN1c3BEOGEwdGdfb3BNNU1NQkJmaGVURjhGNGY5YTYtNVlobkFqNzN2cld1YjN3?oc=5",
-          "date": "2026-12-30T13:16:32.000Z",
-          "topics": [
-            "산업·시장"
-          ],
-          "titleKo": "인도 상무부 \"인도가 미국 상품 5000억 달러어치 구매 안 해도 무역협정 페널티 없어\"",
           "tr": "claude"
         },
         {
@@ -2872,11 +2878,12 @@
           "topics": [
             "정치·선거"
           ],
-          "titleKo": "추티아(Chutia) 커뮤니티 바지선 학생들이 아삼 의회 본부로 진입해 '경멸적인' 발언으로 의자를 파손했습니다.",
-          "tr": "google"
+          "titleKo": "추티아 공동체 학생들, '모욕적' 발언 항의해 아삼 국민회의 당사 난입…의자 파손",
+          "tr": "claude",
+          "titleKoAlt": "추티아(Chutia) 커뮤니티 바지선 학생들이 아삼 의회 본부로 진입해 '경멸적인' 발언으로 의자를 파손했습니다."
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:02.086Z",
+      "fetchedAt": "2026-12-30T21:26:58.239Z",
       "status": "ok"
     },
     {
@@ -2904,6 +2911,18 @@
         },
         {
           "id": "jagran-1",
+          "title": "दिल्ली में सरकारी भवनों पर सौर ऊर्जा परियोजना की रफ्तार धीमी, सरकार ने दिए तेजी लाने के निर्देश",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcTRKMXp6cFRhbENtaElFeG5RY2lYbnNZLUdxUl9zRFFVNjRyRHpmZWFHMXlwek4zVmZzV1kzWXRzdTlnWDRUZ3V3aFdPZkQ5clJaeFF3MFgyYmI3NVAzNjZheU5QRl9zSVlxSm9vT2hKTWV4M2wzVk1Uc2xDZ1E4NF9jM0gtOThoMlNoTFB4TXA0QWRUZ2RFaFZFbGx6ZU1RTGtuY24xelRyckhWUm5qZXVnMkZFQQ?oc=5",
+          "date": "2026-12-30T21:17:00.000Z",
+          "topics": [
+            "에너지·원유",
+            "정치·선거"
+          ],
+          "titleKo": "델리 정부청사 태양광 발전 사업 속도 더뎌, 정부 \"속도 높이라\" 지시",
+          "tr": "claude"
+        },
+        {
+          "id": "jagran-2",
           "title": "उपराष्ट्रपति राधाकृष्णन की चाय पार्टी में पहुंचे पीएम मोदी, खरगे और सोनिया गांधी; अखिलेश यादव, राहुल ने बनाई दूरी",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbHE2em8xODItTkZoTGhQSXlUQU1mY3RGWTFhcnR4dGoyZl9Da1UtTng2SVNRX001ZVFWRUhpai12YmlrQ1BjNUFNbElNZlliYXhfVkVCYjdsUUZiRDlvY3EwdGExMXFMdllweExNc213SDRKOVBCRXctQ3lpRXZUNldtMmNic1JzTGhCcWVTcklVX2JVWENfTFBMQ2lOTDdTN0N3Smp2RDMtTW5yVExZbW1GMEJmMVpvWEU0ajNSWUhRV2FyTUxz?oc=5",
           "date": "2026-12-30T20:40:00.000Z",
@@ -2914,7 +2933,7 @@
           "tr": "claude"
         },
         {
-          "id": "jagran-2",
+          "id": "jagran-3",
           "title": "डल झील अग्निकांड में उजड़े हाउसबोट मालिकों से मिलीं महबूबा मुफ्ती, सरकार से की मुफ्त लकड़ी और सस्ते कर्ज की मांग",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSVdfRUh6SlcxaG4xZXZlem0tYVRIdE4xWkRVT1B2YlFITXZvSXEtd01KaUVJUF9vdEZ0MDlLVlU2SGQ1Q053RHJuRDJNSzVrUmVaT1pPWklVNmhnTEFhTXRXMDBWNWp2eG9kR3E3VVp2c1FzaWVQc2ZzY3lLeTFvMHRueU5RR0ZyMUFfTkNIRV9BTV9rZWRJTUR0MG1JN1BhR1FUNHA4OUNoTnFNT0Y5Z1NxNnpVcDA?oc=5",
           "date": "2026-12-30T16:34:00.000Z",
@@ -2925,7 +2944,7 @@
           "tr": "claude"
         },
         {
-          "id": "jagran-3",
+          "id": "jagran-4",
           "title": "6 क्विंटल ब्लेड से PM मोदी; रतन टाटा और विवेकानंद की मूर्तियां बनेंगी, जमशेदपुर के 70 सैलून की अनूठी पहल",
           "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON3hJSmF6RXE1aDVwN00wRWw4N3h4SUFKSGpuVHoxRHAtakhsbGNyRTR5UXVtR1dlU1NWZGZmVi1IUTFUNi1MNW9hY25KRS1pT3lOaFRObjE4TzQzWlIyY2NPU21GVVVvSUtIOU12amM1R1pGNnhKTV90TTlVcS1VWjFfUndIVzFueHVUNUlHU1h1ZldxZzBwUl95RklsWU13eUhRdnhpR2l4VlZBdEluTmtOYVNwajBPMlE?oc=5",
           "date": "2026-12-30T12:07:00.000Z",
@@ -2936,7 +2955,7 @@
           "tr": "claude"
         },
         {
-          "id": "jagran-4",
+          "id": "jagran-5",
           "title": "विधानसभा चुनाव को लेकर भारत-नेपाल सीमा पर होगी कड़ी सुरक्षा, तस्करों-अपराधियों पर कसेगा शिकंजा",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbmh3cDFDcVhCWkJnZ1FtWUEydVVfajFuRGk4RVRqeUp4S0dxTVBZVm42NTl0bFVWZFlBN3ZKSGRWUFB2SW5CRTdXMWlGTGdYbDlRX2JGWjdsaTVLZkFOejAtTms5enVCN3JTZkdXcnJQSmZ5eWJMMlRNcU42YjR6QTBYQXdoLXJSVjFCQXZqZFp1RzFod25neXJENkgyMXJxOVp5TnExOTBXWkZWQTZuOTFFZ1dmY2Vhb1p4bDRaSQ?oc=5",
           "date": "2026-12-30T13:14:00.000Z",
@@ -2951,7 +2970,7 @@
           "tr": "claude"
         },
         {
-          "id": "jagran-5",
+          "id": "jagran-6",
           "title": "'आरक्षण मुक्त भारत' बयान के विरोध में भोपाल में प्रदर्शन, BJP कार्यालय घेरने निकले कांग्रेसियों पर चलाई वाटर कैनन",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWVhDQ05kR014ajN5RVltTUFwUVRYYkh3WE9hYWx5VmRuOHpNZUtkU0JjbXYwdVNIbUNzaEplRGQ3SWNkeGtIakxRZmc1LUlWa2lBWFZVXzg1bUZWVm1sWmVTZE1YMTh5WmJKZGdOTlBIRXZfbDA2SVM5akRXdW1WWmIyc3QyNzZGcXZmb1Y2cjBPUDhtdTdkMnlaSW94SDdwTTBpV3ltZkFNLXRhNGRQNlJwOVVzS3E0QlkxSE5n?oc=5",
           "date": "2026-12-30T14:42:00.000Z",
@@ -2962,7 +2981,7 @@
           "tr": "claude"
         },
         {
-          "id": "jagran-6",
+          "id": "jagran-7",
           "title": "सारण में JDU-BJP विधायकों के घर आधी रात पहुंची थी पुलिस, गिरफ्तारी पर उठे सवाल; विधानसभा ने 7 दिन में मांगा जवाब",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcGdYVUJqZ295a0pyWGxvWnpCWnNuUkI0NlJmcUxYWDJJN3djalR5VzU3RnZUSXpVMGJjRkY5ZUZXRUxxZEJQX1ZXRVo4Qy1tME01LVp5UEp1MW53a3VuaUg4OUR2VzBRekpKWTFVSWVEZzYyUjdEd3BCY2dqcmhXdFZZYU5OX0dza3M3UHZ5RHF0T3hadWYybmQxTkhwbERqejRJWkpwbjVSUU0?oc=5",
           "date": "2026-12-30T11:28:00.000Z",
@@ -2972,20 +2991,9 @@
           ],
           "titleKo": "사란 JDU·BJP 의원 자택에 한밤중 경찰 방문, 체포 논란… 주의회 7일 내 답변 요구",
           "tr": "claude"
-        },
-        {
-          "id": "jagran-7",
-          "title": "कहीं आपका ई-चालान मैसेज फर्जी तो नहीं? सरकार ने जारी किया अलर्ट, बताया कैसे करें असली की पहचान",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSFJxYUFRR3BLcmFzMGgtODhTRWY2M19QWFNwdW5TYjh6dHNpTHJNUEF4XzBmcEZZQ2RLVlhiNWdDY1BfTWt5bVNkbjRJT2VtQjBubHBqR19sektEd3d6TXNOcGh1aGZTR2RVSzRNYjZWeTkxc2tZQ0xHUGJyT0JQWDJ1bDNDamlPQmNaWmdxYnkxck11eVEwdjhOWHpKTHZfNTRpMk5HUU1GY1VzcTlyanNpMUFtLWVHUGdGSkt5bFZiam1Y?oc=5",
-          "date": "2026-12-30T18:00:00.000Z",
-          "topics": [
-            "정치·선거"
-          ],
-          "titleKo": "혹시 e-challan 문자 가짜일까? 정부, 경고 발령…진짜 문자 구별법 안내",
-          "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:01.939Z",
+      "fetchedAt": "2026-12-30T21:26:58.408Z",
       "status": "ok"
     },
     {
@@ -3093,7 +3101,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:02.010Z",
+      "fetchedAt": "2026-12-30T21:26:58.456Z",
       "status": "ok"
     },
     {
@@ -3210,7 +3218,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:01.976Z",
+      "fetchedAt": "2026-12-30T21:26:58.437Z",
       "status": "ok"
     },
     {
@@ -3233,20 +3241,20 @@
           "topics": [
             "외교·안보"
           ],
-          "tr": "claude",
-          "titleKo": "테슬라, 유럽 반등으로 인도 부진 탈출 전망…중국·미국은 감소세"
+          "titleKo": "테슬라, 유럽 반등으로 인도 부진 탈출 전망…중국·미국은 감소세",
+          "tr": "claude"
         },
         {
           "id": "reuters_cn-1",
-          "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z3ZyVnJxamt5TlRablhnbW5EZGU5SXNfWjg1OHJwTTF5eHNyVVdrY1VOa3JPNzZxUEVMTVhadzVvbnpDVWQwZlpnQWoxY2dLTkJVN1p1c3g5dDJ0bU5PRkM4TV9OQ3V4TDJxbG9KR0htVDNnejFzZ01iRzNRTVZFa2RvOHVaMjYtLTNSZjg5VHBzdEhuUnpGaWJMeE1uY3Jja250eC11cGNYLW04bFlXM0JaQQ?oc=5",
-          "date": "2026-12-30T08:38:28.000Z",
+          "title": "Ford names new China president to accelerate transformation",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOblZXT3o2MmtmZWQ0UExLWGFlYWxIVjVhcHl4eUlqV3p5Zlp2Y0ItazVHa01TcHU1T3hCRmpLYjloaGpFeUxIbWN1VGM2bG9uVHYyWGhFNk50b2p0RnNxOHdYdGNQS21ZQUtoM1ZuemZfNkZVM1BxdldLeGRUNDlPbFo0SUNRelhTdW5YM3BIU3lZdlVoQzI1bG1xd2x4RDVwYmthSDhMNDdZNHpSMER2eV8wN3BnajZ3YlpUSG9TUQ?oc=5",
+          "date": "2026-12-30T11:10:59.000Z",
           "topics": [
-            "AI·반도체",
-            "산업·시장"
+            "정치·선거",
+            "외교·안보"
           ],
-          "tr": "claude",
-          "titleKo": "중국 은행들, AI 기반 사이버 공격 이후 결제 통제 강화 — 소식통"
+          "titleKo": "포드, 변화 가속화 위해 중국 법인장 신임 선임",
+          "tr": "claude"
         },
         {
           "id": "reuters_cn-2",
@@ -3258,45 +3266,57 @@
             "외교·안보",
             "산업·시장"
           ],
-          "tr": "claude",
-          "titleKo": "중국, 미국 반도체 법안 관련 대만이 자국 이익 저버렸다고 비난"
+          "titleKo": "중국, 미국 반도체 법안 관련 대만이 자국 이익 저버렸다고 비난",
+          "tr": "claude"
         },
         {
           "id": "reuters_cn-3",
+          "title": "Chinese banks tighten payment controls after AI-powered cyberattacks, sources say",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOR0NmMFBDM1RTOXhBVzdDWF9tMXg4cUpyNEF5Z3ZyVnJxamt5TlRablhnbW5EZGU5SXNfWjg1OHJwTTF5eHNyVVdrY1VOa3JPNzZxUEVMTVhadzVvbnpDVWQwZlpnQWoxY2dLTkJVN1p1c3g5dDJ0bU5PRkM4TV9OQ3V4TDJxbG9KR0htVDNnejFzZ01iRzNRTVZFa2RvOHVaMjYtLTNSZjg5VHBzdEhuUnpGaWJMeE1uY3Jja250eC11cGNYLW04bFlXM0JaQQ?oc=5",
+          "date": "2026-12-30T08:38:28.000Z",
+          "topics": [
+            "AI·반도체",
+            "산업·시장"
+          ],
+          "titleKo": "중국 은행들, AI 기반 사이버 공격 이후 결제 통제 강화 — 소식통",
+          "tr": "claude"
+        },
+        {
+          "id": "reuters_cn-4",
+          "title": "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5",
+          "date": "2026-12-30T17:00:47.000Z",
+          "topics": [
+            "정치·선거",
+            "외교·안보"
+          ],
+          "titleKo": "트럼프 \"자유 쿠바\" 선언 속 중국, 미국 공격 규탄 대열 합류",
+          "tr": "claude"
+        },
+        {
+          "id": "reuters_cn-5",
           "title": "China holds naval, air patrols around disputed Scarborough Shoal",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMHVULXVob2RxczYwV25XLXJfQVFOek1QLWU1b3YxenJ0MENJbV9IeDRlVnMxQmx6MWNMNFNiSlVVQU5UY2Q0RXdqZmR0LXJXYjd2SW5zNmgwenRyd0NUVnB1SmFxajBpWXpkSTBYN1BuY00wVWlQSlFJWExPYmlXZ2FnaTFKdDdIUTJYMXFvZkRCcWwxbG9lcTRaRmthTVhHRXVnUThEdDVITjR1SUFTUg?oc=5",
           "date": "2026-12-30T02:23:10.000Z",
           "topics": [
             "외교·안보"
           ],
-          "tr": "claude",
-          "titleKo": "중국, 분쟁 중인 스카버러 암초 주변서 해군·공군 순찰 실시"
+          "titleKo": "중국, 분쟁 중인 스카버러 암초 주변서 해군·공군 순찰 실시",
+          "tr": "claude"
         },
         {
-          "id": "reuters_cn-4",
-          "title": "China's diesel exports to surge in January, gasoline to dip, sources say",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdE03QU5oa00wNzZtWFpGTkFrZnVjWXB0dV9Ca2s4TS1UMFB5Z0RSbGNLZHE1Z1pxX0owNC01ZkVNeTlNZ1BPRUNtOXVWSmFDejByVko1TzdpTzFfME55QXFHX0FEbmZDN1JUdFNCc0h2SHVTOE1SZFh5SEhMSEtJMGRDR0RXcWtHZFdCcHFoUmttbUxtRUxOOUcwY2pyWmVvVGZKWjJ5VkpLMkhEZmtYUm1n?oc=5",
-          "date": "2026-12-30T11:51:24.000Z",
-          "topics": [
-            "외교·안보",
-            "산업·시장"
-          ],
-          "titleKo": "소식통에 따르면 중국의 1월 디젤 수출은 급증하고 휘발유는 감소할 것으로 보인다.",
-          "tr": "google"
-        },
-        {
-          "id": "reuters_cn-5",
+          "id": "reuters_cn-6",
           "title": "China urges Mongolia to heed its views on Dalai Lama",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQb1lGOWRNeDNkbldaOHpqV25OQzRjR2hnQlFLenlpcDVpT3N1SFhlT0FCampJSVBPcURRYzJxOTZnUmF3SEdWRlMwUUoza01LeVlvYXFzRXlqS09NcWRLWGNzTTJNXzcwV1MzalBUSW5VanhEcnJfelNTanR5Z2pTbWVtTm5Gb1FvbTdicE5mY2d3OVkwVzBicWVn?oc=5",
           "date": "2026-12-29T08:55:27.000Z",
           "topics": [
             "외교·안보"
           ],
-          "tr": "claude",
-          "titleKo": "중국, 몽골에 달라이 라마 문제에 대한 중국 입장 존중 촉구"
+          "titleKo": "중국, 몽골에 달라이 라마 문제에 대한 중국 입장 존중 촉구",
+          "tr": "claude"
         },
         {
-          "id": "reuters_cn-6",
+          "id": "reuters_cn-7",
           "title": "EXCLUSIVE: China scoops up US soybeans, nears 25-million-ton purchase target",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQR19lUGFMZXFhdHN6QUZsOVktUnBDNmx3Z0JsakRCNFlTenZHY01XWGJjMG1Hbms1QlQxWkxDU0p1ZzJnQU9kWm43SnZJdU5WYS1jX080R1psb0d1M2hhU1RuUXVOaGtsT2FmZUJXTm5LNDE3Z1NHSEJlQTYxaW1GSXJUYjIwLUdYVlVnaWo2UVNkRV9KVWpickN3MENYQ1gyTkJiR3BHM1dhRHVwa2duamlEbU1sSU9CZ1lIRVlaNWFpdw?oc=5",
           "date": "2026-12-29T08:28:50.000Z",
@@ -3305,24 +3325,10 @@
           ],
           "titleKo": "독점: 중국, 미국산 대두 구매 목표 2,500만톤에 육박",
           "tr": "google"
-        },
-        {
-          "id": "reuters_cn-7",
-          "title": "China condemns US strike on Cuba but hails steady ties with Washington",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObU5QQ1M5R3paWVBZc01NZFJiX21DUjAtQzhVRGlKX3lhc25CUzNmWTBZdzJVZHFqelM1M18zM1dXV0JSQ3FqRmhoRG5qZk5xakpDbWR3V3V4MnZHWXRkTEF6MzJOV0pFSjZEUE9QcnEzS2h4U3E0b0dSZHZZTjY1SFZtelNKc3Jza0RJWTZPcksxN18ySWFZ?oc=5",
-          "date": "2026-12-29T20:31:34.000Z",
-          "topics": [
-            "전쟁·휴전",
-            "외교·안보"
-          ],
-          "tr": "claude",
-          "titleKo": "중국, 미국의 쿠바 공격 비판하면서도 미국과의 안정적 관계 강조"
         }
       ],
-      "fetchedAt": "2026-12-30T15:13:43.277Z",
-      "status": "stale",
-      "lastAttemptAt": "2026-12-30T21:21:02.381Z",
-      "error": "이번 수집에 실패해 마지막 성공본을 표시합니다."
+      "fetchedAt": "2026-12-30T21:26:58.625Z",
+      "status": "ok"
     },
     {
       "source": {
@@ -3371,7 +3377,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:02.461Z",
+      "fetchedAt": "2026-12-30T21:26:58.846Z",
       "status": "ok"
     },
     {
@@ -3485,7 +3491,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:02.527Z",
+      "fetchedAt": "2026-12-30T21:26:59.025Z",
       "status": "ok"
     },
     {
@@ -3539,19 +3545,6 @@
         },
         {
           "id": "presstv-3",
-          "title": "Hezbollah lays senior commander Mohammad Ali Sharaf to rest",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmh4dHpaRWNJY3dtTkFYV1lPYlViVnBMeGlUQkZNWGFvVlJvZVBFTG9zWDFtTDNvYWFNMWM5SlFYVTJ3U3ZMN29nYTBvM2RzblV1bzIwTVBtQ3VyaTRUTmhpaVh0RldnTGl2cS1ueGFENnFscEtpZ09wZGpaUGVQaFotYzZkX1pPdldlY0oxQjkyVWVmWmlnYkh1OHNYTzBVMmpET05JTEN4QVhMczNMRk9xU25nQ1k?oc=5",
-          "date": "2026-12-28T01:47:06.000Z",
-          "topics": [
-            "금리·물가",
-            "전쟁·휴전",
-            "외교·안보"
-          ],
-          "titleKo": "헤즈볼라, 고위 지휘관 모함마드 알리 샤라프 안장",
-          "tr": "claude"
-        },
-        {
-          "id": "presstv-4",
           "title": "Protests erupt around world against US military attack on Cuba",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZjdleDY4MjI5REpnRFNMM3VvczFtSmJPRWpIX2M2YUdpV1JOYmpEcU84V0dyMnFtRlh5a0s5ZmcyYXo0X2dvVml0U0JNQkZxSVVDVngwd0g2dHlUSWNOdlo4U0NHMVluZUpVWnJ5bnI0QnJLeWEteXNYT3hHN2FlLWNha1NuemdNTUdianczaU5heVdxRFQ3MXJhWG12TmJCY2M0SGd0cjF4VGE2S0NxZ2FtTQ?oc=5",
           "date": "2026-12-29T02:18:37.000Z",
@@ -3561,6 +3554,19 @@
             "사회·생활"
           ],
           "titleKo": "미국의 쿠바 군사공격에 전 세계서 항의 시위 확산",
+          "tr": "claude"
+        },
+        {
+          "id": "presstv-4",
+          "title": "Hezbollah lays senior commander Mohammad Ali Sharaf to rest",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVmh4dHpaRWNJY3dtTkFYV1lPYlViVnBMeGlUQkZNWGFvVlJvZVBFTG9zWDFtTDNvYWFNMWM5SlFYVTJ3U3ZMN29nYTBvM2RzblV1bzIwTVBtQ3VyaTRUTmhpaVh0RldnTGl2cS1ueGFENnFscEtpZ09wZGpaUGVQaFotYzZkX1pPdldlY0oxQjkyVWVmWmlnYkh1OHNYTzBVMmpET05JTEN4QVhMczNMRk9xU25nQ1k?oc=5",
+          "date": "2026-12-28T01:47:06.000Z",
+          "topics": [
+            "금리·물가",
+            "전쟁·휴전",
+            "외교·안보"
+          ],
+          "titleKo": "헤즈볼라, 고위 지휘관 모함마드 알리 샤라프 안장",
           "tr": "claude"
         },
         {
@@ -3598,7 +3604,7 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:02.380Z",
+      "fetchedAt": "2026-12-30T21:26:58.689Z",
       "status": "ok"
     },
     {
@@ -3667,8 +3673,9 @@
             "외교·안보"
           ],
           "opinion": true,
-          "titleKo": "분석 • Eisenkot는 친숙한 군사 전술과 친숙한 위험으로 돌아갑니다.",
-          "tr": "google"
+          "titleKo": "[분석] 아이젠코트, 익숙한 군사 전술과 익숙한 위험 되풀이",
+          "tr": "claude",
+          "titleKoAlt": "분석 • Eisenkot는 친숙한 군사 전술과 친숙한 위험으로 돌아갑니다."
         },
         {
           "id": "haaretz-5",
@@ -3710,7 +3717,7 @@
           "titleKoAlt": "헤즈볼라와 IDF는 밤새 베이루트 폭발이 이스라엘의 공격으로 인한 것이 아니라고 밝혔습니다."
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:02.793Z",
+      "fetchedAt": "2026-12-30T21:26:59.072Z",
       "status": "ok"
     },
     {
@@ -3822,24 +3829,24 @@
           "tr": "claude"
         }
       ],
-      "fetchedAt": "2026-12-30T21:21:02.854Z",
+      "fetchedAt": "2026-12-30T21:26:59.188Z",
       "status": "ok"
     }
   ],
   "collector": {
-    "successful": 39,
+    "successful": 42,
     "total": 43,
     "translated": 264,
-    "byClaude": 237,
+    "byClaude": 256,
     "claude": {
       "run": {
-        "titles": 59,
-        "usd": 0.0022584000000000003,
-        "rejected": 1,
+        "titles": 28,
+        "usd": 0.0011588,
+        "rejected": 2,
         "stopped": null
       },
       "month": "2026-12",
-      "monthUsd": 0.2604,
+      "monthUsd": 0.2629,
       "limitUsd": 2
     },
     "korea": {
