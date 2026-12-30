@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-30T21:27:10.467Z",
+ "generatedAt": "2026-12-30T21:27:54.239Z",
  "quotes": [
   {
    "code": "KS11",
@@ -42,6 +42,17 @@
   }
  ],
  "econ": [
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "日本株ADR30日、高安まちまち ホンダやトヨタが上昇、金融安い",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03cmI0TGM4NjJMOGp3TExZSHhkR3dOOUVzVnUzYWlTV2NEMG1BUkE1dnlQdjVlZk1kYnc4ZmlCa2NycEFBWmFSbFBiWnNmOVZpNEF3enVRNFpDLW1oYlJVX0FVT1Y3eU50cjF5LQ?oc=5",
+   "date": "2026-12-30T21:24:31.000Z",
+   "titleKo": "일본 주식 ADR 30일 등락 엇갈려… 혼다·도요타 상승, 금융주 하락",
+   "tr": "claude"
+  },
   {
    "source": "bloomberg",
    "outlet": "Bloomberg",
@@ -182,17 +193,6 @@
    "tr": "claude"
   },
   {
-   "source": "economist",
-   "outlet": "The Economist",
-   "country": "영국",
-   "lang": "en",
-   "title": "United Kingdom (UK) | Latest news and analysis from The Economist",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeEY2QVRUbEVXWTFSX2VJU1NzQUVYUl9zOUFtdzFNNHU3UGdfVFRtWGQwZG9Ia1NvMVo5ZzV5aVZfdnVueVVobTQzRF80VWVRR0dLbVNqOFY1YWs5aU5uYlp0X0FUcnExVHRkMEZjWEdGSzdLRmxYWFhoNnowZ19xU2JBR0Q3YjdHTURn?oc=5",
-   "date": "2026-12-30T19:48:07.000Z",
-   "titleKo": "영국 | 이코노미스트의 최신 뉴스와 분석",
-   "tr": "claude"
-  },
-  {
    "source": "cnbc",
    "outlet": "CNBC",
    "country": "미국",
@@ -318,7 +318,7 @@
    "lang": "en",
    "title": "World in Brief: Trump touts “extremely good talks” with Cuba; the dollar caps its best year since 2024",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1QxQlg4VVVMSk1MaHNORGtoOE1yYmFMb1RsR1k2YjRjbGV2QTdOUklnakhkRF9ONXNXdW1hbGlqVEJ3aDVSMHlWNm1fUnRpVHhvTDYydkFsN21qNXlhRkp3N01ITnExQ2NpZXdKOVEweW1kMVRSN2QyZEV4ajFpTVpZbzUzWm9RekpPLUVOWm5vN3BXM1NB?oc=5",
-   "date": "2026-12-30T17:26:15.000Z",
+   "date": "2026-12-30T17:29:12.000Z",
    "titleKo": "세계 요약: 트럼프, 쿠바와 \"극히 좋은 협상\" 자평…달러, 2024년 이후 최고 연간 성적 마감",
    "tr": "claude"
   },
@@ -580,17 +580,6 @@
    "tr": "claude"
   },
   {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "ドイツ株30日 続伸、年間では8%超上昇",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xVFlwMngyS3M3OXpERzhUMVVlMmUzdnNNd1d0OTFPQUhDVmsxUnJocEZlOTFleER5RzlrbF9FWjl1alJha3l1SzROV1VheEZKbVNwRWV3VFZEOE5jbDNYRWtYc2tUWkc3UlRaeg?oc=5",
-   "date": "2026-12-30T14:35:59.000Z",
-   "titleKo": "독일 증시 30일 3거래일 연속 상승…연간 상승률 8% 넘어",
-   "tr": "claude"
-  },
-  {
    "source": "wsj",
    "outlet": "WSJ",
    "country": "미국",
@@ -719,6 +708,17 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTk5XRUlzYmZhSWwtNGlCOGY3NGNaaldiNXFxOEhLR0VFb0EydHdiRGxyWGVlSXJYNW11aXVUNzdycjlsNEtVLUE0LXpiMmV2RWFnUXNOdElmaUdyVW8wUVZWb2J1Q0RkbGx6XzVtbjVFUGhhS2tSbjI4S3V0bkFuOFZkSENnR2dENnJ0VDFNdFFkQ1dJVmNWd1ZiOGprRHk2MmFFaWlsamVvdw?oc=5",
    "date": "2026-12-30T12:38:00.000Z",
    "titleKo": "스페인 물가상승률, 연료 가격 하락에 9개월 만의 최저",
+   "tr": "claude"
+  },
+  {
+   "source": "ft",
+   "outlet": "Financial Times",
+   "country": "영국",
+   "lang": "en",
+   "title": "Japan’s SMFG to take control of India’s Yes Bank in $5.7bn deal",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPU0gta2puZkt2d1c2b1pkanNNbHdDQUtyODdDLTVRTkZiUl9DcGNnbFBKWW91TUNEU2d2TkxBVmgzZ0pDZmV1b3dZY0pOWWs1aHZTVXBkTl9pR2NrWFRLLTREci1CM3IzU01NQlZ5UGZ1WTJTS1NySVJLWjdOVWMzM2FJUGs?oc=5",
+   "date": "2026-12-30T12:21:46.000Z",
+   "titleKo": "일본 SMFG, 56억 달러 규모 거래로 인도 예스은행 경영권 인수",
    "tr": "claude"
   },
   {
@@ -1184,17 +1184,6 @@
    "tr": "claude"
   },
   {
-   "source": "ft",
-   "outlet": "Financial Times",
-   "country": "영국",
-   "lang": "en",
-   "title": "Revisiting our estimates for the Fed’s neutral rate",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9TelR4eTExMjZaRE5QejlLUlRxRzFpcVpTLTBpY2UwcjV5ckJHLWZYVG5fdXJFT0pTay1rSVo4anBEaFczdW44cFlTYnRZZWc0V2dxa3JUcTl1Z3hFWWF5TXhVVVROdlNyT01WRFNrQm4?oc=5",
-   "date": "2026-12-30T04:33:50.000Z",
-   "titleKo": "연준의 중립금리 추정치 재검토",
-   "tr": "claude"
-  },
-  {
    "source": "economist",
    "outlet": "The Economist",
    "country": "영국",
@@ -1324,6 +1313,17 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOY0M4UWctay1JSVFUWkVVMTgwNEdLampoTVJaQ2dtSEwxd3FMNFo1LTJiX0JtMjhnTTFxMjhlU0FidmNZQU5acjFKb3lYVmRDZ21vanRNbHp3TzF4ODVTLUJZZGh0ekp3UnI4MVp6bEQ4TklZRWd3c1p4M3pOQjQ4bFFzc3k3aF9TTnVDdG1SdW81M3RvdXNSc0JUNDVyV3Z3YXRQVzlUeE93dnI4d1hB?oc=5",
    "date": "2026-12-29T04:39:00.000Z",
    "titleKo": "미국, 중국 반도체 기업 CXMT를 군사 블랙리스트에서 제외",
+   "tr": "claude"
+  },
+  {
+   "source": "economist",
+   "outlet": "The Economist",
+   "country": "영국",
+   "lang": "en",
+   "title": "The ECB v France",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeTNlN1FuU21uUEQtMER2TlJ0MnlLM2VhX2stYkhkMkxhcEpTNncwUUpNVFk5cmdNOXBtUVpKbGtnTXhKOGRzZkx6LTRkVTA1T3VrZEJzTDhKQ3NiTy16ZHBSeUdSa2hONFEwZFNkRlVGc29kX0IycFBSUzVTMUIta1Q3eDR4ckdzdGYzWFFsX2N3MWxBNkFR?oc=5",
+   "date": "2026-12-29T00:00:00.000Z",
+   "titleKo": "ECB 대 프랑스",
    "tr": "claude"
   }
  ],
