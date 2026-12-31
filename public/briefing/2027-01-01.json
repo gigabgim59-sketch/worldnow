@@ -1,0 +1,1335 @@
+{
+ "date": "2027-01-01",
+ "title": "1월 1일(금) 아침 이슈 브리핑",
+ "window": "12월 29일~1월 1일",
+ "articles": 748,
+ "author": "Claude",
+ "headline": [
+  "트럼프가 이란 재공습을 검토하자 유가·국채금리가 뛰고 이란은 '전쟁 준비'를 외쳤다.",
+  "미국이 중국차를 2042년까지 막고 정제구리에 관세를 매기자 구리값이 폭등했다.",
+  "러·우가 새해 휴전 속 포로를 맞바꾸는 사이 각국 정상은 신년사로 한 해를 열었다."
+ ],
+ "headlineDetail": [
+  {
+   "status": "new",
+   "keys": [
+    "이란 재공습",
+    "유가",
+    "국채금리"
+   ],
+   "desc": "트럼프 대통령이 이란 대규모 추가 공습을 검토한다는 보도에 유가와 미 국채금리가 올랐고, 이란은 '전쟁 준비'를 밝혔으며 이스라엘은 확전에 대비했다.",
+   "items": [
+    {
+     "c": "us",
+     "t": "이란 재공습 검토에 유가 4%↑·국채금리 상승"
+    },
+    {
+     "c": "me",
+     "t": "이란 '재공습 경고'·이스라엘 경계 태세"
+    },
+    {
+     "c": "uk",
+     "t": "텔레그래프 '이란 월 수백 대 자폭 드론 생산'"
+    }
+   ]
+  },
+  {
+   "status": "new",
+   "keys": [
+    "중국차 금지",
+    "구리 관세",
+    "2042년"
+   ],
+   "desc": "트럼프 대통령이 중국산 자동차를 최소 2042년까지 막는 법안에 서명하고 정제구리에 새 관세를 매기자 구리 선물이 급등했고, 한국·일본 언론도 이를 크게 다뤘다.",
+   "items": [
+    {
+     "c": "us",
+     "t": "중국차 15년 금지법 서명, 구리값 급등"
+    },
+    {
+     "c": "cn",
+     "t": "로이터·BBC 보도 (신화사 언급 없음)"
+    },
+    {
+     "c": "jp",
+     "t": "닛케이 '미 구리 선물 한때 19% 급등'"
+    }
+   ]
+  },
+  {
+   "status": "cont",
+   "change": "포로 700명 교환, 휴전 위반 상호 비난",
+   "keys": [
+    "새해 휴전",
+    "포로 교환",
+    "신년사"
+   ],
+   "desc": "러시아와 우크라이나가 새해 휴전 중 포로 700명을 교환하면서도 휴전 위반을 서로 비난했고, 시진핑·푸틴·마크롱·메르츠가 신년사를 냈다.",
+   "items": [
+    {
+     "c": "ru",
+     "t": "포로 700명 교환·휴전 위반 공방, 푸틴 '함께 승리'"
+    },
+    {
+     "c": "cn",
+     "t": "시진핑 '성장률 4.6% 안팎, 목표 달성'"
+    },
+    {
+     "c": "fr",
+     "t": "마크롱 마지막 신년사 '모든 걸 이루진 못해'"
+    },
+    {
+     "c": "de",
+     "t": "메르츠 '낙관·연정 신뢰' 호소"
+    }
+   ]
+  }
+ ],
+ "know": [
+  {
+   "c": "us",
+   "t": "미 정부, AI가 결함 찾은 구형 암호 조기 퇴출 촉구",
+   "why": "AI가 기존 암호의 약점을 찾아내면서 정부·기업 보안 체계 교체 압박이 커졌다.",
+   "source": "wsj"
+  },
+  {
+   "c": "cn",
+   "t": "중국, 캐나다 농수산물 관세 유예 2028년까지 연장",
+   "why": "미·중 갈등 속 중국이 캐나다와 교역 완화 기조를 2년 더 이어가기로 했다.",
+   "source": "reuters_cn"
+  },
+  {
+   "c": "in",
+   "t": "인도 AI 투자 2026년 급증…소수 기업에 자금 집중",
+   "why": "AI 자금이 몇몇 기업에 쏠리며 인도 스타트업 생태계의 판도가 바뀌고 있다.",
+   "source": "et"
+  }
+ ],
+ "countries": [
+  {
+   "id": "us",
+   "issues": [
+    {
+     "title": "트럼프, 이란 대규모 추가 공습 검토…이란 '전쟁 준비 완료'",
+     "status": "new",
+     "keys": [
+      "이란 재공습",
+      "마러라고",
+      "유가",
+      "국채금리"
+     ],
+     "what": "NYT는 트럼프 대통령이 이란에 대한 대규모 추가 공습을 검토하고 있다고 보도했고, 폭스는 트럼프가 마러라고에서 국가안보회의를 소집했다고 전했다. 이란 외무장관은 '전쟁 준비가 돼 있다'고 했으며, 유가가 4% 넘게 오르고 미 국채금리도 뛰었다.",
+     "stances": [
+      {
+       "source": "nyt",
+       "text": "NYT는 공습 검토를 단독 형식으로 먼저 전하고, 유가 급등이 '이란 전쟁의 경제적 부담'을 다시 일깨운다고 짚었다."
+      },
+      {
+       "source": "wsj",
+       "text": "WSJ는 유가 4% 상승과 국채금리 급등, 연말 증시 하락 등 시장 반응을 잇따라 제목에 올렸다."
+      },
+      {
+       "source": "fox",
+       "text": "폭스는 마러라고 안보회의와 이란의 '전쟁 준비' 선언을 전하고, 칼럼으로 '재공습 땐 호르무즈 확보가 먼저'라는 주장을 실었다."
+      }
+     ],
+     "links": [
+      {
+       "source": "nyt",
+       "title": "트럼프, 이란에 대한 대규모 추가 공습 검토",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5manBFTmdFQXo4V1h0Q3IzZF9rVmZ6TUVIZTl3MDgyV0lsWnFWS0dHRC1RVHBxT196MjVRXzc2NGR3N0pISFFKSGhfRzJoWHJKaWpfV3F5blV2X0tBTndMQ2xKa0tQS3d1THRDWnUyTVFsbmptMVNSeEt3?oc=5"
+      },
+      {
+       "source": "nyt",
+       "title": "이란 외무장관 \"전쟁 준비 돼 있다\"…미국 공습 검토 속 긴장 고조",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdHVTTFUyY3FmV2VqNDlmME9JeXNhUnFHYm4wZXpMNWxmM19sbjM2R0VIdnpUZVo5Q1JXaHVMSzRFVHl6MnBSd19qZkxBZHQzOFBqdUV4QWJNcUJmVVhwQXZGeXpobG5WRkVGV1VtcUFtemxtWVcycUtpT1JiVzVpdmVyVG8wUlgtMW92TVRTSkhoLWlDMVE?oc=5"
+      },
+      {
+       "source": "wsj",
+       "title": "트럼프, 이란 재공습 검토에 국제유가 4% 넘게 상승",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPa3ViQW9LdFV5Y0lRNE9GTVZmbVFtYXJfVnFNUVFpQTZNaFQzMEVFcXVCM1hjN21kc21Pa05DSkpYUzlNbTU0ZlNuOHBURVdFd3J6VUlybW51aTl0blgyUnhwcHNtZWF4NUxVbVk4b29ZRnVWTmpNRUNQNHVBejNFR0tPM05ndFNydE05b0djQ3k2Rk5VUUhQRk54OVFrOHhyUkE?oc=5"
+      },
+      {
+       "source": "wsj",
+       "title": "이란 공격 가능성에 유가·국채금리 급등",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5"
+      },
+      {
+       "source": "fox",
+       "title": "트럼프, 이란 대응 방안 검토 위해 마러라고에서 국가안보회의 소집",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQjRIcGlQa1JvUTh4X04wX29ycElkZkszTkxPTWJTZ0JFWnBoekwwMTYtZXRRZDFteDZVaV82YlNycGtwVHl3M201QmZuX3Zld0Rhd2RmOFRnVklPUDktZnpjcFhfUWh3YkRPVVRDT0hpOHBMdzFlbl84eXI3RWFUWm1yRUtENVd1VFYwRGdzc1hIT01yYnVtVTJrOTgwdW1GbUE?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "트럼프, 중국차 15년 금지법 서명…정제구리 관세에 구리값 급등",
+     "status": "new",
+     "keys": [
+      "중국차 금지",
+      "2042년",
+      "구리 관세"
+     ],
+     "what": "NYT는 트럼프 대통령이 중국산 자동차의 미국 판매를 앞으로 15년간 금지하는 법안에 서명했다고 보도했다. 미국이 정제구리에 새 관세를 부과하자 구리 가격이 급등했다고 WSJ가 전했다.",
+     "stances": [
+      {
+       "source": "nyt",
+       "text": "NYT는 '향후 15년' 금지라는 기간을 제목에 넣어 서명 사실을 전했다."
+      },
+      {
+       "source": "wsj",
+       "text": "WSJ는 법안보다 새 관세에 따른 구리값 급등에 초점을 맞췄다."
+      },
+      {
+       "source": "fox",
+       "text": "폭스의 수집 제목에는 중국차 금지법 서명과 구리 관세가 나오지 않았다."
+      }
+     ],
+     "links": [
+      {
+       "source": "nyt",
+       "title": "트럼프, 중국산 자동차 미국 시장 15년간 금지 법안 서명",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRHhhamJ2TmxmMUoxbnVzY1lQak11ZHpoZGxsYVpWOWhpY1FOQ1VLbmlmNXg5Qlk5eFRzbHFBWi1iZnAtODJqWkgwSDlLWVhYT3pFem5SelhLMDUxV2p3MUZXdFJoTjQ4YUZNUXIzaWR3QjlpSG4xS2w1UjIzYU05SnQzYw?oc=5"
+      },
+      {
+       "source": "wsj",
+       "title": "미국 신규 관세 부과에 구리값 급등",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "쿠바 지도부 '항전' 태세…반체제 인사 실종에 탄압 우려",
+     "status": "cont",
+     "change": "쿠바 지도부 '항전' 선언, 반체제 인사 실종 보도",
+     "keys": [
+      "쿠바",
+      "루비오",
+      "반체제 인사"
+     ],
+     "what": "NYT는 쿠바 지도부가 미국에 맞서 싸울 태세를 굳히고 있다고 보도했다. 폭스는 미국 공습 뒤 쿠바 반체제 인사가 실종돼 탄압이 거세졌다는 우려를 전했고, 루비오 국무장관이 하바나 조선소 폭격 뒤에도 카스트로 일가와의 비밀 채널을 유지했다고 보도했다.",
+     "stances": [
+      {
+       "source": "nyt",
+       "text": "NYT는 쿠바 관리들의 '결사항전' 발언을 제목으로 삼고, 칼럼에서는 '트럼프가 쿠바를 무너뜨릴 수 있다고 믿지만 틀렸다'고 썼다."
+      },
+      {
+       "source": "wsj",
+       "text": "WSJ는 민주당이 의회를 장악해 월가를 집중 감시할 것이라는 국내 정치 기사를 냈고, 쿠바 후속 제목은 수집되지 않았다."
+      },
+      {
+       "source": "fox",
+       "text": "폭스는 반체제 인사 실종과 '공습 뒤 희망을 본다'는 주민 르포 등 쿠바 정권의 억압을 부각했다."
+      }
+     ],
+     "links": [
+      {
+       "source": "nyt",
+       "title": "쿠바 지도부 \"미국의 하바나 공습에 맞설 준비 됐다\"",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pQkpKdTB4YXd1dmZjclZkejZmYW93SUlNMldDVVdIaGxHMlBVYTZPZDAyRGp1aDBnSWlzUjlRSlB4OFM2WmdrVy1WV1podFktMU5YOGpWY09WX2lUaEpZNERNYlBKUXdyMDIwR3dfdm9FZEpoLTdFSjZfcnRoa2c?oc=5"
+      },
+      {
+       "source": "fox",
+       "title": "쿠바 반체제 인사 실종, 미국 공습 후 탄압 강화 신호로 우려",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS3pzNEpZX0o3bGZTY2NQVy1wX1hIeUZmZFEtcW9scXJicXNPN3BJTUs3Q1JYLS12WUZVUURyR0xNMC1SYTFralFyZVN0eVpJMzVjdkVjZFdHei1naHpZRzBmN3dhN1dnNjhKdEpoR1NMT1hsZnRESVV3ZEM1c1FCVHk1Q29uVGNJYzRjWTNiWlBUbk9wZnZjOHREU2h2UTcwUjBxU2luTDNsWmFC0gGyAUFVX3lxTE5rS0NJRHB0VU4xNGdGMGE3SjdxUTJtVmpUbmNnaDNEZGxlZjNIUVV0N3ExZTY5S1F3U01uSUNYS3RYcmVyZWh3anRpNS1kN1RwV0RKME9BNWNCUm1RU0Z5YmdLN2VDOGFOSkFjbmhaZG9mYndPMllWejJnUFZPbFlWTDUxNDFOMHctOXNxSjc0NGJJNW9xejhaMUs4UWFQVl9LenYweUxrbGRsc2xnejk5X1E?oc=5"
+      },
+      {
+       "source": "fox",
+       "title": "루비오, 하바나 조선소 폭격 이후에도 카스트로 가문과의 비밀 물밑 채널 유지",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOWJkaGxYRllEejd5dnhveUJxQUJjbFRGZ2hjODNHa3d5M29vMHlIVndpSVh3anUtQUN2ZEg2MVZ0QVlsWG52VmpHSFBrWlUzT1FIS09xSFN1RkxEd0twT2x4RUxOcngwOXhvQ2xIVmNtV3FpNHBFOEduT0o0MTRuQUlUUUZVNFFRQk04NDNMczVhZUFYTkl0a1FScThBTjl6Q05XQWs3aDJzb19yNmFKRdIBtgFBVV95cUxNODZ6eWJoX0xQUTRnTGxXRzJrbUwyUTMyT0FDSlRPNDAwbVZMaWxKTktBOTB1RnpvRW9TUU5sMU5nVUdRaUZKeTIyZU9JalZqbnhZeFJNSTlVdGZwVFJUVGRJWjN1elo4T1p1aW5YMmNoMmwyVmNiUzltc3pxdEZvemZNaGpEb2FrdFUzeXBiLVYzM1hTTW5fcGtWUWVkaUlkc3NxWXA1bzFxbEU4QVNOTE45aUNuUQ?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cn",
+   "issues": [
+    {
+     "title": "시진핑 신년사 '성장률 4.6% 안팎'…공장 경기 부진은 계속",
+     "status": "new",
+     "keys": [
+      "시진핑",
+      "신년사",
+      "4.6%",
+      "소비 보조금"
+     ],
+     "what": "로이터는 시진핑 국가주석이 신년사에서 올해 주요 경제 목표를 달성했으며 성장률이 4.6% 안팎이 될 것으로 본다고 말했다고 보도했다. 같은 날 로이터는 12월에도 중국 공장 경기 침체가 이어지고 소비 보조금 효과가 사그라들고 있다고 전했다.",
+     "stances": [
+      {
+       "source": "xinhua",
+       "text": "신화사는 신년사 전문을 싣고 '과학기술이 산업을 뒷받침하고 국민에게 혜택을 주도록 했다'는 대목을 제목으로 뽑았다."
+      },
+      {
+       "source": "caixin",
+       "text": "차이신은 연말 결산에서 중국 소비시장이 '보조금의 벽'에 부딪혔다고 했다."
+      },
+      {
+       "source": "reuters_cn",
+       "text": "로이터는 4.6% 전망과 함께 공장 경기 부진, 트럼프의 대만 발언이 신년사의 배경이 됐다는 점을 다뤘다."
+      }
+     ],
+     "links": [
+      {
+       "source": "xinhua",
+       "title": "시진핑 주석 2027년 신년사 전문",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DUTg5N2lvbkhYeU5ydlV0UXVfdU5qMzloSkxXSEVNdjZtT0xGNUMtRmtQYl9UQm56QmUxbU5wd3hVbGlYVXpNRURGMzA0eEtCTFFQeUV0dEtWX3dFVGx4emJHTmN3eGNBLXBIdHNSZFhzdnpZSmFwbnlqWG8?oc=5"
+      },
+      {
+       "source": "xinhua",
+       "title": "시진핑 \"과학기술이 산업을 뒷받침하고 국민에게 혜택 주도록 해야\"",
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBDUUt4cTU0QmtNV2ZPYldKMWhnQTVDU3FXdVhKQ0Rfb3VnRVpPT3dwYlNJZHFkcGVQT29CZzdvT3ljUVZYWTJQME1QeEUxdG1Zb2J4aWVlVDFfWlF1cEJNSGFUalBQekNrNGxwY21nVGdGY0JvLVhpTWs0VVM?oc=5"
+      },
+      {
+       "source": "caixin",
+       "title": "연말 결산: 중국 소비시장, 보조금의 벽에 부딪히다",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOR1ZnUmpvaVljOFc5M2NWMjlWb0o0Zko1cTJFWlVGV0xDcHVSMzBsVDNJcXJwNTNUd0YtLUNTUXFTWnFQc3pSdHp1Nkl6eVZ6cGRNdjhZQXk1ZDlpYUl5c2h0MDNBN194aWJiUndfSEMxb2U1S3ctcFpyY0lqMmxZMlNWTnVtZnRlLXdXVGsyQTF3cE9PZ3NSc3kxQXl0NFpqLXhHN0laMTZ4aURGZ0JUMlVWaVo?oc=5"
+      },
+      {
+       "source": "reuters_cn",
+       "title": "시진핑 \"올해 주요 경제 목표 달성… 성장률 4.6% 안팎 전망\"",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUWZtNlV1eHgtcUhneGxSdzRmNnRnRkNGdHZKUjMwUGUzU2lKMHFWLXMwdFRvZWN3cEpsMm5nREhyVklGcmd2dHFYcGhBSWFBenktMGNxQnlWV213M1M3YkY1SzJ1bVNCMmNiUE11TG1pOTBka3NyN0xMVUp2SFF5U3paR08xcXl6STBYdnhpamJ4ZzZSeThDZHZueWNUVUlCazVtOHZmaDEzaVZNUjM5UTJRZGJfanRhOUlZMw?oc=5"
+      },
+      {
+       "source": "reuters_cn",
+       "title": "12월에도 중국 공장 경기 침체 지속…수요 둔화",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQXpiUkVPdXBINDdHM2VMMEE5YzEyMVpUd1FGN2J0Q183OXBxS2ZrZE1pSmZ3akN1cFFGVHFTOVAySmkwMVVCb2tRcU9leGZLYmd6UmxOZnFZVEgteU5FODk4Ql9JSUNVaVB3dGd0VkhJR0tESHV2YmpmOXNDd29kME5mMG4wS2RaUGV2UVBSbHNqVXJhT0I4YWtVVmpHRFAyWk41dQ?oc=5"
+      },
+      {
+       "source": "reuters_cn",
+       "title": "트럼프의 대만 발언, 시진핑 신년사의 배경으로",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "미, 중국차 2042년까지 퇴출 법안 서명…신화사는 침묵",
+     "status": "new",
+     "keys": [
+      "중국차 금지",
+      "2042년",
+      "반도체 장비"
+     ],
+     "what": "로이터와 BBC는 트럼프 대통령이 중국산 자동차를 최소 2042년까지 미국 시장에서 막는 법안에 서명했다고 보도했다. 로이터는 미국 규제가 임박한 가운데 중국이 여전히 해외 반도체 장비에 의존하고 있다는 기록도 단독 보도했다.",
+     "stances": [
+      {
+       "source": "xinhua",
+       "text": "신화사의 수집 제목에는 중국차 금지법이 나오지 않았다."
+      },
+      {
+       "source": "caixin",
+       "text": "차이신은 금지법 대신 알리바바 반도체 부문의 상장 전 통신 시장 공략 등 자국 기술 기업 소식을 다뤘다."
+      },
+      {
+       "source": "reuters_cn",
+       "text": "로이터와 BBC는 '2042년까지'라는 기간을 제목에 넣었고, 로이터는 중국의 해외 장비 의존을 함께 짚었다."
+      }
+     ],
+     "links": [
+      {
+       "source": "reuters_cn",
+       "title": "트럼프, 2042년까지 중국산 차량 판매 금지 법안 서명",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5"
+      },
+      {
+       "source": "bbc_cn",
+       "title": "트럼프, 중국산 자동차 미국 시장 퇴출 법안 서명",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PU3NQcWVpbVF0a3E2RkFWZjF2M1hqX1BNYlczRi0wejdwWFhZMEs3cUFVSFBRQmNqSnItbWtMN3l3MDkxNC1rblJTVFZDcVlDTlRRYXhkZFJvV2M?oc=5"
+      },
+      {
+       "source": "reuters_cn",
+       "title": "단독: 미국 규제 임박에도 중국, 해외 반도체 장비에 의존 — 기록 확인",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "트럼프 쿠바 공격에 중·쿠바 관계 시험대",
+     "status": "new",
+     "keys": [
+      "쿠바",
+      "태양광",
+      "간첩 의혹"
+     ],
+     "what": "로이터는 미국의 쿠바 공격으로 태양광 지원에서 간첩 의혹에 이르는 중국과 쿠바의 관계가 위협받고 있다고 보도했다. 중국은 앞서 미국의 공격을 규탄하는 국제 여론에 동참했다.",
+     "stances": [
+      {
+       "source": "xinhua",
+       "text": "신화사의 수집 제목에는 중·쿠바 관계를 다룬 기사가 없었다."
+      },
+      {
+       "source": "caixin",
+       "text": "차이신도 이 사안을 다루지 않았다."
+      },
+      {
+       "source": "reuters_cn",
+       "text": "로이터는 '태양광에서 간첩 의혹까지'라며 양국 협력의 폭과 위험을 함께 제목에 담았다."
+      }
+     ],
+     "links": [
+      {
+       "source": "reuters_cn",
+       "title": "태양광에서 간첩 의혹까지…트럼프의 대쿠바 공격 위협에 중·쿠바 관계 흔들",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdjlFdWVRTVlieEZvZXZ2bEwxUm55ZVN6S2lJZ0MwR0VXWXA3b2pVMmhKNHl2VnZLMW1DMk1YWWVhWElpV1BxbDcxckU5dTZTdkRuVzVSYnQ1WklVakI5SGpDSUNWR3N3eEo2WFo2UGV5TEEwa1pkaUN6dFM0bHNiaXJ0Y0gxSDdjUVE5eUJmNDNBZk5sYkptaUczN2FTYzEyUW56WkZ3aW83MHdiWTBmeUctYw?oc=5"
+      },
+      {
+       "source": "reuters_cn",
+       "title": "트럼프 \"자유 쿠바\" 선언 속 중국, 미국 공격 규탄 대열 합류",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNXk2VGtpWkRqOW9GbTItMDdfRXB5cmFsVVcxMWY3dGdLRHZBSHBVNVl5SDZ3RzhPX1pGcXBEWGk5RWJ4YXpKcnk5a1ZSMW9wT1VYNmp4SEpjWjJSdjdmX25Xd21TN3NxTHpPS3cwb19lM1k4VHl2NXQzdG5EbWVMU1JZd2szUFJKdWtTeE1vb1VNZTJvR3JfTkIxazgwbE85Q0xINnMzaEF0ZHN6OUJYVWlZMktYV0gxMWc?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kr",
+   "issues": [
+    {
+     "title": "한국 물가 2026년 2.7%로 가속…긴축 기조 유지 신호",
+     "status": "new",
+     "keys": [
+      "물가 2.7%",
+      "한국은행",
+      "긴축 기조"
+     ],
+     "what": "로이터는 한국의 2026년 연간 소비자물가 상승률이 2.7%로 높아져 통화 긴축 기조가 이어질 여지를 남겼다고 보도했다. 반면 매일경제는 노무라가 반도체 호황에도 소비가 부진해 한국은행의 금리 인상이 끝났다고 봤다고 전했다.",
+     "stances": [
+      {
+       "source": "hani",
+       "text": "한겨레·경향의 수집 제목에는 연간 물가 발표가 나오지 않았다."
+      },
+      {
+       "source": "mk",
+       "text": "매일경제는 '반도체 호황에도 소비 부진'을 근거로 금리 인상이 끝났다는 노무라 전망을 제목에 올렸다."
+      },
+      {
+       "source": "chosun",
+       "text": "조선·중앙은 물가 대신 미 연준 12월 의사록의 '추가 인상 지지' 등 미국 금리 흐름을 다뤘다."
+      },
+      {
+       "source": "reuters_kr",
+       "text": "로이터(영국)는 '가속'과 '긴축 편향 유지'를 제목에 넣어 추가 인상 가능성에 무게를 뒀다."
+      }
+     ],
+     "links": [
+      {
+       "source": "reuters_kr",
+       "title": "한국 물가 2026년 2.7%로 가속…긴축 기조 유지",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaXRROEJfb19ocTJpd2dOdlRId2pJdjl4NjRnOG9RQlY4dmJmWV9nZ1FSWlNrMWtyT0IxQ0x5ekxIXy1kS3RGckUtTE5wT1dFQXhZQVNNXzlPWk00X0drb0VFNkVkX3ZQMmdtS1pDWXlSbzRmYkRLdG1tMlNZYS0wOEZzTFBMRkpfWm9VcTQta2ZTWVRDbmJoUDFqNlAyaUZrdm1wRUUzS2QzUGdOcUxrbmNBWkNOWWotTzlHenB1ckh4Zi1DS013?oc=5"
+      },
+      {
+       "source": "mk",
+       "title": "노무라 \"반도체 호황에도 소비 부진…한은 금리 인상 끝났다\"",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5GRWdodm82U3c0blVid1BxZHZCZHRpRzNPOElPNUstR1M5cWtscWEwSXRWU2JSX3k3Q2JaWjlLVEw0RC1pb3V2eDV1WDJWVVlXUVE?oc=5"
+      }
+     ],
+     "international": {
+      "reason": "반도체 호황 속 물가가 오르며 한국은행이 긴축 기조를 유지할지가 원화와 외국인 자금 흐름에 영향을 주는 사안으로, 미 연준의 추가 인상 논의와 맞물려 로이터가 해외 투자자 관점에서 보도했다.",
+      "evidence": [
+       {
+        "kind": "media",
+        "source": "reuters_kr",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaXRROEJfb19ocTJpd2dOdlRId2pJdjl4NjRnOG9RQlY4dmJmWV9nZ1FSWlNrMWtyT0IxQ0x5ekxIXy1kS3RGckUtTE5wT1dFQXhZQVNNXzlPWk00X0drb0VFNkVkX3ZQMmdtS1pDWXlSbzRmYkRLdG1tMlNZYS0wOEZzTFBMRkpfWm9VcTQta2ZTWVRDbmJoUDFqNlAyaUZrdm1wRUUzS2QzUGdOcUxrbmNBWkNOWWotTzlHenB1ckh4Zi1DS013?oc=5",
+        "title": "South Korea inflation quickens to 2.7% in 2026, keeps policy tightening bias alive",
+        "date": "2026-12-30T23:33:55.000Z"
+       }
+      ]
+     },
+     "reactions": []
+    }
+   ]
+  },
+  {
+   "id": "jp",
+   "issues": [
+    {
+     "title": "엔화 40년 만에 160엔대로 해 넘겨…다카이치 '끊김 없는 물가 대책'",
+     "status": "cont",
+     "change": "엔/달러 160엔대로 연말 마감, 총리 신년 소감",
+     "keys": [
+      "엔저",
+      "160엔",
+      "다카이치",
+      "물가 대책"
+     ],
+     "what": "닛케이는 엔/달러 환율이 40년 만에 160엔대에서 해를 넘기게 됐다며 구조적 엔저의 반전 열쇠를 짚었다. 다카이치 사나에 총리는 신년 소감에서 '끊김 없는 물가 대책에 힘쓰겠다'고 밝혔다.",
+     "stances": [
+      {
+       "source": "asahi",
+       "text": "아사히의 수집 제목에는 연말 환율과 총리 신년 소감이 나오지 않았다."
+      },
+      {
+       "source": "nikkei",
+       "text": "닛케이는 '40년 만'과 '구조적 엔저'를 강조하고, 총리의 물가 대책 발언을 신년 소감 제목으로 뽑았다."
+      },
+      {
+       "source": "yomiuri",
+       "text": "요미우리는 환율보다 경제 3단체 수장 좌담회의 성장 전략 논의를 앞세웠다."
+      }
+     ],
+     "links": [
+      {
+       "source": "nikkei",
+       "title": "엔/달러 환율 40년 만에 160엔대 넘겨 연말 마감…구조적 엔저, 반전 열쇠는",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Wa2lkWnhOa3pqZk9zT2tnM1A3ZXIwaXZjMzVpWFBiMXZ0bVVhaS1Tc1dfMnRDYnRJNFc0RUx3dzhTeXd3UG94NjRsQkRKX2lyWjJyT0JBNU9HTWJSYklvUTlqS3RIbmNqUkhfSg?oc=5"
+      },
+      {
+       "source": "nikkei",
+       "title": "다카이치 사나에 총리 신년 소감 \"끊김 없는 물가 대책 추진\"",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vOXJQTGJNOVVlb1lXcEc4RU1GSFdBR1dTN0k3WTlFbXRuOW5KRFZtUk1mRE1GSkpnQjBHRDByTS1feWFOT1dPN3A0UnRlamhYYlBWdHczeGhtV1p1QnhCSVQwTUh1TXhtdllRZw?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "다카이치, 미 쿠바 공격에 '국제법 원칙'만…평가는 유보",
+     "status": "new",
+     "keys": [
+      "다카이치",
+      "쿠바",
+      "국제법"
+     ],
+     "what": "아사히신문은 다카이치 총리가 미국의 쿠바 공격과 관련해 '국제법의 원칙' 존중을 강조하는 글을 올렸지만 공격 자체에 대한 평가는 하지 않았다고 보도했다. 유럽 국가들이 비판 수위를 높이는 가운데 일본은 동맹국 미국과의 관계를 고려해 신중한 태도를 보이고 있다.",
+     "stances": [
+      {
+       "source": "asahi",
+       "text": "아사히는 '공격 평가 안 해'를 제목에 넣어 총리가 판단을 피했다는 점을 부각했다."
+      },
+      {
+       "source": "nikkei",
+       "text": "닛케이의 수집 제목에는 총리의 쿠바 관련 발언이 나오지 않았다."
+      },
+      {
+       "source": "yomiuri",
+       "text": "요미우리도 이 발언을 다루지 않았고, 앞서 김정은의 '쿠바 군사행동 용납 못 해' 발언을 전했다."
+      }
+     ],
+     "links": [
+      {
+       "source": "asahi",
+       "title": "미국의 쿠바 공격에 다카이치 총리 발언 \"국제법 원칙\" 존중 강조, 공격 자체에 대한 평가는 유보 [자민당 총재]",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE40TXMwNjN6b2dvdGtBUzJUVE1fcmxXTnE4eXNKQm5IVnpOLUJOS3p6aTZSTGlVTjdZU1RMSUxmMFVZS3JIRmdFeENoRTZmeEtZQll0emVaWUlIQ0MxR3RyTEdmdnVkQnc?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "경영자 '27년도 성장률 1.0%' 예상…경단련 '1~3월 물가 높을 것'",
+     "status": "new",
+     "keys": [
+      "성장률 1.0%",
+      "경단련",
+      "소비세 감세"
+     ],
+     "what": "닛케이는 경영자들이 예상한 2027년도 일본 실질 성장률이 평균 1.0%이며 기업 투자에 기대를 걸고 있다고 보도했다. 요미우리는 쓰쓰이 요시노부 경단련 회장이 소비세 감세와 관련해 '1~3월에는 물가 상승이 높겠지만 4월 이후 소비에 좋은 영향이 있을 것'이라고 전망했다고 전했다.",
+     "stances": [
+      {
+       "source": "asahi",
+       "text": "아사히의 수집 제목에는 새해 경기 전망 기사가 나오지 않았다."
+      },
+      {
+       "source": "nikkei",
+       "text": "닛케이는 1.0%라는 숫자와 '기업 투자 기대'를 제목에 올렸다."
+      },
+      {
+       "source": "yomiuri",
+       "text": "요미우리는 '일본을 깨우라' 기획으로 경제 3단체 수장의 소비세 감세·물가 전망을 크게 실었다."
+      }
+     ],
+     "links": [
+      {
+       "source": "nikkei",
+       "title": "일본의 27년도 실질 성장률, 경영자의 예상 평균은 1.0% 기업 투자에 기대",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vbklPREVMdWg5THJlZFc2N3lLUWpZZU1YNGhWVzZ4TkoxUGItVWFtMEVCRHVJdl9mdmtCcG9rQmtjVEwwaUFjM2RTZEhWSU1PWHd0WTJIRGZqT2lDY2F2clF2eE84dTM3SF9lcg?oc=5"
+      },
+      {
+       "source": "wsj",
+       "title": "경단련 쓰쓰이 회장 '1~3월 물가 높고 4월 이후 소비에 호영향'",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGV0anEtWWtjM0llQjBVQmYzNHR2SXI5eURocU9OYThrbk01c01BVFRzaV9nN2d2ckZtd2p2QzNVNnJxNGVVR3ppUHpTeUFaRGpYcW5Cd09NRlh2X2dJc3g2WXYxaE5EZzd3RzZraEFxWklzNDdaTFJwak9zT2ctOUVWRDc3UlYycnEzYXQ1a2hvb2p5RlMzcmlKMWZuYmViT3Raenh2dnpnQTJuTzlVTDVoMV8?oc=5"
+      },
+      {
+       "source": "yomiuri",
+       "title": "[일본을 깨우라] 관민, 성장 전략 길 찾기…경제 3단체 수장 좌담회",
+       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pRmhNNkpZYmJGX2Zic3IyNE9jTUg0MTc1dlJCVENEeEI3OVl4U0NBaGtoX0p1M0pyR0R6c1hUYWgtYVNteGVicko2R1VBU0JQVlVybEZQdUxqMXdzb1NWaW5kREQ?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ru",
+   "issues": [
+    {
+     "title": "새해 휴전 속 포로 700명 교환…휴전 위반 상호 비난",
+     "status": "cont",
+     "change": "포로 700명 교환 마무리, 휴전 위반 상호 비난",
+     "keys": [
+      "새해 휴전",
+      "포로 700명",
+      "휴전 위반"
+     ],
+     "what": "로이터는 러시아와 우크라이나가 포로 700명을 교환하면서 새해 휴전을 어겼다고 서로 비난했다고 보도했다. 메두자는 우크라이나의 공격으로 러시아 도시에서 23명이 숨진 다음 날 휴전이 시작됐다고 전했다.",
+     "stances": [
+      {
+       "source": "tass",
+       "text": "타스는 '푸틴이 발표한 휴전'이 시작됐다고 전하고, 18개월간 포로 약 6000명을 송환했다는 특사 발언을 부각했다."
+      },
+      {
+       "source": "kommersant",
+       "text": "코메르산트의 수집 제목에는 휴전과 포로 교환이 나오지 않았다."
+      },
+      {
+       "source": "reuters_ru",
+       "text": "로이터는 포로 교환과 함께 '휴전 위반 상호 비난'을, BBC는 휴전 직전 치명적 공습을 주고받은 사실을 제목에 담았다."
+      },
+      {
+       "source": "meduza",
+       "text": "메두자는 휴전 개시를 우크라이나 공격으로 23명이 숨진 사건과 나란히 제목에 올렸다."
+      }
+     ],
+     "links": [
+      {
+       "source": "reuters_ru",
+       "title": "러-우크라, 새해 휴전 위반 상호 비난… 포로 700명 교환",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5"
+      },
+      {
+       "source": "bbc_ru",
+       "title": "우크라이나·러시아 두 번째 48시간 휴전 발효",
+       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DY2RkaXE5d1Q5TnFGbTBxYk9XOHZ2YnhXcnlEQ0FuYlJSYkR3UW1wMkwyeVc3RDRySmFIbTMxVjl3S1pFV2dpbnItUVM4RklDUk1ublZCcHl3cms?oc=5"
+      },
+      {
+       "source": "tass",
+       "title": "푸틴이 발표한 휴전 시작",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3Z29KWThmREVnTmZMNlZsNHlMbEpiVUh1Z0piZVc0RDVWMWktdVRSNDhFUXhfWmVjTXpaRU04YzlrcUowZ0J4V9IBTkFVX3lxTE16RzlMZVJzS29SQTN3OVFXNjZwVFYxQS1KQkFISEhqLU16Yk41aGNSZ2RwZDZoZ1FoM2stazhxaWtnX21raklDTER0MnQ3QQ?oc=5"
+      },
+      {
+       "source": "tass",
+       "title": "러시아, 18개월간 우크라이나 포로 약 6,000명 송환 — 특사 발표",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBCbG5uTmUxUlBScGFHZUpnZThsSnVrcGktMGM3Z2RtVGs0X3FnWjUtUGdpNzNiQWR4ZnFzZ0JGa2NseWt6TDNXZ9IBTkFVX3lxTE8wblhmUVN2WGRCcGN4bFExVUlfUHFnNXhIMEhqLXBOTkJMTXV2T29hd0hoRXBFbnVkYnFlSGdVWFRiLVBuc0xidW5rRmRRdw?oc=5"
+      },
+      {
+       "source": "meduza",
+       "title": "우크라이나의 러시아 도시 공격으로 23명 사망 다음날, 모스크바와 키이우 새해 휴전 개시",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZG52RnJUcDJvUE9ZUzdGVU4zVjI2Q0R4WkloYlh4eUM5QjR1aGJkbDYtT0hEbWNiRzBLR3F2ZnFYYjRiUXl0bXAtaVk5MDYzVXdzbmxFQ19ldHZnLVA3ODRQSFVHaVU2RF9ZcFlRSDZYYkEzVHFfc0JHTGI5UWMyTWtEdXJGbUQxUDdid0VzMTdDMU9naHFyV2xiZnNnRVR6bHpvMm96akp2QzMwa3plQzNHLTZWVnNMY0k0WHE5Q1dCOF84YkJfZjQ2RDnSAdIBQVVfeXFMUDkwSDgtUDRIVjNVN1pYYXU4WFJpdkJCSlFtX2x2Vnhfa3NsUTZ3WDNvdlZpSklXYXdzNGFKRVJ6bV91SXhaSEV2Rno1dUJsTG93aWZXS1ExS0I2ZzhWV1BsajhKUjVZZGJtbVNxSE5RS0tvU2FmU1ZRS2EwX1o5YTNQMXc5VEg2b0xZa185ZVBNdGpObk5iTWdPUnpBdnEtdmFYZ091dkFjQjJqa0F6aWhiaUlVSjQxQnB6RFBDMXc5MHg2d0dJZ2pNM3pLOTVKTnRn?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "푸틴 신년사 '함께 승리할 것'…트럼프 '푸틴은 평화 원해'",
+     "status": "new",
+     "keys": [
+      "푸틴 신년사",
+      "트럼프 통화",
+      "1월 협상"
+     ],
+     "what": "메두자는 푸틴 대통령이 신년 연설에서 러시아군에게 '함께라면 승리할 것'이라고 말했다고 보도했다. 앞서 푸틴과 트럼프 대통령은 40분간 통화했고, BBC는 트럼프가 '푸틴이 평화를 원한다고 생각한다'고 말했다고 전했다.",
+     "stances": [
+      {
+       "source": "tass",
+       "text": "타스는 '연말에는 누구나 선행을 믿는다'는 푸틴의 덕담과 트럼프와의 40분 통화를 전했다."
+      },
+      {
+       "source": "kommersant",
+       "text": "코메르산트는 신년사 대신 경제학자들의 새해 전망과 식료품 물가를 다뤘다."
+      },
+      {
+       "source": "bbc_ru",
+       "text": "BBC는 '푸틴이 평화를 원한다'는 트럼프 발언을, 로이터는 크렘린이 밝힌 1월 새 평화협상 준비를 전했다."
+      },
+      {
+       "source": "meduza",
+       "text": "메두자는 신년사 가운데 군을 향한 '함께 승리' 대목을 제목으로 뽑았다."
+      }
+     ],
+     "links": [
+      {
+       "source": "meduza",
+       "title": "푸틴 \"함께라면 승리한다\"…새해 연설서 러시아군 독려",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQN3VhSkFaRFFqcW5zeEREQ2JLeFVvRk5JLVBsZ2szYzhCNEtsVHQtYnkyWnJwcGZnWUdQc2VpMW51SHI5aXJ1RWFqcHg5WHBYWG92NzM1R19qWnAtWGYxZ1JscmxfaDczeHhXOGtPNk4zemxJV2Nja2wzZjlIdDBwRDJoR3JmOUxHamluM2dsVlU3VGM4RjFnSWtBYldIYjNZcWgtWFNKMHgyZ9IBrwFBVV95cUxNNGpDMWxadlhfNDBHZFVCTUtMOWhZQUJPUnJ2MGd2TUZXZV9BRF93N192dTNjMl9mazFDeWQzcm5BZEk1RlRvcG82VnMzNHFHdXRtQzgwV1d2S3VNb29oaVRZSTNqQzhSQTJrcDR6UDEzZjRhaDU2Qzh2cWhZSlh6bUR1RU5wSkFhNjd0WjhnYkROdWlWakJUQU5MNFpKUWVuWnJPVmhSd2I0ZzFNVm1V?oc=5"
+      },
+      {
+       "source": "tass",
+       "title": "푸틴 \"연말에는 누구나 선행을 하고 최선을 믿게 된다\"",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1OZVRNRm5PLXRSeEFNWU1ZWEJGYW5uUjNkUFE3c1E0NUNld2ZKZERZNTZHU1VhMjJ6Qk5pOUxwZW5WVE96ZDhVSNIBTkFVX3lxTFBpZVVqNnpJcjh2SkhDME5qUHA1UC1rZzhDTElBNjRJazFyQV9xLUpBLWpyZ05FVlgtYVY4MmZONDhQRlZxaUxuMGNDSVFPdw?oc=5"
+      },
+      {
+       "source": "tass",
+       "title": "푸틴-트럼프 통화 40분간 진행 — 크렘린 관계자",
+       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1nUW1sUTVCT0kzVlU3OGd3dGEtT3htMHJPWWlta0ZNaWRwMkh0MlhlenFoZXB2MmN0ZDNwaWZNNjFFcGZ4ZEQxY9IBTkFVX3lxTE9BYTFrZUprVW5RRXNJdkstLVNvRmJ1cHBESE1ZanFWdnlfZXVMdEllRmU4Q3lzWnhhcDVPX1VSRU5YVjNOeDFKQ2xUMjF0UQ?oc=5"
+      },
+      {
+       "source": "bbc_ru",
+       "title": "트럼프 '푸틴이 우크라이나 평화를 원하는 것 같다'",
+       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9Nd2lRTFQyYzF2RkFTTkw2UnM0LVkyWTBQblJuT0NxZndGZVQ4eWlfdUZ5NndhMTdLVDd4aGhrWVZHYnV4YnUxcWFiRHRYX242?oc=5"
+      },
+      {
+       "source": "reuters_ru",
+       "title": "크렘린 \"1월 러·우 평화협상 새 라운드 준비 중 미국\"",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRnhzWF9PNVRHTnlQeDhIYTU2Q2JKMHVuZDk5WlJmODdJeDBvYWFYeEg4QjF6UjdnamhQNDZXSUlodFk1NFl0WnlTWU1nOThqRTNDYXlhMkVVOEZkSTh4UTJReTZDZEtEUS11QlZNcEJtUHB4ckthOXVZTXhVT3Zzc2xYWDVRYTRRTUZYa0tKN3NXTzRtX3FnU3hJMFpxSUFaY2xDS3lYS1NyNUpqbWNlZE5kNEdLYmhp?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "푸틴, 가즈프롬 '자회사' 거래 허용·외국기업 지분 취득 제한 연장",
+     "status": "new",
+     "keys": [
+      "가즈프롬",
+      "비우호국",
+      "외국기업 지분"
+     ],
+     "what": "코메르산트는 푸틴 대통령이 비우호국이 참여하지 않는 조건으로 가즈프롬의 자회사 거래를 허용했다고 보도했다. 또 러시아 거주자가 중앙은행 승인 없이 외국 기업 지분을 사는 것을 막는 조치를 연장했다고 전했다.",
+     "stances": [
+      {
+       "source": "tass",
+       "text": "타스의 수집 제목에는 이 대통령령이 나오지 않았다."
+      },
+      {
+       "source": "kommersant",
+       "text": "코메르산트는 '비우호국 배제'와 '중앙은행 승인'이라는 조건을 제목에 그대로 담았다."
+      },
+      {
+       "source": "reuters_ru",
+       "text": "로이터·BBC는 이 조치를 다루지 않았다."
+      },
+      {
+       "source": "meduza",
+       "text": "메두자도 이 사안을 다루지 않았다."
+      }
+     ],
+     "links": [
+      {
+       "source": "kommersant",
+       "title": "푸틴, 비우호국 배제 조건으로 가즈프롬 자회사 거래 허용",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kcTlYM2FITkdGQzg0RVZVcGI2ODhCcUhSMHRJWTVzandWSm5JQWYxdi1fUl94bWZUNHBxZmpBNG56RUxOYk1WbV9mTFVMQQ?oc=5"
+      },
+      {
+       "source": "kommersant",
+       "title": "푸틴, 거주자의 외국기업 지분 매입 중앙은행 승인 의무 연장",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9GRHpwRHJrMFoweDE0MmRaOFZQaTlsS2kwU0U1WDZCX00wMVVzYVhYUlZDV3MzUmFOeGRuWU1RRXRtUzRoSUszMy1ZR0lYdw?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "uk",
+   "issues": [
+    {
+     "title": "가구 수백만 곳 에너지 요금 '견디기 힘든' 인상 직면",
+     "status": "new",
+     "keys": [
+      "에너지 요금",
+      "가계 부담",
+      "유가"
+     ],
+     "what": "가디언은 영국 수백만 가구가 '견디기 힘든' 에너지 요금 인상에 직면했다고 보도했다. FT는 트럼프 대통령의 이란 추가 공습 검토로 유가가 올랐다고 전했다.",
+     "stances": [
+      {
+       "source": "guardian",
+       "text": "가디언은 '견디기 힘든'이라는 표현을 따옴표로 강조해 가계 부담에 초점을 맞췄다."
+      },
+      {
+       "source": "ft",
+       "text": "FT는 가계 요금보다 이란 공습 검토에 따른 유가 상승과 구리 관세 등 시장 움직임을 다뤘다."
+      },
+      {
+       "source": "telegraph",
+       "text": "텔레그래프의 수집 제목에는 에너지 요금이 나오지 않았고, 이란에 대해서는 '월 수백 대 자폭 드론 생산'을 전했다."
+      }
+     ],
+     "links": [
+      {
+       "source": "guardian",
+       "title": "영국 가구 수백만 곳, \"견디기 힘든\" 에너지 요금 인상 직면",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFY5ZC1iOUtKbUx3UWt2MkY1WUl0UUtmS0U4bFpIb2RVeWIzZ3JiMHZXTUlYek1YYmZGR3VIdVZtR0s3QjhKcnI0ZlFCS3AxRWtZQnFZbWJJY2xnMFVDdWlvSHJsaURVQkY2WUkyM2J1NmJpYnZiSklLVERqb243Z19ScDRzdHlpSGVSV3QxMUpsQW1lQm9NWWRCNA?oc=5"
+      },
+      {
+       "source": "ft",
+       "title": "트럼프, 이란 추가 공습 검토에 유가 상승",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zSTREUFNvSnJoTDF4dkpKRVFCalBwQXdsT2JtTnVwOEZyVmVHZkd5b1d1WGxKWDJZSlQzMFdYNGYtZTJtWFl0eG1GdjhaRDVJZ3p2M3p1OHg0WTFVUmhUTTRZQTUyZER0Z1QyTEV2VU4?oc=5"
+      },
+      {
+       "source": "telegraph",
+       "title": "이란 \"월 수백 대의 자폭 드론 생산 중\"",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU3AxZXctREtfZmk1RUNqTnN3Q1d4a2x3d0JPSUw1M1RfcHFPNEJxMkRGb3hONkFFUFRkOHd3cXBpbEdOQzRhSThEdkctc1c5UGVhdC05M3BxNlJmMVpTRjg5UmxCNEJKTTYwQXlkZXlxeTRoUlhNUHRTejhCUVgyMjB3OU9iOE5IQ2R3Q0NQdjFkZ1l1dTNwRkRYeEtoQQ?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "1일부터 수백만 근로자 부당해고 구제권 강화",
+     "status": "new",
+     "keys": [
+      "부당해고",
+      "노동권",
+      "고용권리법"
+     ],
+     "what": "가디언은 금요일(1월 1일)부터 수백만 명의 근로자가 더 강한 부당해고 구제권을 갖게 된다고 보도했다. 노동당 정부의 노동권 강화 조치가 새해부터 적용되는 것이다.",
+     "stances": [
+      {
+       "source": "guardian",
+       "text": "가디언은 '수백만 근로자'가 혜택을 본다는 점을 제목에 앞세웠다."
+      },
+      {
+       "source": "ft",
+       "text": "FT의 수집 제목에는 이 조치가 나오지 않았다."
+      },
+      {
+       "source": "telegraph",
+       "text": "텔레그래프도 이 조치를 다루지 않았다."
+      }
+     ],
+     "links": [
+      {
+       "source": "guardian",
+       "title": "금요일부터 수백만 근로자 부당해고 구제권 강화…\"노동자 권리 확대\"",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQmRJbEpNRjRrVlVZalBJUk1jdkNZczJ2MDBhSnViajNrQm1YYVlZNWpzWXNxOWxTVTU4LVlGM2xjdWhseGVrSHl4cExHcE92eHhaRDE4Z2tqZ3JWQTVTLVJxTWxhaTBndWIyYVIzLVhHdGtnYWJzTXpiaFU0Y2lHdUllbmxHLWg4ME1nVzZ3QTFsTjRZZG1IeU41YUFSc2R4T013d3NoUkNablBpYy0yRklkamR4SGc?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "CIA, 트럼프의 '쿠바 드론 위협' 주장 반박 보도",
+     "status": "cont",
+     "change": "CIA가 트럼프의 쿠바 드론 위협 주장 반박 보도",
+     "keys": [
+      "CIA",
+      "쿠바 드론",
+      "트럼프"
+     ],
+     "what": "텔레그래프는 CIA가 쿠바 드론 위협에 관한 트럼프 대통령의 주장과 어긋나는 판단을 내놨다고 보도했다. 텔레그래프는 '트럼프가 이미 존재하지 않는 쿠바와 싸우고 있다'는 기사도 실었다.",
+     "stances": [
+      {
+       "source": "guardian",
+       "text": "가디언의 최근 수집 제목에는 CIA 판단이 나오지 않았다."
+      },
+      {
+       "source": "ft",
+       "text": "FT도 이 사안을 다루지 않았다."
+      },
+      {
+       "source": "telegraph",
+       "text": "텔레그래프는 'CIA가 트럼프 주장을 반박'이라는 정보기관과 대통령의 엇갈림을 제목으로 삼았다."
+      }
+     ],
+     "links": [
+      {
+       "source": "telegraph",
+       "title": "CIA, 트럼프의 쿠바 드론 위협 주장 반박",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSmZ6YkdxNEVOOUN2T2VySmpFTzhBUzFfWm5QS19hN3FYMUs1bmZIU2stQWhlSDdsR3BldUgtRnl5Z3VTQUNIcUlwajh6SW03WlI4OFNPUFZIcUlqNE5pTG50cS1yMGhmOThiRXplRmJ4X0tsdzZWenppUlFUY25EMXljVnZPVXJtYVNRLVk4T09xS0tBamVUTmhjLXFsczFCUm0welJpcnpiaEE?oc=5"
+      },
+      {
+       "source": "telegraph",
+       "title": "트럼프, 이미 존재하지 않는 쿠바와 싸우고 있다",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNlh0WGFkTWFudlFiWnJKZnl4SjIyN0lhbjRGbkJFck9hRUpLNVN4NjZiQTZkbUJqR2tWUjNPcG1Nb3dhcTJvVlBmZ2RLOW1xVVBJOWJCWE1Hc3JYbEJvc0hKamFJaGlxQnYtTE1DUHlvbHA3ak93dmF2Rk9xb1BNVFJlYnVfWEtmOU9iR2hEOE5ZeUFKWF9EQy1GLWlYejlsdmd5X093?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "de",
+   "issues": [
+    {
+     "title": "메르츠 신년사 '낙관과 연정 신뢰' 호소",
+     "status": "new",
+     "keys": [
+      "메르츠",
+      "신년사",
+      "연정"
+     ],
+     "what": "쥐트도이체차이퉁과 FAZ는 메르츠 총리가 신년 연설에서 낙관과 연립정부에 대한 신뢰를 호소했다고 보도했다. 메르츠 총리는 독일의 힘을 믿어 달라고 말했다.",
+     "stances": [
+      {
+       "source": "sz",
+       "text": "SZ는 '낙관과 인내'를 제목에 넣었고, 논평에서는 '큰 약속 대신 현실적 목표'를 내놨다고 평했다."
+      },
+      {
+       "source": "handelsblatt",
+       "text": "한델스블라트는 '독일은 산업·혁신·기술을 할 수 있다'는 문장을 제목으로 뽑았다."
+      },
+      {
+       "source": "faz",
+       "text": "FAZ는 '독일의 힘에 대한 신뢰'를 강조하고, 4개월 뒤 NRW 주의회 선거가 메르츠와 기민당의 시험대라고 짚었다."
+      }
+     ],
+     "links": [
+      {
+       "source": "sz",
+       "title": "메르츠 신년사: 낙관과 인내 호소",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVGxEaUpJOFAySldJLVk3bERTNmpscGNfWWRpQVFVTUk1TzJ5VEkzSTdtQUFvNU5mcElEUXUyVmhfYi03OUdTblVPYVB2QzVJTF9PMDJ3NmdYYzNHTmdOWldWVGQyanZFNERIcG1ZVGFmcFpHQk96bTZxQzZNTk5BN05aaF9WdlNOYk1QSFhZVXkzcDlCeGdoelpzWVFodnhIcmtvbWRB?oc=5"
+      },
+      {
+       "source": "faz",
+       "title": "메르츠, 신년사에서 독일의 힘에 대한 신뢰 호소",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUk5nX3JVenBxa1FkcV8xd2lqa2xCbFJpcU00ZTMydGNWOUFYVE5VMEVuS0VuakJoWVV0QUhLaUdvcEs4OFctOWRBMjF3bTJWNmZmaXllM3plQUFBMlRhOFhZQzhiMTBHbkV4YUQ4ZjVfVDRxMXJOSEtYc2VZekVWYVczNmhiNHc4NVJGVWtvUDRUNzhidzhtR1NrdGRBR0t0b01KdFQtQ1IxT3RQT1NfWXJqQWpvSUlJODFaTHBjXzFwdw?oc=5"
+      },
+      {
+       "source": "handelsblatt",
+       "title": "\"독일은 산업, 혁신, 기술을 할 수 있다\"",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQYjhCUURSTzZLZjJxVWZOaVR0a0NwQ0o1ODd3LU5JTS1GdzlwcDRCUFhZcEhaSlM1OWNVZWpXSVlEZ2puWFNuVnBiWVowMDRJeVV1c1NrYTFzSVJFQkV4WnVtczU0a1d6NlhpVWxRRk5OTkRoSVRneThzbGthLWl5dEY4LUdqdlowdGZkeW51SDNjSVVjZC0wN0xyUF8xQWJFUWRkc1Fqd0R2MlFHMHFOVzZhZW05MDZuMTk1UlY5YUItWlVJWTFVUjZVdlhOdw?oc=5"
+      },
+      {
+       "source": "faz",
+       "title": "메르츠와 기민당, NRW 주의회 선거 시험대까지 4개월",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWm1DU21icVhaaFFVRkdNVnNNX1Bxa2hQUHk1VVVQdWxET29nbDhueXhkS0QwTDBkc3JSMHZncEVOLW5Ja2Zha0w0dk5iU3VhV0p1Rm1jVGUtVC05YWRfZmZfZko4WEF0MUZicDhhUWVmN2stMXhpbGczdXc4SDdBS0h5dmVoOHY3M2x4YkI1Z213bWliUDE3bTRleUxpcFVNLUJLa1pCWGlqSzdzTDh4eU9ZbEVvMHlrSm4xQ2pHbnRLaVR0SmNN?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "독일 기업 2027년 전망 낙관으로…'도이체방크는 뒤처져'",
+     "status": "new",
+     "keys": [
+      "2027 전망",
+      "기업 심리",
+      "도이체방크"
+     ],
+     "what": "한델스블라트는 독일 기업들이 2027년을 더 낙관적으로 보고 있다고 보도했다. FAZ는 미국 은행들이 투자은행 업무를 장악하면서 도이체방크가 뒤처졌다고 전했다.",
+     "stances": [
+      {
+       "source": "sz",
+       "text": "SZ는 도이체뵈르제가 시장 혼란에도 긍정적인 연간 실적을 냈다고 전했다."
+      },
+      {
+       "source": "handelsblatt",
+       "text": "한델스블라트는 기업들이 '왜' 낙관하는지를 제목에 내세웠다."
+      },
+      {
+       "source": "faz",
+       "text": "FAZ는 '도이체방크 뒤처졌다'와 '미국 주식서 뜻밖의 수익' 등 미국과의 격차를 부각했다."
+      }
+     ],
+     "links": [
+      {
+       "source": "handelsblatt",
+       "title": "독일 기업들, 2027년 전망 낙관적으로 돌아서…이유는",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa1NWajZqekVmOTZaWjZPRGh1eDFUNnYwVG9kOFpDblMwbGtSYW96QnF2QkRpUnhYSnVlZWo0NDNsanJCUVFyajdSMXRiMFZOc05jZmNfUkUyT0w2RHhSR3dza3o5QWJrNDdwTHdMMjhicXppNXVYeDlqOTRBVnNTNU1ER1hzN1ZZYlRLUWdqVnNqM1lPZ3hWdFJ0aGhIRFV0ZUFwNV9odWNIUlNscDVCMlktTF9JdzVaUXl0ZDNnV1JmTTg?oc=5"
+      },
+      {
+       "source": "faz",
+       "title": "도이체방크 뒤처졌다: 미국 은행들이 투자은행 업무를 장악하는 방식",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPT0haZUxNUWdaeFV0SFctUGhpM1pnckdWaDlvaTlfc2pjdmNlbWZTUDVFZEZmdmJEMnZnZHlPX3p5R1R2ZWJVQUtLd1B4VlAzenRTS1RzRUFUbU5XcUZJN1FpejY4Uzd4RmRwektzMlA2bEFpeWRwRmo5NVQxY1o1S05OSEsta0Z6YVdnSzNJWHM4NFlmZi10YUU5TEh2QXFpZHZBR2lncjkxNDRBeENvSHgyaVNGT0FndC05LXhlN3lmOXJ2Q25tbHJ2dE8zcVlC?oc=5"
+      },
+      {
+       "source": "sz",
+       "title": "도이체보르제, 시장 혼란에도 연간 실적 긍정적",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYU5uWG9lR3lINkJKZF94QXljd0ZwVUpSR1VyLS1vaE1vbjExWlRNNEJjVkRld2dhTzFwX1hFcE5HSHpMZENYS2w4TTFvOFNTVWpCZmVlRUNHdm5yejBlNl9NUkVvMnNYZVJTZVhCVFB4dHpCVzB1ckpQaVBSNVNDVDB3UG9XZ01rc3lSMEZDcVE2bE5pLUU2RUhEclE0eWdWREIxZ0JQTmhETDg?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "베를린 적·녹·적 연정 협상 계속…정당 사무실 파손·점거",
+     "status": "cont",
+     "change": "에랄프 사무소 일주일째 점거, SPD·FDP 사무실 파손",
+     "keys": [
+      "베를린",
+      "적·녹·적",
+      "에랄프"
+     ],
+     "what": "쥐트도이체차이퉁은 베를린의 사민당·녹색당·좌파당 연정 협상에 여전히 논의가 필요하다고 보도했다. 활동가들이 좌파당 에랄프의 지역구 사무소를 일주일째 점거하고 있고, 베를린의 SPD·FDP 사무실도 파손됐다고 전했다.",
+     "stances": [
+      {
+       "source": "sz",
+       "text": "SZ는 협상의 '논의 필요'와 사무실 점거·파손을 잇따라 다뤘다."
+      },
+      {
+       "source": "handelsblatt",
+       "text": "한델스블라트의 수집 제목에는 베를린 연정 협상이 나오지 않았다."
+      },
+      {
+       "source": "faz",
+       "text": "FAZ는 적·녹·적 연정을 가로막는 '장애물'에 초점을 맞췄다."
+      }
+     ],
+     "links": [
+      {
+       "source": "sz",
+       "title": "베를린 연정 협상 난항…적녹좌 연합 여전히 논의 필요",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZ1o1emtFVHBqRkZaLWNqdXNGckVDeVk1ZVczOFhUdFBaOVFZZUYxOHJhY2xSLXA3cU5rZ2loTXZBemlzRzlGTzMySHFoWmItTUtXN2xycjJ4bTYzVFhDRGNjZVdtUEFRNTltOU1yMV9FNklzd184cHNMd1RKeDY1aDlGTE41RlVyYjlqbFhZOGpFTkRYM19tbUtBWWYtcklaT2FyRHpYNTZ6bHRmcXJmU3FiaUxlMzBrcUIzbWdnRFZrNFVwM2h5dTZKN2ZrcmJNbDJ2d0NtcDdwdGRjWU16R1Bway1RRk9tX1N2SlY3X21KQ0hxUVhoZg?oc=5"
+      },
+      {
+       "source": "sz",
+       "title": "일주일째 에랄프 지역구 사무소 점거 중인 활동가들 - 정치 - SZ.de",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbWNPeldmZGVUR3p4cWdSY0l2bDZiNXl6TUFuUWtfa1AyVVBTRnpqZFRMLWdoelJReWN3WERydnNYNGVRNEQzU241ZzJMMnI2Z1k0VXNfWFpVY0ZSazZ5RjF6cS1LWHBjMjhPeHJLX1Q3N0hoanJEbEk3b1QycUMxc0ZPUFlva25xcjhiT1FZdXVCaXR0eDJiNnd3a3BScDRTcHo1cVBRNkRub1A4QW45Zg?oc=5"
+      },
+      {
+       "source": "sz",
+       "title": "파손과 낙서…베를린 SPD·FDP 사무실 피해",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcXpQalh0Z0tSMjJnV1plUE1kcFNIYkIwRlVJcmlzUFhpX2xWUDRmUlpSZGVhWXMzbVJ6T2VWTmRQSXJQX1p3RmVuSFcwS1hZQnVIbUJ3UnNqQS1rZEd6OVY1QTl3a2VqaGtLSVk3T1ZPbHJOTkxwdnlXMDFyVm5acjRwSlkta2xZY2lsVllHMHZEcUhSTDhPaXRTMFByb3JmbFRiNHJXTFViT3FuZnk5Sm1HZGxNY0UyOXBrU0FrU3lCT2ZVSDNRcmZyZE5Lajg4Q2VjWV9sV01DQVZ6dlF6dS1yemVwQWV5cmhFVEQ2TQ?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fr",
+   "issues": [
+    {
+     "title": "마크롱 마지막 신년사 '더 강한 프랑스'…'모든 걸 이루진 못해'",
+     "status": "new",
+     "keys": [
+      "마크롱",
+      "마지막 신년사",
+      "우크라이나"
+     ],
+     "what": "리베라시옹은 마크롱 대통령이 임기 마지막 신년사에서 프랑스가 '더 강해졌다'면서도 '모든 것을 이루지는 못했다'고 인정했다고 보도했다. 피가로는 마크롱이 '러시아에 맞서기 위해' 우크라이나 지원을 이어가야 한다고 호소했다고 전했다.",
+     "stances": [
+      {
+       "source": "liberation",
+       "text": "리베라시옹은 '모든 걸 이루진 못했다'는 자인을 제목에 함께 넣고, 지난 10년 신년사를 위기와 함께 되돌아봤다."
+      },
+      {
+       "source": "echos",
+       "text": "레제코는 노란조끼·연금·코로나·우크라이나 등 마크롱의 아홉 차례 신년사를 흔든 위기를 정리했다."
+      },
+      {
+       "source": "figaro",
+       "text": "피가로는 우크라이나 지원 호소를 앞세웠고, '혼란스러운 임기'라는 표현으로 10년을 평가했다."
+      }
+     ],
+     "links": [
+      {
+       "source": "liberation",
+       "title": "마크롱 대통령 \"프랑스 더 강해졌다\"…\"모든 것을 이루진 못해\" 고별 신년사",
+       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNV1gtaVVYSTNrV3JfaEFQaFdlMkRucy1naEtseHJGN2tLTnUyMUxSaTBjRnk0UkItNUdXYUE2RzhtYnZBclMyRlo3WFpWc0g3S0c0NnZxY2dhb1h1LTQzQkc5Ulh0SEtPcXBMV05GTXZ4b1JoWEhfMEFiVzBCdFI3TnN3ckFsdDR0UEZxV3prVW4wcDYzSHZvWkNBSjlVeVJpZjVRdGt3NGd2dTZTSWU5M1plQWNFLUxkMENmbklRa0p2MkxvOTM1X01IWF8zSGxwSEQ3LXlFbDZpZk8yZjlSdjFGcFR3T3RKMlpuXy1FTE9zOENxTFRFYUVvX3dlLVQ4Z2JQVkNfU0xIZmg1V1E?oc=5"
+      },
+      {
+       "source": "figaro",
+       "title": "마크롱 \"러시아에 맞서기 위해 우크라이나 지원 지속해야\" 주장",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNOThuX1VqSjBFQXdoUGhQTzFlS1lqWmxvQUdtWHMwRjhkR3JzREd0RmtrQmZCWVBLRkpnbkYtbmFsd0RoeUZxaV9YM2ZtUDZVT0tNVi16X1BUdm84YUt1NGhZOEZuYkRzOU9qdmhLbVpOb3hvSzdTYmQzZnBZYl9CdWNpY3B6aUFtanhRMzNSWlJQUkQ0eDNpZEVwMzZjRmRGVEFEM0lOR2tNUWZ0b1AxdklKSjM1NUFQZVJHT1lZN282WEFmcldxbWxWa0xxdEhDZmc?oc=5"
+      },
+      {
+       "source": "echos",
+       "title": "'노란조끼', 연금개혁, 코로나, 우크라이나…2017년 이후 마크롱 신년사 아홉 차례를 흔든 위기들",
+       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPZURjMGJrV202VFozRm5na2VjTF8zdWF2OS1nbkVTOUNEUUtUTmZtNXFxeWdSeVNEc2JseGFyUDdkZW5BM210bGh2dW54czZMNlVrdkt0OERibk5xZTdBVVlhZkxaVC1CRWNubW1rNmkxYnBkVWhOdVhxRmpYQ3FmMzA0YlV5aUpPeEFPMXh4dTVHenFOUVhpX3c5dTJ5aEp0eDVJc29vQ0tWaUU1cmxDbzdnaGZCMmRKUU1aaVdaZ3FfYWVEUVRTbnBUcXEyM0M2NlYxRnl6aFhqVWMyZ0xUU3lsMzl5VEtldEN3Z2NCVEg1cnZWbGZnbXk0WEhhVC1xckVUWU0wRE91c1hCNFE?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "국세청·France Titres 사이트 중단…공공기관 사이버 공격 계속",
+     "status": "cont",
+     "change": "국세청 사이트 접속 불가, France Titres 데이터 유출",
+     "keys": [
+      "사이버 공격",
+      "국세청",
+      "공공 사이트"
+     ],
+     "what": "레제코는 국세청 웹사이트가 접속 불가 상태가 됐다며 파르쿠르쉽·국회·운전면허 등 공공서비스 사이트를 겨냥한 공격이 잇따른다고 보도했다. 피가로는 신분증·면허 발급 사이트 France Titres가 데이터 탈취 뒤 중단됐다고 전했다.",
+     "stances": [
+      {
+       "source": "liberation",
+       "text": "리베라시옹의 최근 수집 제목에는 새 피해가 나오지 않았고, 앞서 르코르뉘 총리의 '일시 중단 감수' 경고를 전했다."
+      },
+      {
+       "source": "echos",
+       "text": "레제코는 '악재가 계속된다'며 공공서비스 피해 목록을 제목에 나열했다."
+      },
+      {
+       "source": "figaro",
+       "text": "피가로는 데이터 유출과 함께 '해킹된 기업 주장대로 은행 정보가 정말 안전한가'를 따졌다."
+      }
+     ],
+     "links": [
+      {
+       "source": "echos",
+       "title": "사이버 공격 연이어… 프랑스 국세청 웹사이트 접속 불가, 악재 계속",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUUVkRW9POS1qUWZLYVpLeDZXMldiVHF3ejNjdm55eHFmTk1WcjM1ZmtZak9ZbEFEYXN2TmJxeGJLU1FXVjcwOTR3M3hJMU5lV21BbmNnRUNFNUtzR25SelBIb1VLX3ZEM2d6LU9YQm5BVGpseDA4bUtZRkRQVWlsMnlSNXN2RmR2M1R0X0F6RE14QzZPdVRPYTFSdERHUVZ3c1FZVFEtTWtGXzYxcWI3bGY1eFluZnA1eTZCUzRaV2JqeUIyekJPUA?oc=5"
+      },
+      {
+       "source": "echos",
+       "title": "파르쿠르쉽·세무·국회·운전면허… 공공서비스 사이트 사이버 공격 잇따라",
+       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOa1N4Y2NFYU1sU1JEZTY3RlRsYVgxZUQxX2tpVWd6V1paaFdYdTU2OF9kSXY5Tkcta3g5VWlIX1RjTllNOUVJTlhrQy1reWtyZURKNzdvOWNSa3dnZ3c2SFpUeVVJUzd4dUYyam8xb3N0UXhUQjFzWENrMjd4alJLSHhPLVl6YXZ3R1NpcllMb1h4SU9JalVvV1RSdWt6VWV2aVJOa3ZQRUpIbGxYV1pnUVJCcFBkYUFxTWJFLUhGSWswQ2VGWHBOaC03alcyclBETWxRN09wYk9fbkJENnlBUzVkanhYU2FELVNoakxBUUtRN1Y5aW9ReW51VmtiUEpWS3JhVGFPNkE?oc=5"
+      },
+      {
+       "source": "figaro",
+       "title": "사이버 공격 여파… 프랑스 행정서비스 사이트 'France Titres' 중단, 데이터 유출",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUjBycV82WWJ6ZWt2Wi1LUjl3X2FpYTZ4SFRNYUdFVi1EV0ZEN3JQOGhlZjA1MzdoOHRxNjNJbmZKMmtJcEQwOW9LYnBqeW94dkdfcGlOODM5bThtMGxzMTlXcFZESjZsUzJNMnRPa0F0TUN3dHRaeHlYbG83Rk1PQy1TdkZnbS1tOWQ3dXIxTkNDLVhoeVA1bFZZSTBJRWpad005QkNENWRZbWk1LWxNU3ZTNWxhdF9Zc0tGSzc2U21XLUE?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "응급의료 종사자, 1월 4일부터 '기간 무제한' 전국 파업 예고",
+     "status": "new",
+     "keys": [
+      "응급의료",
+      "전국 파업",
+      "1월 4일"
+     ],
+     "what": "피가로와 리베라시옹은 프랑스 응급의료 단체 사뮈-위르장스 드 프랑스가 1월 4일부터 기간 제한 없는 전국 파업을 요구했다고 보도했다. 리베라시옹은 성탄 무렵 둔화한 독감 유행이 새 학기에 다시 번질 수 있다는 병원 우려도 전했다.",
+     "stances": [
+      {
+       "source": "liberation",
+       "text": "리베라시옹은 파업 개시일을 제목에 넣고 독감 재유행 우려와 함께 다뤘다."
+      },
+      {
+       "source": "echos",
+       "text": "레제코의 수집 제목에는 응급의료 파업이 나오지 않았다."
+      },
+      {
+       "source": "figaro",
+       "text": "피가로는 '기간 무제한'이라는 표현을 따옴표로 강조했다."
+      }
+     ],
+     "links": [
+      {
+       "source": "figaro",
+       "title": "프랑스 응급의료 종사자 단체, 1월 4일부터 '기간 무제한' 전국 총파업 예고",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTGxfNWY2MjV1Tml2VHFxeERqZmZoTjBMYnlpWjFDSlEzUFlQbHlnT3JaMUFBc1R3NzlRQzBCY3pMWjRKd3BKWXowWHhXNDNxSjJ0T3lNNVZCaWp1VUFmLWVDVG9XLWZDbkk2eS1WZ0c1OG9vQmxZcUNESWItcVNSdjdsckJSQ00zekt5Y090OVFjcm9Xb2s3YjllcG5sS1JrUUJLNXA2VDUtU0ZBczMyTkRHNm0wcFUxcGZTa1FnRXIwZVFzRzBTQlYzajBTM2xPT0ZmWmRDZFFTSDg?oc=5"
+      },
+      {
+       "source": "liberation",
+       "title": "사무-에르장스 드 프랑스(Samu-Ergences de France)는 1월 4일부터 전국적인 파업을 촉구했다.",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQ21IcHpycEFFQXZaRjBHYndpUVJ5VEE1QnFmdHhLUTEzQTdkZEVBcFpScGR4cjJqcVpwYy13VU5uZFJ2bEVaeURsZ1dMNUU3TGRMNlNVUEtub00tWGljVHNIcmpERmI3U1YzZDhWLVRNM1Y3aWE1NlA3NkNaLTBQQmdQNGNfZHdPdDR1WlZZSVVmaTlvUDZ0QTFsbF9mOHBoQ04wVW5vX2ZEdkljUDZKb0lQWVc0Z3lwQVBIeno5UEpEbEdUMUktTWRpZGhOd2NTVFRfTXlSRDFMWloxTmxmd0ZWQlE?oc=5"
+      },
+      {
+       "source": "liberation",
+       "title": "크리스마스 무렵 독감 유행 둔화… 새 학기 병원 재유행 우려",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZk03a1p6cWxsYTJqTU9lNWVQMURHX29GVUUwcDY0ay1Pcl9sVWZpYnVpX20zaWF3TVdqaVJuNnQxTjRReUtYQ1ppNEN2RW5ZVFNNRzVMMFJYMXZnLUl1SlU0N3A0U1loVFBGbHVmOS01YlRYX3REUGpBc1FFNlBvd05Mcm92SG5qcGxXRmRqVzlPQXdnbTdJU1djd00xOWFOczFkQlVyaVkzRGt1cnlXVk9LdW5Pc3NrR3BiUmNrREwwQklqcE9FQzhCay03aUpUREtyaWVVY0Z6ZHpvWnJ3aVRNVkJ6RW9PaFBsV0EzYWpqZVo1THU3cg?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "issues": [
+    {
+     "title": "이란, 미 재공습 경고…이스라엘 확전 대비",
+     "status": "new",
+     "keys": [
+      "이란",
+      "재공습",
+      "호르무즈"
+     ],
+     "what": "하아레츠는 이란이 미국의 재공습에 경고했고 이스라엘은 확전 가능성에 대비하고 있다고 보도했다. 이란 혁명수비대 고위 지휘관은 '베네수엘라·이라크식 시나리오로 이란을 굴복시킬 수 없다'고 했고, 이란 해군은 미국 지시를 따른 유조선 5척이 호르무즈에서 불탔다고 주장했다.",
+     "stances": [
+      {
+       "source": "aljazeera",
+       "text": "알자지라의 수집 제목에는 미국의 재공습 검토가 나오지 않았다."
+      },
+      {
+       "source": "haaretz",
+       "text": "하아레츠는 이란의 경고와 이스라엘의 '확전 대비'를 함께 제목에 올리고, 분석 기사로 재공습 신호를 짚었다."
+      },
+      {
+       "source": "presstv",
+       "text": "프레스TV는 '무릎 꿇릴 수 없다'는 혁명수비대 발언과 '미국 지시를 따른' 유조선 화재를 부각했다."
+      },
+      {
+       "source": "asharq",
+       "text": "아샤르크는 이란 대신 미국 공습 뒤 중국의 쿠바 경제 지원이 시험대에 올랐다는 기사를 냈다."
+      }
+     ],
+     "links": [
+      {
+       "source": "haaretz",
+       "title": "이란, 미국의 재공습 경고…이스라엘 확전 대비 태세",
+       "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPWWlxdEd4czZGanRFVVduODdNN2Z1cVVteU9BMk9OWmEwb3RaWmhQMGNxR1ZsakFjLUZPWEFqdkdweFJrQTdndHBidWdqQzljSGpBMUIxUUZsbVpJWXlzRF9zQ1I5dllrZUlvWlZqNXR4NlNISnpkOGNOeE5WdXVRamxMUXl5bTJmY0I4U2JsVFN3VmU4SUsyWFVfQnFHckpiS3RDVW51aXBmdmhpSy1obEZMY0pScjd6U29IbC0yRG9yN2htaEFfRkxHcTJaeFR6aGQ2UjVfSHRLN2xLalRmOHR3dGVnWWN5YVdOUHhlWjhvMWZxNWxsOU1VenM0aUU4cUIxOG1UU0xmazFYT0kyWG9VdnpZQ0hNX3c?oc=5"
+      },
+      {
+       "source": "presstv",
+       "title": "이란, 베네수엘라·이라크식 시나리오로 무릎 꿇릴 수 없어: 혁명수비대 고위 지휘관",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQeVE3aUFxZjg3aWhJNDEzV3hvajlXbHlwaHpmdEJFdXZYNUMzZEc2NkVGVUltQVdqaVpRanQ0blBrTk9zWmlmbnBRTzd5MGo3dHNZWHVpN2J6QzVNQTliR0tuRUEwbXlqa3BTY3Z3LW1EZ3ItazlpdEJybzZRTGtzVklrWWFNYjF5cmxsZmJMWHZRZ0Rod21TQ2JyUjJjVktPRHNqRWh3Z01BbUxWUkk5c2pWRkYzUnNJMjB4UGpBY1NKSFp5M3FLcVhpRHZtQlNq?oc=5"
+      },
+      {
+       "source": "presstv",
+       "title": "호르무즈 해협서 이란 해군 \"미국 지시 따른 유조선 5척 화재\" 주장",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPREk5WUtrZFB6MXo1RDIydFIzVG9QSUhHOU5xT050RTBXWUZhX1hFNG5JWVdXZV9vak84U1VndE5TWEFyZll6d3lqcHhCZzdLVTRDTHlyeUR3cVdoRHJSR1BkdEZhaDVncEJDQUp3S2xPeGJETWxuTjFVQV94TGZpNUJMdHVwTVlqUXpSWGpKVnpIUWlDc3JnTkJMeng4ZDFMQ25Kamk0SXpxOERDc2h3ZUNJd3Z2dHJibDRxNGlPTUloRnFz?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "이라크 '알자이디, 이란 연계 무장단체와 협상 진전'",
+     "status": "new",
+     "keys": [
+      "이라크",
+      "알자이디",
+      "무장단체"
+     ],
+     "what": "알자지라는 이라크가 알자이디와 이란 연계 무장단체 간 협상에서 진전이 있었다고 밝혔다고 보도했다. 이라크에서는 앞서 친이란 민병대가 미 대사관 주변 대피를 경고하며 긴장이 높아진 바 있다.",
+     "stances": [
+      {
+       "source": "aljazeera",
+       "text": "알자지라는 이라크 정부 발표를 인용해 '진전'을 제목에 담았다."
+      },
+      {
+       "source": "haaretz",
+       "text": "하아레츠는 이 협상을 다루지 않았다."
+      },
+      {
+       "source": "presstv",
+       "text": "프레스TV도 이 사안을 다루지 않았다."
+      },
+      {
+       "source": "asharq",
+       "text": "아샤르크의 수집 제목에도 나오지 않았다."
+      }
+     ],
+     "links": [
+      {
+       "source": "aljazeera",
+       "title": "이라크 \"알자이디, 이란 연계 무장단체와의 협상서 진전\" 발표",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdkNzT1phQS1JOHgtejJxaE5SRFlDS3ZwY1dGTE5UUEt0SXZwMUtGV2gwMEswSWVLVWZyUnh1ZS1rOTlfLUdYMmRVcndiN2J2Z1cwNkVKdHptOW0wdGRMNFA5VnhDYndfUWoteVZnaktJcTdEdkczMVNlTzV3LUlsN0RfT21aellxS01kWko0OEwyUDVGZXA2NXVRVTE5bkNESndTYzBfRFp2dXdBWk9QUjcyVGHSAboBQVVfeXFMUDNHd09JZ0V2S1V3RDZ2VmNsTVBaZm1ndGtfQkcxVVVrQ0c1OWJVZThzclVaQjQwWXdMeTYwU0hCVG4xX2RkMHcwQTY2NXM4WUFtdzAtaTBnQ29XSW5wX2FVU3pXalQ5QnYxT2U0Nm1WY2tTYktsejJmcFFGVmFDOHAtODF2eHdrbzhzZzl6ZmVWZU1pSDZjWExfdUdReC1iLTB0N19pVkw4aC01S0lIdHlSWVJ4eUVXREV3?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "이스라엘군, 레바논 트리폴리서 헤즈볼라 무기 실은 버스 공격",
+     "status": "new",
+     "keys": [
+      "트리폴리",
+      "헤즈볼라",
+      "이스라엘군"
+     ],
+     "what": "하아레츠는 이스라엘군이 레바논 북부 트리폴리에서 헤즈볼라 무기를 실은 버스를 공격했다고 밝혔다고 보도했다. 이스라엘은 최근 헤즈볼라 군사 책임자를 살해한 뒤 레바논 깊숙이 공습을 이어왔다.",
+     "stances": [
+      {
+       "source": "aljazeera",
+       "text": "알자지라의 수집 제목에는 트리폴리 공격이 나오지 않았다."
+      },
+      {
+       "source": "haaretz",
+       "text": "하아레츠는 '이스라엘군이 밝혔다'는 형식으로 군 발표를 전했다."
+      },
+      {
+       "source": "presstv",
+       "text": "프레스TV는 이 공격 대신 이스라엘이 암살했다는 이란 과학자 아내의 발언을 전했다."
+      }
+     ],
+     "links": [
+      {
+       "source": "haaretz",
+       "title": "IDF는 북레바논 트리폴리에서 헤즈볼라 무기를 실은 버스를 공격했다고 밝혔습니다.",
+       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNVjMtU1lTdzVuWHZoTXdpcU0wWjR5Ymdhb3JtYlN0X3pZTFJuQ0prWlRzalZydXpFWjZjT0tNdzZpUjFHUG94R09mc2lvM0Z2dTZHV3Q1RzY0LVloRmlKdGpsc1o0b0Z0bk1oQmpCeEgxbXR0M1lvWm5icFNNM3lSTk5jVDlna185VHpjcE1hcEVYLVVNekcwNlBvQzRza3dDZUhkc0NGTjJGOGEwRVpmZ1ozaF9FOGZna05BY28zTlgyNmlEcjY3ZDdhTkNmaDRUTlZydndpUlhyYk1lUHMyVk54NGhBZEFqS3RFMldsek5lZjdVZ0lfX1NRSlpyMUJYQXVFMDktTFlwMGktcHNWNHd3LXVrOXRKN01sSnNwTFU3Zw?oc=5"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "in",
+   "issues": [
+    {
+     "title": "새 GDP 통계 엇갈린 해석…'모디 1기 성장 최저' vs '코로나 후 11.2%'",
+     "status": "new",
+     "keys": [
+      "GDP 개편",
+      "모디 1기",
+      "재정적자"
+     ],
+     "what": "더힌두는 새 정부 통계에서 모디 총리 1기의 평균 성장률이 1999년 이후 가장 낮았던 것으로 나타났다고 보도했다. 자그란은 같은 시기 발표를 두고 코로나 이후 평균 GDP 성장률이 8.6%에서 11.2%로 높아졌다고 전했고, 이코노믹타임스는 4~11월 재정적자가 연간 목표의 63.2%였다고 보도했다.",
+     "stances": [
+      {
+       "source": "jagran",
+       "text": "자그란은 '코로나 이후 예상보다 빠른 반등'과 11.2%라는 숫자를 앞세웠다."
+      },
+      {
+       "source": "hindu",
+       "text": "더힌두는 '1999년 이후 최저'라는 모디 1기 성적을 제목으로 삼았다."
+      },
+      {
+       "source": "republic",
+       "text": "리퍼블릭의 수집 제목에는 새 GDP 통계가 나오지 않았다."
+      },
+      {
+       "source": "wire",
+       "text": "와이어는 통계 대신 2026년 인도 정치의 여섯 가지 특징을 정리했다."
+      },
+      {
+       "source": "et",
+       "text": "이코노믹타임스는 재정적자 진도율 63.2%를 전했다."
+      }
+     ],
+     "links": [
+      {
+       "source": "hindu",
+       "title": "모디 1기 평균 성장률, 1999년 이후 최저… 새 정부 통계 공개",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQ2Z1XzNUT1ducHVkQ2QxMzNoQkFmUC1fU2VBWWp5MVZQMTltNWI0dWpZcU8yaUl4R3N3Q0YwZnFFYnBWQURVQl9od3pEYi1BeEZ5WHA4eEtTaVZ2S0RXMldYd2swcG51X2tOVjBBeThxSldsQjRzQ1QzUjdFaTljTVNiUzFiZU5JdTQ0VzBNeFB6ZS1KdnlGTkxuU0xOejRVUHNVaE5LbkVpTzZLQmhQZVpxTzNuTkgweDBxYWVQb2d0YXpYNUtjQWFGV0Jhc3VseGRUdzloc0o?oc=5"
+      },
+      {
+       "source": "jagran",
+       "title": "코로나 이후 인도 평균 GDP 성장률 8.6%→11.2%로 상향",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZ2lTQXZmXy1zZldjbVRrelBhb1hFeGZtcDhOMUxYUWxySW1hWlZUazZJb3JGZ2hKN0pJR01JaEd3a1htcXBHVDVGNHVlSkF1dUlSc0Q5T0tVTHFTSk1GeWpCMDNIRjBkem1qVlE0OXJfTkRnSW1hLTFHMU9uRHhqV0d3d29GRldyS29NLWZIWlltZHpJUDdNQmY3UzJ3d2JTbVJJcE9va0wzRkhBYWRUUGZVZV95TnNzT3R3Yw?oc=5"
+      },
+      {
+       "source": "et",
+       "title": "인도 4~11월 재정적자, 2026~27회계연도 목표치의 63.2% 기록",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQbVdLUTBvd1BYTE9BZF9JUnlWZUp1UTdvSzVkWDFlYWxGblVnOEdibE9DWm5DQ3lfa1FKSkF0Y1B2RGd3TTczeW9CWGFNbV93MFNOZzhDdEYzb3dhRFJGODlYcmxNN21SUjE2T1FsWVZ0em1ZUFpiQmxtOURfRG5yakFibXVsRVpBUUZFdXp3aVdHaUhDU0J2UnVNSWN4VTZ1dlpvTXVRY0kydzhXYjJtY0ZISG9fZzZOVDRfSFNzeENzdllyQjRVYzk1ZG10QdIB0wFBVV95cUxQdktleFNsWFlZcjM1bGRjNG5VREJ1Qy1Cc3M1cFdnRElvRkxuSXpwMzRDcWZiTm5XVUNKZExXd3ctajRXN2hBWU8xbXllNnVxRWtfMVdGY2NUQTNabllDdHFDRDQ0djBHMENISWtHc3Zmb0JnOF9PTlpIS25mc0Q1NWJNYUMyblpXVFNsa2xLV0ZOZUl6LU5FRVBRV0VWcGFETG5hMVI0cGFrcVlNWU9DZGFiVEszc3ljUDNQNkhWWFM2cmtZMWFKX0gwelhYbVdHMFU0?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "미 보고서 '중국의 파키스탄 지원·야를룽창포 댐이 인도 관계 훼손'",
+     "status": "new",
+     "keys": [
+      "미국 보고서",
+      "야를룽창포 댐",
+      "파키스탄"
+     ],
+     "what": "더힌두는 미국 보고서가 중국의 파키스탄 지원과 야를룽창포강 댐 건설이 인도와의 관계 개선 노력을 훼손하고 있다고 지적했다고 보도했다. 야를룽창포는 인도로 흘러드는 브라마푸트라강의 상류다.",
+     "stances": [
+      {
+       "source": "jagran",
+       "text": "자그란의 수집 제목에는 이 보고서가 나오지 않았다."
+      },
+      {
+       "source": "hindu",
+       "text": "더힌두는 보고서가 꼽은 두 가지 요인을 제목에 그대로 담았다."
+      },
+      {
+       "source": "republic",
+       "text": "리퍼블릭은 보고서 대신 델리 USDT 사기 사건의 '중국 연계' 의혹을 부각했다."
+      },
+      {
+       "source": "wire",
+       "text": "와이어도 이 보고서를 다루지 않았다."
+      }
+     ],
+     "links": [
+      {
+       "source": "hindu",
+       "title": "미 보고서 \"중국의 파키스탄 지원·야루짱포 댐, 인도와의 관계 개선 노력 훼손\"",
+       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOR0xXbGRWM0RnaUFSZDdoaWYxeWR2RjlEaVgxY1NXaVJ4cERrZDNPcmZidF9yLTFPRXM2WHZPRExXMV9sRmE3Z3ExRzBhSzFOWTlDNi1yazRqanpUT1hnTVBUTENvS01KNVhYM0RmWVU0SE90UldUbnFlald0cng0UWpKMlREaXhPV3BlbzR4NXVqdmVjVWI2aFI3di1oc3pKMERyWlcySHNGb0l2OGVUdmhhVk9FSWMtVUc3am1WdDZraEc1ckdyMHN4UmNscWI5ZjJwVF92RHNNcVJFQWRDbzVLWnVHNTJlT1ZBZmRoQ0lCd0JFYmhv0gH-AUFVX3lxTFBpZlNnQU13aWh1WjlPbU9lNHpNMzJ3NFlUeDZrSVA5Y3E0WFphOTZSdUJIa0RzV19jYjVqZ2FFNC1MWFJnaG94S0lpNUJPdmVKT3BzUV94NkZsbk9fUXVLNHRDV2U0c1Zob1pWd1lnTXhBY2g1Vi1FcWdJVG9rc3dGell6dlhwVEJWVHk5VzRnc0lzT3doN2lpWWVmTTFYbWVkamYzdGNsNmtoempKUnR2X19FUml6cHZYNFNNajRzZUp2NWNXYVVwRk5qbTdsb00yVWJjcmh1NmNoX1l1eWtjSzNORkw5ZVg3bFlwNHRxZ3B2Wkp2SGR0NFJkWVhB?oc=5"
+      },
+      {
+       "source": "republic",
+       "title": "중국 연계 8000억 루피 USDT 사기? 델리 피의자, 중국인과 접촉 정황",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWVY1bEctUzBkOHlrb3NNM2xaZ1BIZDlCdFNjQXdPMGFWT05LY1BPUEtiazJXdzg2RmJneDdQNkxJMlNkbXhPdnQ0ampmQ3NOZFZ3RmxvdWVmMGVIX0lrbkZkQlVOR0xoZnpSNzNKUG5WdUVUMnhiNWk2SXZTYS1aS2hIanV1U3E0U2UzV0NhS2RTTEpRQms4SmdweFdRY1VDUWNWSnJoS0RYUm1iR3J5NlNvRXVqMlhTaFMyWm9jWWFuU05uOXE3MldXRUJ3WTl0cV9mc21YTXd6d9IB3wFBVV95cUxQdksyZ3RnT0VrZkU3dUhCSHJvZzc3dHFRRXN2THp6MTlIRENaVXhoX0tBZUprZUJKZG43WEFaZGtLc0RDTUljZWxwcnctajAzaGZvOWFBWXVLa2tQTmFsUC1OT1lWc2N1VE5VNW4zMWtCTTBkZ2g5djZsX3gtZEwyaFBXaUh4eWZjSkJfY2g2aUxoZTJRU1dJQ1c4bUo1alQ0LWtLMjh2SFdjNjdhVHRHNC1IQjRmZXFGNU5abUJQTEVWQjg0LTJmM1luS3JYcHJlRDZ0WE9DRWdsVHI5TVhR?oc=5"
+      }
+     ]
+    },
+    {
+     "title": "델리 UCC(통일민법) 시행 결정…BJP '무슬림 여성에 이득'",
+     "status": "new",
+     "keys": [
+      "UCC",
+      "델리",
+      "BJP"
+     ],
+     "what": "자그란은 델리의 통일민법(UCC) 시행 결정을 BJP가 환영하며 무슬림 여성에게 이득이 될 것이라고 했다고 보도했다. 통일민법은 종교별로 다른 혼인·상속 규정을 하나로 묶는 제도다.",
+     "stances": [
+      {
+       "source": "jagran",
+       "text": "자그란은 BJP의 '무슬림 여성 이득' 주장을 제목에 그대로 옮겼다."
+      },
+      {
+       "source": "hindu",
+       "text": "더힌두의 수집 제목에는 이 결정이 나오지 않았다."
+      },
+      {
+       "source": "republic",
+       "text": "리퍼블릭도 이 결정을 다루지 않았다."
+      },
+      {
+       "source": "wire",
+       "text": "와이어도 다루지 않았다."
+      }
+     ],
+     "links": [
+      {
+       "source": "jagran",
+       "title": "델리 UCC 시행 결정에 BJP \"무슬림 여성에게 이득\" 환영",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVEVIYUszTEwyUWhnZ0FGSFZiTE9VUWF3bThXZWtYbkFhUXlJTmJQRXZoRjhoWFBhdWM2SlJwdkhmYU1yZGhRUnFtc2lrUGpDN3A5N0d6N25VUDF6S1BnbTFJTUprbE9iTlRjX1o3QTg2YVNRQUJ0dDJUZ2NTS18zUUFZRmZXSklSOFhDeGtpbnZFUlNZemJ6c1hMbTlIRnE3Z3NVSWJkeG5adDUzUGo0?oc=5"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
