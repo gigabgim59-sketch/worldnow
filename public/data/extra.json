@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T17:28:16.751Z",
+ "generatedAt": "2027-01-01T21:21:16.860Z",
  "quotes": [
   {
    "code": "KS11",
@@ -43,6 +43,17 @@
  ],
  "econ": [
   {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "26年末の韓国SKとサムスン株安 目標株価引き下げに動揺、米規制の影",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sYmR4WVNrTlJVZnVzUEVLZ3BmcXZBOEprVGxxbGMtYVdkOHFLRjhGdnhQbnJibWdxbGRMcmZGdzFyRDVyMVdFZW9YOUM5TzU5UVlJOHpBZWxFQk5LY1NjNXRaR1lFMk5ONXhIMg?oc=5",
+   "date": "2027-01-01T19:30:00.000Z",
+   "titleKo": "26년 말 한국 SK·삼성 주가 하락, 목표주가 하향에 동요…미국 규제 영향 주목",
+   "tr": "claude"
+  },
+  {
    "source": "mk",
    "outlet": "매일경제",
    "country": "한국",
@@ -73,6 +84,16 @@
    "date": "2027-01-01T15:16:47.000Z",
    "titleKo": "D.E. 쇼의 멀티전략 헤지펀드, 2026년 최대 35.5% 급등",
    "tr": "claude"
+  },
+  {
+   "source": "mk",
+   "outlet": "매일경제",
+   "country": "한국",
+   "lang": "ko",
+   "title": "증시 급락에 예탁금 100조 하회…강제처분 주식 하루 900억 급증",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBVVHRrNG1yZHVOUHgxNmpyOFNOcklsMmlnYVh5OFBUVm94OWJxRUtyRXgzOUZzUkdCcmg2bEVlNFp0dkU4eEZ3YUp0TzB6dElyaXc?oc=5",
+   "date": "2027-01-01T15:11:15.000Z",
+   "titleKo": "증시 급락에 예탁금 100조 하회…강제처분 주식 하루 900억 급증"
   },
   {
    "source": "cnbc",
@@ -441,16 +462,6 @@
    "titleKo": "긴축·AI 수익성에 갈린 월가…美 증시 전망 ‘극과 극’"
   },
   {
-   "source": "mk",
-   "outlet": "매일경제",
-   "country": "한국",
-   "lang": "ko",
-   "title": "반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9jeDVUN0MySktRZE81N0FRYmtQb2JoQXY0SEtXcDl1REVpQ3dpeU1LZFpvRVlmVnZBTkxSNVp2OXR5Q1FtT1FremMzQkpocnZKb2c?oc=5",
-   "date": "2027-01-01T02:14:45.000Z",
-   "titleKo": "반도체가 쏘아올린 수출 1조2천억달러…새해에도 이어지나"
-  },
-  {
    "source": "infomax",
    "outlet": "연합인포맥스",
    "country": "한국",
@@ -760,6 +771,17 @@
    "outlet": "니혼게이자이",
    "country": "일본",
    "lang": "ja",
+   "title": "日本株ADR31日、全面安 みずほFGの下げ目立つ",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92MzFHWjR5TmREZzY1QVY5TUJ6bmY2UnlHMVVsN2lEaHQxYlZnUFl2N3M0MjQzUldwMTVLWGc5OGVQeURFd0RSQ3RteXJsNkQtLXlIdFFLMU5sWE5JVHRabzZNTlF6bzM2Q09Mcg?oc=5",
+   "date": "2026-12-31T21:16:09.000Z",
+   "titleKo": "일본 주식 ADR 31일 전면 하락…미즈호FG 낙폭 두드러져",
+   "tr": "claude"
+  },
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
    "title": "NY商品、原油反発 米イランの衝突再燃を警戒 金も反発",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1QkxFdk95aVlNY1dkZzZFSi1QdEUzTzFFbDhkTTJBSDNhTFl2Mnd1VkI5X21NUWxqZUdkdVNWZDV5aTRnUGhhODB6M1BwRXBNNWR3cUhOX3ZhQ1NFTVVkaTFEYjlYR3F1Qm5sZA?oc=5",
    "date": "2026-12-31T21:14:52.000Z",
@@ -902,6 +924,17 @@
    "outlet": "CNBC",
    "country": "미국",
    "lang": "en",
+   "title": "Ariel Investments' Charles Bobrinskoy 'cautiously optimistic' on gold",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0ozOHlGc3lCN2xxaHhvcV9SOHlobkwzM1NKdlRBc2lKanNObVRndUVqdXNNMF9kdlQ1WTlUSW4yVHY0SE9pbzJqb3hrWGZzLW1XVXFUTXl5ODhXalp0LXBXMGEyQlNHdFMzS0hVaHZ0UFE2anFncUMyS254S2dUWWFGX2NtWmY0ME1pdzd6aklTV3k0WnZiWG1STzJzRWlQckxuQlNkLVJLZjlaa2c?oc=5",
+   "date": "2026-12-31T18:51:00.000Z",
+   "titleKo": "애리얼 인베스트먼츠 찰스 보브린스코이 \"금에 대해 신중한 낙관\"",
+   "tr": "claude"
+  },
+  {
+   "source": "cnbc",
+   "outlet": "CNBC",
+   "country": "미국",
+   "lang": "en",
    "title": "Investor Dan Niles likes these four stocks in 2027 — and cash. Here's why",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa3JXZE9VeDJrdUdEN3haX0g0U1prWmRCeWZ1QzVmUTJ1QTh4UUFObWNCWXB4WGFwblA2RFBrMlEwc2RHQ01oLVBkTnNvOHdSMnQ2LUU5ZlE0TGxzM3U4dGJkXzVfOVhWSjc0blhIUjB6Z0hVbms2UndnN1ZqVm9kMzJaRWxKb2hDcnhZZG01VGZGdFRDdmhVUDVMWmJGWlowWWxr?oc=5",
    "date": "2026-12-31T18:47:50.000Z",
@@ -975,17 +1008,6 @@
    "tr": "claude"
   },
   {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "決算:日経平均、経営者の65%が「最高値更新」予想 AI投資や賃上げに期待",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qTVdGYnJ5ODVKaDNrejV1SDZwYWdia294LUh2dXdpcmJ3LVowelhyNEdTSGJtaGpnWU5vSlN6aXVweHFhTVNFd0lzb2hUOHpjT19VMzJUeDB6cjhoamRWemx1ZlFqQWhuNFJoSg?oc=5",
-   "date": "2026-12-31T17:00:00.000Z",
-   "titleKo": "실적 발표: 닛케이평균 경영자 65% \"사상 최고치 경신\" 예상, AI 투자와 임금 인상에 기대",
-   "tr": "claude"
-  },
-  {
    "source": "economist",
    "outlet": "The Economist",
    "country": "영국",
@@ -1027,28 +1049,6 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9XdU02dnB2aVZ4QWtndDB4OTBRV24zTzkzdFFaMHVsRloyUlY5ak5seUI1ZEFEYjFqVm1BbFZkb2xWNHQ4MHg1Vk1lSFRscDZNdmRiTlpMcUlwRGdCQVd3QWdsdUZraEw0VjN5S0p2eEhtLTVEYk1VQXZoMA?oc=5",
    "date": "2026-12-31T16:00:01.000Z",
    "titleKo": "조시 브라운 \"이 '통행료' 주식, 2026년 마감과 함께 돌파 중\"",
-   "tr": "claude"
-  },
-  {
-   "source": "cnbc",
-   "outlet": "CNBC",
-   "country": "미국",
-   "lang": "en",
-   "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeW40ODgtVnFyd1JYRWk0bzF2UHF1VERpQklPaFIzUXhRZ1hLSnRkWXNyWXRuZk9heHV6M0VGR1JlZHkwZi10TXJJYzBTcHBtMW5uNWpjc2c5U2hUQTB6WmV1ekpsT2tqdHd2dVJIRzlaNnNJRVBRcWNmcDdxbm9ra21XZ2tEd0xjYktVeHlkOWtWc3hid1N6ZTJ5Y2t4WWJB0gGmAUFVX3lxTE41cjAzdUFydkhINEtoVXlTNkhXQ0dFbF9WbExIQXg1cmMxODl2UF9sX3BVNUt3eVhmTTFKb0ZQcVR1UGJsVHR5SzRyR1BjcnNQRmt6ZzY5LXV4Y29oQWM1ZFN5Nk9xdDBGVFFsUG9oZEk2c1h2OUR4RHJsUFNkNVJNaDNzczQwdzZFWFRXS3I5bUdqRFgxbEdRdnAyWXpPY2RYbkNfaVE?oc=5",
-   "date": "2026-12-31T15:21:05.000Z",
-   "titleKo": "2027년 주택시장 전망: 모기지 금리, 집값, AI라는 변수",
-   "tr": "claude"
-  },
-  {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "暴れ馬相場乗りこなし、キオクシア株で利益47億円 新春10億り人調査①",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1UVjFyRENCVjNGOGtwLWZpVFZKUDNVRXhUNjVQMXpBYVE0bW83WThHWlBSdzJkWVloVWJ5MWtnSFVTaXk0bXVORmZKNTUyN0xMQWlMdDktV0JMMkFoMGtuNUFzUDBfeXJycThIVjlIWGxmbi1XRFlEdTRDRlREZw?oc=5",
-   "date": "2026-12-31T15:00:00.000Z",
-   "titleKo": "급등락 장세 올라타 키옥시아 주식으로 47억 엔 이익…신년 10억 엔 부자 조사①",
    "tr": "claude"
   },
   {
@@ -1317,6 +1317,18 @@
   }
  ],
  "ai": [
+  {
+   "source": "techcrunch",
+   "outlet": "TechCrunch",
+   "kind": "media",
+   "lang": "en",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "date": "2027-01-01T18:00:00.000Z",
+   "cat": "연구·활용",
+   "titleKo": "소셜미디어를 계속 쓴다면 피드를 되찾는 방법",
+   "tr": "claude"
+  },
   {
    "source": "verge",
    "outlet": "The Verge",
@@ -1678,18 +1690,6 @@
    "tr": "claude"
   },
   {
-   "source": "techcrunch",
-   "outlet": "TechCrunch",
-   "kind": "media",
-   "lang": "en",
-   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-   "date": "2026-12-28T20:33:01.000Z",
-   "cat": "산업·투자·반도체",
-   "titleKo": "오픈AI가 로드맵을 실행할 때: 2027년 AI 창업자를 위한 교훈 5가지",
-   "tr": "claude"
-  },
-  {
    "source": "google",
    "outlet": "Google",
    "kind": "official",
@@ -1928,18 +1928,6 @@
    "cat": "그 밖의 소식",
    "titleKo": "차세대 게임 개발의 미래",
    "tr": "claude"
-  },
-  {
-   "source": "meta",
-   "outlet": "Meta",
-   "kind": "official",
-   "lang": "en",
-   "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
-   "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
-   "date": "2026-12-18T20:00:47.000Z",
-   "cat": "그 밖의 소식",
-   "titleKo": "메타 2026년 주요 성과: 뮤즈, AI 안경, 긍정적 AI 미래 구축",
-   "tr": "claude"
   }
  ],
  "log": {
@@ -1960,7 +1948,7 @@
    "anthropic": "google 8",
    "google": "rss 4",
    "deepmind": "rss 2",
-   "meta": "rss 1",
+   "meta": "실패, 이전 0",
    "microsoft": "실패, 이전 0",
    "nvidia": "google 1",
    "techcrunch": "rss 11",
