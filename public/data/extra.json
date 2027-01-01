@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-01T21:21:16.860Z",
+ "generatedAt": "2027-01-01T21:27:02.765Z",
  "quotes": [
   {
    "code": "KS11",
@@ -1318,6 +1318,18 @@
  ],
  "ai": [
   {
+   "source": "verge",
+   "outlet": "The Verge",
+   "kind": "media",
+   "lang": "en",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "date": "2027-01-01T21:08:31.000Z",
+   "cat": "규제·사회",
+   "titleKo": "플라우드, 해커가 사용자 사적 녹음·대화 접근했을 수 있다고 밝혀",
+   "tr": "claude"
+  },
+  {
    "source": "techcrunch",
    "outlet": "TechCrunch",
    "kind": "media",
@@ -1642,18 +1654,6 @@
    "tr": "claude"
   },
   {
-   "source": "verge",
-   "outlet": "The Verge",
-   "kind": "media",
-   "lang": "en",
-   "title": "Claude’s office suite is a logical step toward workplace slopification",
-   "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-   "date": "2026-12-29T13:00:00.000Z",
-   "cat": "그 밖의 소식",
-   "titleKo": "클로드 오피스 스위트, 직장의 '슬롭화'로 가는 논리적 수순",
-   "tr": "claude"
-  },
-  {
    "source": "venturebeat",
    "outlet": "VentureBeat",
    "kind": "media",
@@ -1675,18 +1675,6 @@
    "date": "2026-12-28T22:30:28.000Z",
    "cat": "규제·사회",
    "titleKo": "2027년 AI가 근로자에게 줄 선물은 패치해야 할 보안 구멍일지도",
-   "tr": "claude"
-  },
-  {
-   "source": "techcrunch",
-   "outlet": "TechCrunch",
-   "kind": "media",
-   "lang": "en",
-   "title": "Can a word-guessing game keep AI under control?",
-   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-   "date": "2026-12-28T21:27:00.000Z",
-   "cat": "그 밖의 소식",
-   "titleKo": "단어 맞히기 게임으로 AI를 통제할 수 있을까?",
    "tr": "claude"
   },
   {
@@ -1951,7 +1939,7 @@
    "meta": "실패, 이전 0",
    "microsoft": "실패, 이전 0",
    "nvidia": "google 1",
-   "techcrunch": "rss 11",
+   "techcrunch": "rss 10",
    "verge": "rss 10",
    "mittr": "google 1",
    "ars": "rss 1",
