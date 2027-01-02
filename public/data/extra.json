@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-02T13:40:55.272Z",
+ "generatedAt": "2027-01-02T14:30:19.085Z",
  "quotes": [
   {
    "code": "KS11",
@@ -43,12 +43,34 @@
  ],
  "econ": [
   {
+   "source": "wsj",
+   "outlet": "WSJ",
+   "country": "미국",
+   "lang": "en",
+   "title": "New Bank Lending to Eurozone Businesses Jumped in November",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWHB6cW5XdTlrS0N4WFhJdFJpV0Vqc2NKU3hjSUZvbV9GWVZZUm4ycjRreWczN0d0NExlZG40cXc4SDRyaXJDcVVHQWp4YlhEci1tSXE5SThpOHd6TXRoREdUU2EzbWw2a0J2eEtqR19wOFhndXNfQkJfMTh2emFGWWZiblVyQmMyUE5DZ2xlOFNmOG9RZllVdDJaMmFoc253YndtSA?oc=5",
+   "date": "2027-01-02T14:00:58.000Z",
+   "titleKo": "11월 유로존 기업 대출 신규 취급액 급증",
+   "tr": "claude"
+  },
+  {
+   "source": "cnbc",
+   "outlet": "CNBC",
+   "country": "미국",
+   "lang": "en",
+   "title": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXJ1Y21MMmQ5QW5IVjVmd1M1bUxoVlR5RFZoOVo5LWY0WUt5aVI2ZkZ3a0ZBbGZkVkFibEhpMk93bGN0b0NCSlVHLWtRYnlMNFVGeWFhSmFNenhjazFNSnlRZ0p2ZmxMZEVwd2lrSkV4TjJtNXR0RURQUlVyenpybnlCSndEaF9vdWtDX2RVZVZlejl2NTFadERuNzI2MUdL0gGmAUFVX3lxTFBBdFFoMU9lRGFVRjQyWWFsb3NZbW56Ulo5STQ1X2d3NWRuRmo1TTlpaWF5U09YNmh6bjI0V0FvZE1iWlRVaFZ3T2I3RHpnSmZyRjRHX0lXTkEzeHZFWmtZUWliejZkbGNjSjlxTVpBRXdhdDFMVjFzbG1mckk4M1RVYmN6SXNKVG9FR2QtQjNfOGZkQ29LUzFISTNOMXRZemFIcXo3b1E?oc=5",
+   "date": "2027-01-02T13:24:12.000Z",
+   "titleKo": "버크셔, 2026년 S&P 500 대비 4년 만에 최대 격차로 앞서",
+   "tr": "claude"
+  },
+  {
    "source": "mk",
    "outlet": "매일경제",
    "country": "한국",
    "lang": "ko",
    "title": "“누가 뭐래도 주식보단 부동산?”…광교 집주인 vs 증시 투자자 자산 보니",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jNl9aYTFtczBKNnNFRS1MQXdzUzVkTjBVTTZ1X3BaRlVSQ0dHak1lLWJ1NDNHbkpsRW93MnVxUWxSX3FMdGtFZ1Qwc1BDaV9EQWc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lWU52bV9qZkg1QV9UQ0tLVndfSFV5UDQ3bVJzMGhiS0Zya2VEbkpCbWpXZmFFX0I1Vlc4bUg3eWRyS2t5cUNVOFJkVmN4cVljQXJYQQ?oc=5",
    "date": "2027-01-02T12:14:57.000Z",
    "titleKo": "“누가 뭐래도 주식보단 부동산?”…광교 집주인 vs 증시 투자자 자산 보니"
   },
@@ -161,10 +183,10 @@
    "outlet": "Bloomberg",
    "country": "미국",
    "lang": "en",
-   "title": "Iran Says Will Target Gulf Oil Terminals If Ships Dock After 5pm",
+   "title": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMUxXbnE3LXB1WkRaYkRSbHZFaHA5WndaV2ItZzN5NW1TdDlVbmdoSE1FS3hqTVl6cnFtSmJrUzNjX1hNdE11Nm1vVGEwV28yQ1JhT1ZCbk82MU1Td2w4aXZFb3B5SVotcHdpdzJMTDIxVXFNTWZBeE11U2ltQVVUMWxHdU5DVGlIaW9aWTBvZS03T3ZaSzNhUDJBdTZTbC13ZUd3dkJrTzZ1Nk4xV01UeGxEamY?oc=5",
    "date": "2027-01-02T06:18:00.000Z",
-   "titleKo": "이란 \"선박이 오후 5시 이후 접안하면 걸프 산유 터미널 공격\" 경고",
+   "titleKo": "이란, 미국·이스라엘 재공격 후 걸프 산유항 위협",
    "tr": "claude"
   },
   {
@@ -178,28 +200,6 @@
    "titleKo": "다시 유조선 통제하는 이란...새해부터 유가 대란 터질지 초긴장"
   },
   {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "そごう・西武や三越伊勢丹が初売り 物価高で総菜やスイーツ福袋人気",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6NEJ4VVlUUkVNenhBMV9JZ0xMcjNQY0k4NHpxOEt3MGZLRkdneXEtUS1oYWVDZEF5ZkdXY25zM2ZyODFNVy13cXVXdVlQdTk5MUtXSlRXbkJKRC1TTlpTXzNiWXoxR0FmcmZZNA?oc=5",
-   "date": "2027-01-02T05:14:24.000Z",
-   "titleKo": "소고 세이부와 미츠코시 이세탄이 첫 판매",
-   "tr": "google"
-  },
-  {
-   "source": "ft",
-   "outlet": "Financial Times",
-   "country": "영국",
-   "lang": "en",
-   "title": "Peter Hargreaves’ Blue Whale fund to reduce Nvidia holding",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWs5S3hKY210U0JDMllwUmpWZmFvTVJyZ1VXNWR6elRkYVNHX3FwQUhIS2NuU09LWElFTWI2NzR6aEt2cjd2U0tPYk1lajY2OEFrZ1E3VklyeFozME5yekVLWkduVlBiNWlfV3FyUWt4Y2dNRUZwbXMyNFNkZFhIZ01Cc3U?oc=5",
-   "date": "2027-01-02T05:02:53.000Z",
-   "titleKo": "피터 헤그리브스의 블루웨일 펀드, 엔비디아 보유 지분 축소 예정",
-   "tr": "claude"
-  },
-  {
    "source": "ft",
    "outlet": "Financial Times",
    "country": "영국",
@@ -208,28 +208,6 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNTliQ3h5cE1PRlNWMkNsTnJUWHFxaUtVOUtSWlR4bURIcmlxWEx0SVZwZWJjdENPX3ZwbHJzZi1ab0Rkbng0ZWxlRVV1cWprZ25TZy1mQUFFZGlaWGRvZm9iMkY1YU56M2Fxc0hwdlVKWXNwSVRmeXBGVlI1WXNpTWhMYzI?oc=5",
    "date": "2027-01-02T05:01:43.000Z",
    "titleKo": "2027년 시장 앞길에 놓인 '걱정의 벽'",
-   "tr": "claude"
-  },
-  {
-   "source": "ft",
-   "outlet": "Financial Times",
-   "country": "영국",
-   "lang": "en",
-   "title": "Lessons from the manager of a giant active mutual fund",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02UklfREQ3amFvc3l4VFplckpGMXc5ekZuRU1rd0xGdVZOSGFieWV4Sk1oSXR1WW9WdjNKSUNBbVd3U1RlM010Zzk3YUdtNU9Ycy1oYnQtQ19UZzY2Y21CUmcwQm5JT3BjZ25jYUpRT1Y?oc=5",
-   "date": "2027-01-02T05:01:37.000Z",
-   "titleKo": "대형 액티브 뮤추얼펀드 운용자가 주는 교훈",
-   "tr": "claude"
-  },
-  {
-   "source": "ft",
-   "outlet": "Financial Times",
-   "country": "영국",
-   "lang": "en",
-   "title": "Penguin Random House owner targets AI earnings boost",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb0NPWXcxc0tSUW5uNjVQZS1SaFctYU1TVFBFbkNDTXFTNnpMRmphRWxEZS1hM0ROUl82UURpVzBSUVFHenBzQkZ0LVUyVW1kekJDVUp3ejNRc2JMR293V0VpLUZPNG5nX2RET0haWmdLUktEUHhLczAzZjIwTlV1RTBvWmo?oc=5",
-   "date": "2027-01-02T05:01:13.000Z",
-   "titleKo": "펭귄랜덤하우스 소유주, AI로 수익성 끌어올리기 목표",
    "tr": "claude"
   },
   {
@@ -248,9 +226,31 @@
    "outlet": "Financial Times",
    "country": "영국",
    "lang": "en",
+   "title": "Lessons from the manager of a giant active mutual fund",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02UklfREQ3amFvc3l4VFplckpGMXc5ekZuRU1rd0xGdVZOSGFieWV4Sk1oSXR1WW9WdjNKSUNBbVd3U1RlM010Zzk3YUdtNU9Ycy1oYnQtQ19UZzY2Y21CUmcwQm5JT3BjZ25jYUpRT1Y?oc=5",
+   "date": "2027-01-02T05:00:39.000Z",
+   "titleKo": "대형 액티브 뮤추얼펀드 운용자가 주는 교훈",
+   "tr": "claude"
+  },
+  {
+   "source": "ft",
+   "outlet": "Financial Times",
+   "country": "영국",
+   "lang": "en",
+   "title": "Peter Hargreaves’ Blue Whale fund to reduce Nvidia holding",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWs5S3hKY210U0JDMllwUmpWZmFvTVJyZ1VXNWR6elRkYVNHX3FwQUhIS2NuU09LWElFTWI2NzR6aEt2cjd2U0tPYk1lajY2OEFrZ1E3VklyeFozME5yekVLWkduVlBiNWlfV3FyUWt4Y2dNRUZwbXMyNFNkZFhIZ01Cc3U?oc=5",
+   "date": "2027-01-02T05:00:30.000Z",
+   "titleKo": "피터 헤그리브스의 블루웨일 펀드, 엔비디아 보유 지분 축소 예정",
+   "tr": "claude"
+  },
+  {
+   "source": "ft",
+   "outlet": "Financial Times",
+   "country": "영국",
+   "lang": "en",
    "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc1NzeTZ0QlBfNW9LZl9uRlVWV0d2MTJpbFFTOWY5elVxRTRWU0ZpU0gtbkNlb3VQOFFOQXJaYnFTR2tXczFXV0dweFVkQ1JVT2FXYUJ6S29iNzgxdFlGNUQtWDBtSGdWZUhtUURmLVk1VjZMRWdoZWh2YUlZN0N3SlYzT18?oc=5",
-   "date": "2027-01-02T05:01:13.000Z",
+   "date": "2027-01-02T05:00:21.000Z",
    "titleKo": "트럼프 120억 달러 규모 핵심광물 계획, 수입 계약 성사 난항",
    "tr": "claude"
   },
@@ -263,6 +263,17 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmlmVk10NzJYcW1xQ0gzaUV3VjhpOE9jZmRVNU9pYXozMk1HRFhLVWpjQ2NKRk9ObUNIN2VXM0lzVGhKZk9wYldIbjVMSEt4RTU2QXQxNmRIa25BeEE1eHBLbGtpRlZGY0RNWWNVT0g1Y0Fwai1tOHJrR180eXhzNGtnWkI?oc=5",
    "date": "2027-01-02T05:00:21.000Z",
    "titleKo": "30세가 된 Z세대: 성인이 되어 가는 새로운 경제학",
+   "tr": "claude"
+  },
+  {
+   "source": "ft",
+   "outlet": "Financial Times",
+   "country": "영국",
+   "lang": "en",
+   "title": "Penguin Random House owner targets AI earnings boost",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb0NPWXcxc0tSUW5uNjVQZS1SaFctYU1TVFBFbkNDTXFTNnpMRmphRWxEZS1hM0ROUl82UURpVzBSUVFHenBzQkZ0LVUyVW1kekJDVUp3ejNRc2JMR293V0VpLUZPNG5nX2RET0haWmdLUktEUHhLczAzZjIwTlV1RTBvWmo?oc=5",
+   "date": "2027-01-02T05:00:20.000Z",
+   "titleKo": "펭귄랜덤하우스 소유주, AI로 수익성 끌어올리기 목표",
    "tr": "claude"
   },
   {
@@ -356,17 +367,6 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42S1Vzdk9HZlgzMVhBN3hvV2RORFVIZXEwazg4MEVIUkVJbHZjQVk4YUh6ai1iTlk2dDFZbVZ1WGNyMzN0WWNRdk5FTmp6eDY3cHI0OHVpZ2o4UQ?oc=5",
    "date": "2027-01-02T01:37:03.000Z",
    "titleKo": "겨우 살아나던 중동산 LNG 수출…美 재공습에 또 위기"
-  },
-  {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "トヨタ・ホンダ、米のカナダ車関税引き上げに懸念 「米国生産に影響」",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05SVNDT2QwRGxlM3BFamNhOEYyWVVZRGUyZktpbzdZajlvMjJHNjhkc1FVbXlFM1ota1lISXZleklhS3F2azVqV2REVXNYeW15elF0R25zQTloc28xX1lYeFVmUlNsQjlVWG1ESA?oc=5",
-   "date": "2027-01-02T01:07:41.000Z",
-   "titleKo": "도요타·혼다, 미국의 캐나다산 차량 관세 인상에 우려 \"미국 생산에 영향\"",
-   "tr": "claude"
   },
   {
    "source": "hankyung",
@@ -578,17 +578,6 @@
    "titleKo": "위안화 SDR편입·ECB·美고용 주목"
   },
   {
-   "source": "ft",
-   "outlet": "Financial Times",
-   "country": "영국",
-   "lang": "en",
-   "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdXhJZlYwRU5BWVNuZ1pNd2hUSGRpTV9NeGRFYmpGTXBKRXVFNi1SVVE4QzFWNWdwNDRVNElXZW5NR3BRY1VyanBHYk5XQXBHeXlVcTgzS2QwTWlXTHZ2Vk50S3lCNlFNdElwMDJ4aElvNVFFRkJhYzFpLU9sS19Va2hxbWw?oc=5",
-   "date": "2027-01-01T11:00:09.000Z",
-   "titleKo": "트럼프 관세 타격에 미 자동차 부품업체들, 완성차 산업 너머에서 활로 모색",
-   "tr": "claude"
-  },
-  {
    "source": "cnbc",
    "outlet": "CNBC",
    "country": "미국",
@@ -736,6 +725,17 @@
    "tr": "claude"
   },
   {
+   "source": "economist",
+   "outlet": "The Economist",
+   "country": "영국",
+   "lang": "en",
+   "title": "World in Brief: America’s new tariffs on Canadian cars; Trump considers strikes on Iran",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdmZFOU83TXprd3luRS1SYk5PTXAtRklveEJpR1ppZlM3RU9JU1VnU2hfQ0VwTFpZSHh0SkFOY2hxaGdyRnpTUnA4azM4NDltaFJxWmx3anBKTlZlTjdwZ3RTZVdWYjdCWWZwQmVCWUFvbVNYWHU4Rk1TY1hZRXZIb1BfVFE4a3ljRnZWYlZkblVCOEZUazAw?oc=5",
+   "date": "2027-01-01T05:03:26.000Z",
+   "titleKo": "[세계 간추린 뉴스] 미국, 캐나다산 자동차 신규 관세 부과…트럼프, 이란 타격 검토",
+   "tr": "claude"
+  },
+  {
    "source": "ft",
    "outlet": "Financial Times",
    "country": "영국",
@@ -851,6 +851,17 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPR2VtXzZNam1lYU1IT2U5MjR1ejhHMXd2X2ZnUlJaVExNYmUzd1Vwd1hvd2dHWHJUWWZDNGdzckdaRE1qM2tWRmVrZTdLdnhjYm5ueGVCZTF3MEpIU2Z6M2xwRnFaYnFmOE1MZHlvUG5wYVhnY2tmaWxIUjVnS09SUUVLdldMUjlSYU5telZzNUwtV1VISTJDMzVzQTNPVEk?oc=5",
    "date": "2027-01-01T00:05:00.000Z",
    "titleKo": "WSJ 달러 지수, 올해 5.50% 상승해 101.20 기록",
+   "tr": "claude"
+  },
+  {
+   "source": "economist",
+   "outlet": "The Economist",
+   "country": "영국",
+   "lang": "en",
+   "title": "World in Brief: America’s new tariffs on Canadian cars; new AI-safety laws in New York and Illinois",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWlVxdm5sR3l4ZFhRQnliQ3N3T0RWRVJxdU1La1c1cXJ1SlFIaDZLNWY0akVzb21TMVcxUUM3c21NYUhyX2hvMHVkcG9obDRnVlg2T0JVZkJ1a0RaelZtRVI5T3o1aVdhMWJaemtPcEZmdl9EekRFMk55UnlKUU5BZGIzZkxOWlhaLWtMbGRwRURuZlZoUTM4?oc=5",
+   "date": "2027-01-01T00:00:00.000Z",
+   "titleKo": "[세계 간추린 뉴스] 미국, 캐나다산 자동차 신규 관세 부과…뉴욕·일리노이 AI 안전법 제정",
    "tr": "claude"
   },
   {
@@ -1019,6 +1030,17 @@
    "tr": "claude"
   },
   {
+   "source": "ft",
+   "outlet": "Financial Times",
+   "country": "영국",
+   "lang": "en",
+   "title": "US stocks post slim gains in worst year since 2022",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTkRGdEhDR0RKdkZ1TnVZTDVVZ2xKUTVkbUtMTEtfUGh0eTgwSTJuekNTR1FrMUlJZ3N3N2tPRFlPemdqcklFbEx5cTNQbWYwMjZCN2ZVYWpHVWJVMWVKS3Y5Qy1Pa09DUWNheHlYVFdzNTdRYWFiLXRpcXdCN0NubzRRRGc?oc=5",
+   "date": "2026-12-31T21:03:17.000Z",
+   "titleKo": "미 증시, 2022년 이후 최악의 해 마감… 상승폭 미미",
+   "tr": "claude"
+  },
+  {
    "source": "wsj",
    "outlet": "WSJ",
    "country": "미국",
@@ -1030,17 +1052,6 @@
    "tr": "claude"
   },
   {
-   "source": "wsj",
-   "outlet": "WSJ",
-   "country": "미국",
-   "lang": "en",
-   "title": "When It Comes to the Economy, 2026 Wasn’t as Bad as You Think",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUHBGZ1hESG1yOHlWeWJBamhIYVg4cEZSdFJJN1ZrY1dQNlhmbUN1WWxlbm9ra1J4UEt6ZlhSSmJ1MExxVVVlYjdPdHdBSkc0NUw2Ujd1U0E3RU1mZFl0ZlQ4aGxBU3FkYXNXQzBicGM2VFhzYWJWazF4cFVBMlFIUlZxZ3ZyUkRGUk91SEFKUC1DVXF4Qk1HUUw5dTZVN0Ut?oc=5",
-   "date": "2026-12-31T20:55:00.000Z",
-   "titleKo": "경제만 보면 2026년은 생각만큼 나쁘지 않았다",
-   "tr": "claude"
-  },
-  {
    "source": "nikkei",
    "outlet": "니혼게이자이",
    "country": "일본",
@@ -1049,6 +1060,28 @@
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DZF9zTFFNVHgzYm54UmttUjlkYlVmUnlkN1EwTk5JdmlmeE9JajQxOEtpUks4NjZRWnktUFdMN1JGeEstS0ptS1RIbnpjR1JNelRYb3BCQlo3MVMxczhGWmxRZVNQQXNMdUlKdw?oc=5",
    "date": "2026-12-31T20:06:40.000Z",
    "titleKo": "미국 주식 15시 다우 하락 마감… 이란 정세 악화 우려, 유가 상승·금리 상승이 부담",
+   "tr": "claude"
+  },
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "スカパーJSAT、自社観測衛星で再び株高軌道へ 防衛需要に照準",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94S3NOUGJEb1NkSW5SU1JvVkxKQWltSVl6RUxGbkVQT0ZzMXdaNjFoNWV1Qzc1RV9VdGtUNXJHU04yVWtyeWh2UFEwVEZMYVBVSmlMeWVrUFZOb1dCRG9iTGY1a0ZuSDNyWm1vVw?oc=5",
+   "date": "2026-12-31T20:00:00.000Z",
+   "titleKo": "스카파JSAT, 자체 관측위성 앞세워 주가 재상승 궤도…방위 수요 겨냥",
+   "tr": "claude"
+  },
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "JR東海の丹羽社長、運賃料金「インフレ対応できず」 規制見直し要望",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Wdl94MUUzSVdtaERPUEIxd01tcFpxWVYzcXpkeUZaM3B6NEtxUFg1ZmxsRUtMMDVJdG56UGlzd3JMcEd1WXZoVWZVaWZacXlUM0dpTXBkSGNJOHhmX2lmaUxaYU9US29CUjZyRQ?oc=5",
+   "date": "2026-12-31T20:00:00.000Z",
+   "titleKo": "JR도카이 니와 사장 \"운임·요금, 인플레이션 대응 못 해\" 규제 재검토 요구",
    "tr": "claude"
   },
   {
@@ -1082,17 +1115,6 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNU0ozOHlGc3lCN2xxaHhvcV9SOHlobkwzM1NKdlRBc2lKanNObVRndUVqdXNNMF9kdlQ1WTlUSW4yVHY0SE9pbzJqb3hrWGZzLW1XVXFUTXl5ODhXalp0LXBXMGEyQlNHdFMzS0hVaHZ0UFE2anFncUMyS254S2dUWWFGX2NtWmY0ME1pdzd6aklTV3k0WnZiWG1STzJzRWlQckxuQlNkLVJLZjlaa2c?oc=5",
    "date": "2026-12-31T18:51:00.000Z",
    "titleKo": "애리얼 인베스트먼츠 찰스 보브린스코이 \"금에 대해 신중한 낙관\"",
-   "tr": "claude"
-  },
-  {
-   "source": "cnbc",
-   "outlet": "CNBC",
-   "country": "미국",
-   "lang": "en",
-   "title": "Investor Dan Niles likes these four stocks in 2027 — and cash. Here's why",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNa3JXZE9VeDJrdUdEN3haX0g0U1prWmRCeWZ1QzVmUTJ1QTh4UUFObWNCWXB4WGFwblA2RFBrMlEwc2RHQ01oLVBkTnNvOHdSMnQ2LUU5ZlE0TGxzM3U4dGJkXzVfOVhWSjc0blhIUjB6Z0hVbms2UndnN1ZqVm9kMzJaRWxKb2hDcnhZZG01VGZGdFRDdmhVUDVMWmJGWlowWWxr?oc=5",
-   "date": "2026-12-31T18:47:50.000Z",
-   "titleKo": "투자자 댄 나일스 \"2027년 주목할 주식 4개와 현금\"…이유는",
    "tr": "claude"
   },
   {
@@ -1258,28 +1280,6 @@
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcnl5dEFoSWxpNm5fdW9Db3ZEY1p0U1o3OFY4NWdUWEhzVHhYOEpQaUJiSFBIaGRMTXlWUWl5R2YxT1pERUphOWloM0pDbDZ6aUdEVXpyZkwtMlNKZ01nUGZZc2ZVcVhOMFJNSXVlRlFxVUxFV2k2alo3LUpCUG0xT1BRTENJRUNmXzEzNi1FRGlGVkFCRDFN?oc=5",
    "date": "2026-12-30T15:52:15.000Z",
    "titleKo": "세계 간추린 뉴스: 트럼프 \"미국, 쿠바와 극히 좋은 협상 중\"…달러 지수, 2024년 이후 최대 연간 상승폭 제한",
-   "tr": "claude"
-  },
-  {
-   "source": "economist",
-   "outlet": "The Economist",
-   "country": "영국",
-   "lang": "en",
-   "title": "Economic data, commodities and markets",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORkFWT2tJTFZXd0ExRXNPZVpXbGFtcFR2aFRCRmZLdkU5ZlZVSXJUM0V4U1AtVEcyNEREeVMwWGFEc0VuTmlxNDFMdWFIMzgwVEtpdm1TWnBRcXVpUmR2MlA5OUUwbFNlMFVUbVVTT2VYblhRcjA4aExsYzM0UkhuUXBRN2ZCX0ZHSFM0ZXdIbGhtR0V5dXFQZjJveFNfR3M2WTZ6Ml9GQWlEbjhZ?oc=5",
-   "date": "2026-12-30T13:58:07.000Z",
-   "titleKo": "경제 지표·원자재·시장 동향",
-   "tr": "claude"
-  },
-  {
-   "source": "economist",
-   "outlet": "The Economist",
-   "country": "영국",
-   "lang": "en",
-   "title": "The EU is taking aim at outside car manufacturers",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaGZyb3MtSUlyRXFkeDN1YjJxVy1EUC1sQjN0VlJfSWZaaGRGd1lER2dyQ3RKYUg2REw0aFMxNVpOeE13Q3BaVFdVM1ZWeVBzZzlZWnlGWlVJdGJvUmRKMDQxbUtoRnFKZ3dXTFktWWY2cWJ4eXExVHlFY3FiM0FSTWFrWEkyUDJYZ0pES3hLY2tLN04yMFVPeA?oc=5",
-   "date": "2026-12-30T13:58:07.000Z",
-   "titleKo": "EU, 외국 자동차 제조사 겨냥",
    "tr": "claude"
   }
  ],
@@ -1609,18 +1609,6 @@
    "tr": "claude"
   },
   {
-   "source": "verge",
-   "outlet": "The Verge",
-   "kind": "media",
-   "lang": "en",
-   "title": "PlayStation has been training AI on your personal data for months",
-   "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-   "date": "2026-12-29T13:57:14.000Z",
-   "cat": "그 밖의 소식",
-   "titleKo": "플레이스테이션, 몇 달째 이용자 개인정보로 AI 학습 중",
-   "tr": "claude"
-  },
-  {
    "source": "google",
    "outlet": "Google",
    "kind": "official",
@@ -1883,7 +1871,7 @@
    "microsoft": "실패, 이전 0",
    "nvidia": "google 1",
    "techcrunch": "rss 9",
-   "verge": "rss 10",
+   "verge": "rss 9",
    "mittr": "google 1",
    "ars": "rss 1",
    "venturebeat": "google 4"
