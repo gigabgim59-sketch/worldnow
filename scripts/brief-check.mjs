@@ -1,6 +1,7 @@
 // 브리핑 JSON 검사: node scripts/brief-check.mjs public/briefing/2026-11-16.json
 import fs from 'node:fs';import assert from 'node:assert/strict';
 import { checkKoreaItem } from './korea-review.mjs';
+import { readAlerts } from './breaking-window.mjs';
 const f=process.argv[2];const B=JSON.parse(fs.readFileSync(f,'utf8'));
 const S=new Map(JSON.parse(fs.readFileSync('sources.json','utf8')).map(s=>[s.id,s]));
 const ORDER=['us','cn','kr','jp','ru','uk','de','fr','me','in'];
@@ -16,6 +17,9 @@ if(B.headlineDetail){assert(Array.isArray(B.headlineDetail)&&B.headlineDetail.le
   for(const it of d.items){assert(ORDER.includes(it.c),'items.c는 나라 id: '+it.c);assert(it.t&&it.t.length<=40,'items.t 40자 이내: '+it.t);}}}
 const st=(x,w)=>{if(x.status==null)return;assert(['new','cont'].includes(x.status),w+': status는 new/cont');if(x.status==='cont')assert(x.change&&x.change.length<=50,w+': cont이면 change(50자 이내) 필요');};
 (B.headlineDetail||[]).forEach((d,i)=>st(d,'3줄 '+(i+1)));
+if(B.date>='2027-01-03'){const A=readAlerts(B.date).filter(x=>new Date(x.firstAt)<new Date(B.date+'T06:10:00+09:00'));
+ for(const x of A)assert((B.alerts||[]).some(k=>k.key===x.key),'어제 속보의 alerts 항목 없음: '+x.key+' · '+x.headline);
+ for(const k of B.alerts||[])assert(k.key&&k.note&&k.note.length<=60,'alerts는 key와 note(60자 이내): '+k.key);}
 if(B.know){assert(Array.isArray(B.know)&&B.know.length===3,'know는 3개');assert(new Set(B.know.map(k=>k.c)).size===3,'know는 서로 다른 나라 3개');
  for(const k of B.know){assert(ORDER.includes(k.c),'know.c 나라 id: '+k.c);assert(k.t&&k.t.length<=40,'know.t 40자 이내: '+k.t);assert(k.why&&k.why.length<=60,'know.why 60자 이내: '+k.t);assert(S.has(k.source),'know.source 모르는 매체: '+k.source);if(k.c==='kr')checkKoreaItem(k,S);}
  const idx0=JSON.parse(fs.readFileSync('public/briefing/index.json','utf8'));const prev=new Set();

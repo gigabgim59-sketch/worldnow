@@ -33,12 +33,22 @@ const TARGET_KO=PLACES.map(p=>[p.k,new RegExp('(?:'+p.kos+')(?:에 대한|에서
 const ARMS=/air ?strike|\bstrikes? (?:on|in|against|inside)|\bstrikes\b|struck|missile|drone|bomb|troops|\bjets?\b|\bforces\b|military|\barmy\b|\bnavy\b|invasion|invade|declares? war|offensive on|launch(?:es|ed) (?:an? |major |surprise )*attack|air raid/i;
 const ARMS_KO=/공습|폭격|침공|미사일|드론|무인기|전투기|F-?\d\d|미군|군사|무력|핵시설|기지|선전포고|軍/;
 const HOME=/soil|mainland|homeland|pearl harbor|본토/i;
+const JOINT=/(美|미국|미)\s*[·ㆍ,]\s*이스라엘/; // '美·이스라엘 공격'의 이스라엘은 공격한 쪽
 const pick=(L,A,t)=>A.test(t)?L.find(([k,r])=>r.test(t)&&(k!=='미국'||HOME.test(t)))?.[0]:undefined;
-const target=t=>pick(TARGET,ARMS,t),targetKo=t=>ARMS_KO.test(t)?TARGET_KO.map(([k,r])=>[k,r.exec(t)?.index??-1]).filter(([k,i])=>i>=0&&(k!=='미국'||HOME.test(t))).sort((x,y)=>y[1]-x[1])[0]?.[0]:undefined; // 우리말은 동사에 가장 가까운 나라가 대상
+const target=t=>pick(TARGET,ARMS,t),targetKo=t=>{if(!ARMS_KO.test(t))return undefined;const J=JOINT.test(t),L=TARGET_KO.map(([k,r])=>[k,r.exec(t)?.index??-1]).filter(([k,i])=>i>=0&&(k!=='미국'||HOME.test(t)));
+  const hit=L.filter(([k])=>!(J&&k==='이스라엘')).sort((x,y)=>y[1]-x[1])[0]?.[0];return hit||(J&&L.length?PLACES.find(p=>!['미국','이스라엘'].includes(p.k)&&p.ko.test(t))?.k:undefined);}; // 우리말은 동사에 가장 가까운 나라가 대상
 // 이미 전쟁이 이어지는 곳: 그날그날의 공습은 알리지 않는다. 전면전·지상전 확대만 긴급, 매체 6곳 이상이면 화면에만.
 const ONGOING=new Set(['우크라이나','러시아','가자','레바논','시리아','예멘','이란','이스라엘','이라크','쿠웨이트','바레인','UAE','사우디','카타르','리비아','수단']);
 const ESCALATE=/ground (?:invasion|offensive|troops)|full-?scale|invades|nuclear (?:weapon|bomb|strike)|declares? war|지상군|지상전|전면전|전면 침공|핵무기|선전포고/i;
-const war=(p,t)=>({level:ONGOING.has(p)&&!ESCALATE.test(t)?'b':'a',type:'공습·전쟁',place:p,...(ONGOING.has(p)&&!ESCALATE.test(t)?{need:6}:{})});
+// 전쟁 중인 곳이라도 멈췄던 공습이 다시 시작되거나 대규모로 새로 시작되면 긴급. 일상적 교전과 구별하려고 이란이 대상이거나, 미국이 공격했거나, '대규모'일 때만.
+const RESUME=/(공습|폭격|공격|타격|군사\s?작전)\S*\s*(?:전격\s*)?재개|재공습|재공격|resum(?:es?|ed|ing) (?:\S+ ){0,3}?(?:strikes|attacks|bombing|war)|(?:strikes|attacks|bombing) (?:on \S+ )?resumed?\b|renewed (?:\S+ )?(?:strikes|attacks|bombing)/i;
+const MAJOR=/(대규모|합동|전역)\S*\s*(?:\S+\s)?(공습|폭격|공격)\S*\s*(개시|시작|단행|감행)|(?:launch(?:es|ed)?|begins?|began|starts?|started|unleash(?:es|ed)?) (?:\S+ ){0,2}?(?:new|major|massive|joint|fresh|large-scale|sweeping) (?:\S+ ){0,2}?(?:strikes|attacks?|bombing|offensive|assault)/i;
+const USA=/미국|미군|(?:^|[^가-힣])미(?=[·ㆍ,\s])|美|\bU\.?S\.?\b|United States|\bTrump\b|트럼프/,BIG=/대규모|massive|large-scale|major/i;
+const again=(p,t)=>!/재개\s*(?:시|할|하면|여부|론|설|명분|임박|안)(?![가-힣]*(?:작|했))/.test(t)&&(RESUME.test(t)||MAJOR.test(t))&&(p==='이란'||USA.test(t)||BIG.test(t)&&RESUME.test(t));
+const war=(p,t)=>ONGOING.has(p)&&!ESCALATE.test(t)&&again(p,t)?{level:'a',type:RESUME.test(t)?'공습 재개':'대규모 공습',place:p}:({level:ONGOING.has(p)&&!ESCALATE.test(t)?'b':'a',type:'공습·전쟁',place:p,...(ONGOING.has(p)&&!ESCALATE.test(t)?{need:6}:{})});
+// 지도자 사건의 나라: 공격한 쪽이 아니라 당한 지도자의 나라("이스라엘, 이란 최고지도자 암살 시도" → 이란)
+const WHO=[[/하메네이|khamenei/i,'이란'],[/김정은|kim jong un/i,'북한'],[/시진핑|xi jinping/i,'중국'],[/푸틴|putin/i,'러시아'],[/트럼프|trump/i,'미국'],[/네타냐후|netanyahu/i,'이스라엘'],[/젤렌스키|zelensk/i,'우크라이나']];
+const victim=(t,ko)=>{for(const p of PLACES)if(new RegExp(ko?'(?:'+p.kos+')(?:의)?\\s*(?:새\\s|신임\\s)?(?:대통령|총리|최고지도자|국왕)':"(?<![\\w-])(?:"+p.ens+")(?:'s?)? (?:\\w+ )?(?:president|prime minister|supreme leader|king|queen|chancellor)\\b|(?:president|prime minister|supreme leader|king|queen|chancellor) of (?:"+p.ens+")(?!\\w)",'i').test(t))return p.k;return WHO.find(([r])=>r.test(t))?.[1];};
 const LEADER='(?:president|prime minister|premier|supreme leader|king|queen|pope|chancellor|kim jong un|xi jinping|putin|trump|khamenei|zelensk\\w+|netanyahu)';
 const dead=t=>{let m=/(?:at least |over |more than |some )?(\d[\d,]*)\+?\s+(?:people |others |\w+ )?(?:are |were )?(?:dead|killed|feared dead|die\b|died)|(?:kills?|killed|killing|death toll (?:\w+ ){0,3}?(?:to|at|hits|passes|tops)) (?:at least |more than |over |nearly |some )?(\d[\d,]*)/i.exec(t);
   if(m)return +(m[1]||m[2]).replace(/,/g,'');
@@ -57,7 +67,7 @@ function judge(title){
     if(/핵실험/.test(t)&&/북한|강행|실시|감행/.test(t))return e('a','핵실험',P());
     if(/(비상)?계엄\s*(령)?\s*(을\s*)?(선포|발령)/.test(t))return e('a','계엄',P());
     if(/쿠데타/.test(t)&&/발생|장악|선언|축출|성공|일으/.test(t))return e('a','쿠데타',P());
-    if(/(대통령|총리|최고지도자|국왕|교황|김정은|시진핑|푸틴|트럼프|네타냐후|하메네이)\s*(피격|암살|사망|서거|별세|선종)/.test(t)&&!/전\s?(대통령|총리)|부총리|부대통령|장관/.test(t))return e('a','지도자 유고',P()||'세계');
+    if(/(대통령|총리|최고지도자|국왕|교황|김정은|시진핑|푸틴|트럼프|네타냐후|하메네이)\s*(피격|암살|사망|서거|별세|선종)/.test(t)&&!/전\s?(대통령|총리)|부총리|부대통령|장관/.test(t))return e('a',/(암살|피격)\s*(시도|미수|기도|모면)/.test(t)?'지도자 암살 시도':'지도자 유고',victim(t,true)||P()||'세계');
     const n=dead(t);if(n>=100&&!/전쟁|가자|누적|올해|지난해|연간|매년|이란|우크라/.test(t))return e('a','대형 참사',P()||'세계');
     const w=targetKo(t);if(w&&!/사이버|해킹|규탄|비판|비난|반발|성명/.test(t))return war(w,t);
     if(/휴전/.test(t)&&/합의|발효|타결|파기|붕괴|종료/.test(t))return e('b',/trade|무역/i.test(t)?'무역 휴전':'휴전',P());
@@ -70,7 +80,7 @@ function judge(title){
   if(/nuclear test/i.test(t)&&/conduct|carr(?:y|ies|ied) out|detonat/i.test(t))return e('a','핵실험',P());
   if(/(?:declares?|declared|imposes?|imposed) martial law/i.test(t))return e('a','계엄',P());
   if(/\bcoup\b/i.test(t)&&/seize|oust|overthrow|soldiers|army|military|announce|takes? power|toppl/i.test(t))return e('a','쿠데타',P());
-  if(new RegExp(LEADER+"(?: \\w+){0,2} (?:is dead\\b|dies\\b|has died\\b|(?:is |was )?killed\\b|assassinated\\b|(?:is |was )?shot\\b(?! down))|(?:assassinat(?:ed|ion of)|death of) (?:\\w+ ){0,3}"+LEADER,'i').test(t)&&!/\bformer\b|\bex-|vice president|deputy|mourn|policeman|officer|detective|aide|killed by|in strike/i.test(t))return e('a','지도자 유고',P()||'세계');
+  if(new RegExp(LEADER+"(?: \\w+){0,2} (?:is dead\\b|dies\\b|has died\\b|(?:is |was )?killed\\b|assassinated\\b|(?:is |was )?shot\\b(?! down))|(?:assassinat(?:ed|ion of)|death of) (?:\\w+ ){0,3}"+LEADER,'i').test(t)&&!/\bformer\b|\bex-|vice president|deputy|mourn|policeman|officer|detective|aide|killed by|in strike/i.test(t))return e('a','지도자 유고',victim(t,false)||P()||'세계');
   const n=dead(t);if(n>=100&&!/\bwar\b|gaza|this year|last year|so far|total|iran|ukrain|annual|every year/i.test(t))return e('a','대형 참사',P()||'세계');
   const w=target(t);if(w&&!/cyber|hack|boat|vessel|tanker|drug|narco|condemn|critici|react|stock|oil|market|shares|shark|knife|knif|stabb|subway|school|church|synagogue|mosque|tariff|trade|verbal|labou?r|nurses|doctors|rail|union|workers|hunger|earthquake|quake|storm|typhoon|hurricane|cyclone|heat ?wave|flood|cold|snow|series|record|minister hits|bear\b|dog\b/i.test(t))return war(w,t);
   if(/ceasefire|truce/i.test(t)&&/takes? effect|agree[ds]?|reached|collapses?|ends?\b|expires?|signed/i.test(t))return e('b',/trade|무역/i.test(t)?'무역 휴전':'휴전',P());
@@ -80,7 +90,7 @@ function judge(title){
   if(/north korea/i.test(t)&&/(?:fires?|fired|launch(?:es|ed)?|test-?fire[sd]?)\b.*(?:missile|icbm)/i.test(t))return e('b','북한 미사일','북한');
   return null;
 }
-const id=e=>e.type+'|'+e.place;
+const id=e=>(e.type==='대규모 공습'?'공습 재개':e.type)+'|'+e.place; // 같은 공습이 '재개'와 '대규모'로 두 번 울리지 않게 한 열쇠로
 // 최근 3시간의 제목에서 사건을 찾는다. baseline(지난 3일)에서 이미 여러 매체가 다루던 사건은 '계속되는 일'로 보고 뺀다.
 export function detect(items,baseline,now=Date.now()){
   const ev=new Map(),old=new Map();
@@ -133,7 +143,12 @@ async function main(){
       if(!already.includes('[긴급] '+o.place+' · '+o.type))try{await push(topic,o);}catch(e){console.warn('::warning::알림 실패, 다음 실행 때 다시 시도: '+e.message);continue;}
       o.pushedAt=new Date().toISOString();changed=true;}
   }
-  const keep=state.items.filter(x=>now-new Date(x.firstAt)<QUIET);if(keep.length!==state.items.length)changed=true;state.items=keep;
+  const keep=state.items.filter(x=>now-new Date(x.firstAt)<QUIET);if(keep.length!==state.items.length)changed=true;
+  // 30일 기록: 다음 날 브리핑 맨 앞 '어제 속보'가 읽는다
+  const log=(await read('public/data/breaking-log.json'))?.items||[],LK=x=>x.key+x.firstAt,all=new Map([...log,...state.items].map(x=>[LK(x),x]));
+  const L30=[...all.values()].filter(x=>now-new Date(x.firstAt)<30*24*HOUR).sort((a,b)=>a.firstAt<b.firstAt?1:-1);
+  if(JSON.stringify(L30)!==JSON.stringify(log))await fs.writeFile(new URL('public/data/breaking-log.json',root),JSON.stringify({items:L30},null,1));
+  state.items=keep;
   if(changed){state.updated=new Date(now).toISOString();await fs.writeFile(new URL('public/data/breaking.json',root),JSON.stringify(state,null,1));}
   console.log('제목 '+items.length+'개 · 사건 '+found.length+'건'+(topic?'':' · 알림 주소(NTFY_TOPIC) 없음'));
 }

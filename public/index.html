@@ -281,6 +281,8 @@ dialog td{padding:6px 4px;border-top:1px solid var(--line)}
 
 /* 속보 */
 #breaking{background:var(--card);border-left:4px solid #d9414f;border-radius:10px;padding:10px 14px;margin:4px 0 12px}
+.yalert{background:#d9414f;color:#fff;border-radius:14px;padding:14px 16px;margin:4px 0 18px}.yalert h2{margin:0 0 2px;font-size:19px;font-weight:800;color:#fff}.yalert a{display:block;padding:10px 0;color:#fff;font-size:17px;font-weight:700;line-height:1.45;text-decoration:none}.yalert a+a{border-top:1px solid rgba(255,255,255,.35)}.yalert a:last-child{padding-bottom:2px}.yalert em{font-style:normal;font-size:13px;font-weight:800;background:#fff;color:#b3202f;border-radius:6px;padding:2px 7px;margin-right:7px;vertical-align:1px}.yalert span{display:block;margin-top:4px;font-size:15px;font-weight:500}.yalert small{display:block;margin-top:4px;font-size:12.5px;font-weight:500}
+#brklog{margin:0 0 12px;font-size:14px}#brklog summary{cursor:pointer;padding:10px 2px;color:var(--faint);font-weight:700}#brklog h3{margin:12px 0 2px;font-size:14px}#brklog a{display:block;padding:9px 0;border-top:1px solid var(--line);font-size:15px;font-weight:600;line-height:1.45}#brklog em{font-style:normal;color:#d9414f;margin-right:5px}#brklog small{display:block;margin-top:2px;font-size:12px;font-weight:500;color:var(--faint)}
 #breaking h2{margin:0;font-size:13px;font-weight:800;color:#d9414f}#breaking a{display:block;padding:8px 0 4px;font-size:15.5px;font-weight:700;line-height:1.45}
 #breaking a+a{border-top:1px solid var(--line)}#breaking small{display:block;margin-top:2px;font-size:12px;font-weight:500;color:var(--faint)}#breaking em{font-style:normal;color:#d9414f;margin-right:5px}
 /* 경제·시장 */
@@ -346,6 +348,7 @@ dialog td{padding:6px 4px;border-top:1px solid var(--line)}
 <nav class="tabs" aria-label="지역"><div class="wrap" id="countries"></div></nav>
 <main class="wrap">
   <section id="breaking" aria-label="속보" hidden></section>
+  <details id="brklog" hidden><summary>지난 속보 보기</summary><div></div></details>
   <div class="vbar"><div class="views" role="tablist"><button data-view="brief" role="tab">이슈 브리핑</button><button data-view="raw" role="tab">원자료 · 헤드라인</button><button data-view="market" role="tab">경제·시장</button><button data-view="ai" role="tab">AI 뉴스</button></div></div>
   <div id="brief"></div>
   <div id="marketUI" hidden></div>
@@ -375,7 +378,7 @@ dialog td{padding:6px 4px;border-top:1px solid var(--line)}
 <h3>원자료 · 헤드라인</h3><p>처음에는 최근 24시간 기사를 보여 주며, 최근 3일로 바꿀 수 있습니다. ‘전체’에서는 칸마다 3개, 나라 화면에서는 8개까지 나옵니다. 제목은 <b>중요도순</b>입니다. ① 같은 주제를 다른 나라·다른 매체가 함께 다룰수록, ② 정치·외교·전쟁·거시경제 주제일수록, ③ 최신일수록 위에 놓입니다. 칼럼·분석은 뉴스보다 아래에 둡니다. 중요도는 추정치이며 각 매체의 실제 지면 배치와 다를 수 있습니다.</p>
 <h3>경제·시장</h3><p>해외 지수·종목·환율·원자재 시세는 TradingView가 제공합니다. 코스피·코스닥·삼성전자·SK하이닉스는 따로 모으며, 장중에 약 10분마다 새로 고칩니다. 시세는 늦을 수 있고 투자 권유가 아닙니다. 경제 뉴스는 Bloomberg, WSJ, CNBC, FT, Economist, 한국경제, 매일경제, 연합인포맥스, 니혼게이자이, 차이신에서 따로 모읍니다.</p>
 <h3>AI 뉴스</h3><p>OpenAI, Anthropic, Google, DeepMind, Meta, Microsoft, NVIDIA의 공식 발표와 TechCrunch, The Verge, MIT Technology Review, Ars Technica, VentureBeat 기사를 분야별로 묶어 중요도순으로 보여 줍니다.</p>
-<h3>속보</h3><p>약 10분마다 주요 매체를 살펴, 여러 매체가 짧은 시간 안에 함께 보도한 큰 사건을 ‘전체’ 화면 위쪽에 48시간 동안 띄웁니다. 제목으로 자동 판단하므로 놓치거나 잘못 잡을 수 있습니다.</p>
+<h3>속보</h3><p>약 10분마다 주요 매체를 살펴, 여러 매체가 짧은 시간 안에 함께 보도한 큰 사건을 ‘전체’ 화면 위쪽에 48시간 동안 띄웁니다. 다음 날 아침 브리핑 맨 앞에도 ‘어제 속보’로 나오고, 최근 30일 치는 ‘지난 속보 보기’에 남습니다. 제목으로 자동 판단하므로 놓치거나 잘못 잡을 수 있습니다.</p>
 <h3>번역</h3><p>제목은 Claude가 한국어로 옮기고, 원문의 숫자가 남아 있는지 검사합니다. Claude를 쓸 수 없을 때는 Google 번역 등으로 대신하고, 그래도 안 되면 원문을 보여 줍니다. 기사 본문은 번역하지 않으며 원문 사이트에서 볼 수 있습니다. 오역이 있을 수 있습니다.</p>
 <h3>매체 성향</h3><p>성향 꼬리표는 매체를 이해하기 위한 대략적 설명이며, 뉴스와 사설의 논조는 다를 수 있습니다. 중국·러시아는 정부 입장을 먼저 볼 수 있도록 국영 매체를 첫 칸에 둡니다. 중동 매체 네 곳이 지역 전체의 관점을 대표하지는 않습니다.</p>
 <h3>매체 목록</h3><p>Reuters·BBC·신화사는 나라별로 따로 모아 여러 번 나옵니다.</p><table id="sourceTable"></table></dialog><script src="data/news.js"></script>
@@ -546,7 +549,12 @@ async function loadBrief(date){
   }catch{B.err=true;}
   renderBrief();
 }
-function renderBrief(){
+// 브리핑 날짜에 실을 '어제 속보': scripts/breaking-window.mjs와 같은 규칙(앞 브리핑 날 06:30 ~ 그날 06:30, 최대 3일)
+var BLOG=[];
+function alertsOf(d,dates){const at=x=>+new Date(x+'T06:30:00+09:00'),to=at(d),prev=dates.filter(x=>x<d).sort().at(-1),from=Math.max(to-3*86400000,Math.min(prev?at(prev):0,to-86400000));
+  return (BLOG||[]).filter(x=>{const t=+new Date(x.firstAt);return t>=from&&t<to;}).sort((a,b)=>a.level<b.level?-1:a.level>b.level?1:a.firstAt<b.firstAt?-1:1);}
+function renderBrief(){drawBrief();if(typeof BRKREADY!=='undefined')breaking();}
+function drawBrief(){
   const el=$('brief');
   if(state.view!=='brief'){el.hidden=true;return;}el.hidden=false;
   el.classList.toggle('country-brief',state.country!=='all');
@@ -557,7 +565,8 @@ function renderBrief(){
   const CH=x=>x&&x.status==='cont'&&x.change?'<p class="chg"><b>오늘 달라진 점</b>'+esc(x.change)+'</p>':'';
   const dates=(B.index?.dates||[]);
   const regions=(state.country==='all'?Object.keys(COUNTRIES):[state.country]);
-  let h='<div class="bhead"><div class="k">ISSUE BRIEFING</div><h2>'+esc(D.title||'오늘의 이슈 브리핑')+'</h2><p>'+esc(D.window||'')+' · 기사 '+(D.articles||'')+'건 분석 · '+esc(D.author||'Claude')+' 작성'+(()=>{const a=(D.countries||[]).flatMap(c=>c.issues);const n=a.filter(x=>x.status==='new').length,m=a.filter(x=>x.status==='cont').length;return n+m?' · 新 '+n+' · 이어짐 '+m:'';})()+'</p>'
+  const AL=state.country==='all'&&D.date?alertsOf(D.date,dates):[];
+  let h=(AL.length?'<section class="yalert" aria-label="어제 속보"><h2>어제 속보 '+AL.length+'건</h2>'+AL.map(x=>{const u=x.links?.[0]?.url||'',n=(D.alerts||[]).find(k=>k.key===x.key)?.note;return '<a href="'+esc(/^https:/.test(u)?u:'#')+'" target="_blank" rel="noopener noreferrer">'+(x.level==='a'?'<em>긴급</em>':'')+esc(x.headline)+(n?'<span>'+esc(n)+'</span>':'')+'<small>'+esc(new Date(x.firstAt).toLocaleString('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'})+' 감지 · '+(x.outlets||[]).join(', ')+' 등 '+x.count+'곳')+'</small></a>';}).join('')+'</section>':'')+'<div class="bhead"><div class="k">ISSUE BRIEFING</div><h2>'+esc(D.title||'오늘의 이슈 브리핑')+'</h2><p>'+esc(D.window||'')+' · 기사 '+(D.articles||'')+'건 분석 · '+esc(D.author||'Claude')+' 작성'+(()=>{const a=(D.countries||[]).flatMap(c=>c.issues);const n=a.filter(x=>x.status==='new').length,m=a.filter(x=>x.status==='cont').length;return n+m?' · 新 '+n+' · 이어짐 '+m:'';})()+'</p>'
    +(dates.length>1?'<label class="bdate">브리핑 날짜 <select class="chip" id="bdate" aria-label="지난 브리핑">'+dates.map(d=>'<option'+(d===B.date?' selected':'')+' value="'+d+'">'+d+'</option>').join('')+'</select></label>':'')+'</div>';
   const todayKst=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
   if(D.date&&D.date!==todayKst)h+='<div class="bdate-note">'+esc(D.date)+' 브리핑을 보고 있습니다. 기사 갱신 시각과 다릅니다.</div>';
@@ -740,9 +749,17 @@ function setToday(){try{if(state.feeds.length)$('footN').textContent=$('infoN').
   $('today').textContent='기사 갱신 '+(k.getUTCMonth()+1)+'.'+k.getUTCDate()+' '+p2(k.getUTCHours())+':'+p2(k.getUTCMinutes())+' · '+n;$('today').title='기사 목록을 마지막으로 모은 시각(한국 시간)';}
 // 속보 칸: 사이트 배포를 기다리지 않도록 저장소의 최신 파일을 먼저 읽는다. '전체'에서 48시간 동안 표시.
 let BRK=[];var BRKREADY=true;
-function breaking(){const el=$('breaking'),L=BRK.filter(x=>Date.now()-new Date(x.firstAt)<48*3600000).sort((a,b)=>a.level<b.level?-1:a.level>b.level?1:b.firstAt.localeCompare(a.firstAt)).slice(0,5);el.hidden=state.country!=='all'||!L.length;if(el.hidden)return;
+// 최근 30일 속보를 날짜별로
+function brkLog(){const el=$('brklog'),L=BLOG||[];el.hidden=state.country!=='all'||state.view!=='brief'||!L.length;if(el.hidden)return;
+  const K=(d,o)=>new Date(d).toLocaleString('ko-KR',{timeZone:'Asia/Seoul',...o});let day='',h='';
+  for(const x of [...L].sort((a,b)=>a.firstAt<b.firstAt?1:-1)){const d=K(x.firstAt,{month:'long',day:'numeric',weekday:'long'}),u=x.links?.[0]?.url||'';if(d!==day){h+='<h3>'+esc(d)+'</h3>';day=d;}
+    h+='<a href="'+esc(/^https:/.test(u)?u:'#')+'" target="_blank" rel="noopener noreferrer">'+(x.level==='a'?'<em>긴급</em>':'')+esc(x.headline)+'<small>'+esc(K(x.firstAt,{hour:'numeric',minute:'2-digit'})+' · '+(x.outlets||[]).join(', ')+' 등 '+x.count+'곳')+'</small></a>';}
+  const b=el.querySelector('div');if(b.innerHTML!==h)b.innerHTML=h;el.querySelector('summary').textContent='지난 속보 보기 ('+L.length+'건 · 최근 30일)';}
+// 브리핑 맨 앞 '어제 속보'에 나온 것은 여기서 되풀이하지 않는다
+function breaking(){brkLog();const el=$('breaking'),Y=new Set(state.view==='brief'&&B.doc?.date?alertsOf(B.doc.date,B.index?.dates||[]).map(x=>x.key+x.firstAt):[]),L=BRK.filter(x=>Date.now()-new Date(x.firstAt)<48*3600000&&!Y.has(x.key+x.firstAt)).sort((a,b)=>a.level<b.level?-1:a.level>b.level?1:b.firstAt.localeCompare(a.firstAt)).slice(0,5);el.hidden=state.country!=='all'||!L.length;if(el.hidden)return;
   el.innerHTML='<h2>속보</h2>'+L.map(x=>{const u=x.links?.[0]?.url||'';return '<a href="'+esc(/^https:/.test(u)?u:'#')+'" target="_blank" rel="noopener noreferrer">'+(x.level==='a'?'<em>긴급</em>':'')+esc(x.headline)+'<small>'+esc(rel(x.firstAt)+' 감지 · '+(x.outlets||[]).join(', ')+' 등 '+x.count+'곳')+'</small></a>';}).join('');}
-async function loadBreaking(){for(const u of ['https://raw.githubusercontent.com/gigabgim59-sketch/worldnow/main/public/data/breaking.json','data/breaking.json']){try{const r=await fetch(u+'?t='+Math.floor(Date.now()/60000),{cache:'no-store'});if(!r.ok)continue;BRK=(await r.json()).items||[];break;}catch{}}breaking();}
+async function loadBreaking(){const get=async f=>{for(const u of ['https://raw.githubusercontent.com/gigabgim59-sketch/worldnow/main/public/data/','data/']){try{const r=await fetch(u+f+'?t='+Math.floor(Date.now()/60000),{cache:'no-store'});if(r.ok)return (await r.json()).items||[];}catch{}}return null;};
+  const [b,l]=await Promise.all([get('breaking.json'),get('breaking-log.json')]);if(b)BRK=b;const ch=l&&JSON.stringify(l)!==JSON.stringify(BLOG);if(l)BLOG=l;if(ch&&state.view==='brief')renderBrief();else breaking();}
 loadBreaking();setInterval(()=>{if(!document.hidden)loadBreaking();},5*60*1000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)loadBreaking();});
 // 새 버전 확인: 배포 때 version.txt와 이 화면의 BUILD가 함께 바뀐다. 다르면 새 화면을 한 번만 다시 연다(안 바뀌어도 되풀이하지 않음).
 const BUILD='dev';

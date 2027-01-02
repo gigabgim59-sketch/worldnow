@@ -64,7 +64,7 @@ jobs:
       - name: Save new events
         if: ${{ !inputs.test }}
         run: |
-          git add public/data/breaking.json
+          git add public/data/breaking.json public/data/breaking-log.json
           git diff --cached --quiet && exit 0
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
