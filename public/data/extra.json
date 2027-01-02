@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2027-01-02T14:30:19.085Z",
+ "generatedAt": "2027-01-02T20:01:42.908Z",
  "quotes": [
   {
    "code": "KS11",
@@ -42,6 +42,61 @@
   }
  ],
  "econ": [
+  {
+   "source": "bloomberg",
+   "outlet": "Bloomberg",
+   "country": "미국",
+   "lang": "en",
+   "title": "Iran Attacks Saudi’s Biggest Oil Refinery at Ras Tanura",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeWdDQk1vS3hwN1Jjd29QU2FkMHFIa0stcXhuMjBJc1hhNHRuR0hCOU9PN3FaaDRfSjdIV0drQWVPbUtKWGloZ0tQYTNFSW1oSEY5Q0RubTY1S3VHRFZMS0psMUphaC1PVWZYOGhuWjQtTDRFTDc5SWtjWFdmZG9MbHZQUm05S1JISWZDalowbGVIcnVZUmNBd3ZiQXJUdzk0emdVREV6QklWT2MzYnc?oc=5",
+   "date": "2027-01-02T19:41:49.000Z",
+   "titleKo": "이란, 사우디 최대 정유시설 라스타누라 공격",
+   "tr": "claude"
+  },
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "長期金利、2027年は3%が上限目安か 日銀利上げの終了見据え",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMZVBTbzhFZDVBVmh6OUJYRDdNM1JleG1lT0JGTWpGOTByZUF6cXIzTWdPODkwSV9tRlBuLXBvQ0JZM0NBN3ZmWEdnbGpxTjJxakxxVmdnbFpENXdnb3BadV9QOWpjeUwwNzBzQg?oc=5",
+   "date": "2027-01-02T19:30:00.000Z",
+   "titleKo": "장기금리 2027년 3% 상한선 전망…일본은행 금리인상 종료 염두",
+   "tr": "claude"
+  },
+  {
+   "source": "bloomberg",
+   "outlet": "Bloomberg",
+   "country": "미국",
+   "lang": "en",
+   "title": "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPelZEMW02TzdsZ2E1dy0yWlZCdHI1d0U2WC1wYnF4Y0w3WTNGT3RQdWFfb3lBX1BMU1g0N3BYWDBkX1U5RnBwQzVEZFNlb2JneGVOVkQwVVpZRU4xMWtEcEduQ3MzMEFFNW5TY3FhdExLUzR6VDRVUXUxOFFsclQwOU1qWWpFTXBvUE1CQ0Q3bGl4aE9ZeXd3cEh4VXdra19YLWF2N0sxYWZCQVJBS0Q0eUg3SEJ3Zw?oc=5",
+   "date": "2027-01-02T18:50:45.000Z",
+   "titleKo": "이란 공습 이후 암호화폐 플랫폼서 석유 무기한 선물 급등",
+   "tr": "claude"
+  },
+  {
+   "source": "ft",
+   "outlet": "Financial Times",
+   "country": "영국",
+   "lang": "en",
+   "title": "Oil prices poised to rise to $100 a barrel, say analysts",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNOTdpckNWZlVERm5BUGdqVVJWdFZtTWVzTnFfZzRSTTZ3akw3bmZaU3NaLTMxamJzR2NvTmtrMVpvaVFpYjZTXzJWWjB5dHdMSmVab2JvMmZGTnhkbGpEZTRQU0NyaGtPdzZKOEliNVlGNGxCVk9WNUUyWXNfZTN4c0lPbzc?oc=5",
+   "date": "2027-01-02T17:20:04.000Z",
+   "titleKo": "애널리스트들 \"유가 배럴당 100달러 상승 임박\"",
+   "tr": "claude"
+  },
+  {
+   "source": "ft",
+   "outlet": "Financial Times",
+   "country": "영국",
+   "lang": "en",
+   "title": "Tesla posts record sales but fails to reclaim EV crown from BYD",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSzR2ZXFqbGRtNzBfamJKQmZDWk9DWVE3Um85S2tScURoTlJpN0xYRFE4ZllmemliS0UxMmFkMU9qbHJxQzVPREhGenRrOUx2Z3RhakFiVnhyRTN5M3ZVY25nenpfcDRfTUdJb3VwQml2S1RzQ1dvdGJMMDQ2OUp0S1RXVmw?oc=5",
+   "date": "2027-01-02T14:57:15.000Z",
+   "titleKo": "테슬라, 사상 최대 판매에도 전기차 왕좌 BYD에 재탈환 실패",
+   "tr": "claude"
+  },
   {
    "source": "wsj",
    "outlet": "WSJ",
@@ -94,17 +149,6 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9JaTk5aDVPLURXdEJxenBlUlVWeW9FRXQ0UUtYMjBJQnp4Snd5SWE0b25EemFIZ0hKOUVSU0Q2SWlsYUFjQ01ldU9KZ2pvTzdrTzR3MlVyOFR5UW5tNEFESDh5QTVPTWhGYm1zQTEwdTc?oc=5",
    "date": "2027-01-02T09:59:04.000Z",
    "titleKo": "재경차관 \"유가·금융시장 크게 흔들리면 필요한 모든 조치 시행\""
-  },
-  {
-   "source": "bloomberg",
-   "outlet": "Bloomberg",
-   "country": "미국",
-   "lang": "en",
-   "title": "Oil Perpetual Futures Soar on Crypto Platform After Iran Strikes",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPelZEMW02TzdsZ2E1dy0yWlZCdHI1d0U2WC1wYnF4Y0w3WTNGT3RQdWFfb3lBX1BMU1g0N3BYWDBkX1U5RnBwQzVEZFNlb2JneGVOVkQwVVpZRU4xMWtEcEduQ3MzMEFFNW5TY3FhdExLUzR6VDRVUXUxOFFsclQwOU1qWWpFTXBvUE1CQ0Q3bGl4aE9ZeXd3cEh4VXdra19YLWF2N0sxYWZCQVJBS0Q0eUg3SEJ3Zw?oc=5",
-   "date": "2027-01-02T09:28:11.000Z",
-   "titleKo": "이란 공습 이후 암호화폐 플랫폼서 석유 무기한 선물 급등",
-   "tr": "claude"
   },
   {
    "source": "wsj",
@@ -200,6 +244,39 @@
    "titleKo": "다시 유조선 통제하는 이란...새해부터 유가 대란 터질지 초긴장"
   },
   {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "米半導体輸出規制法が自動成立 トランプ氏は対中配慮で署名せず",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1ZnFMaVBHV1FwWEZWX2VnMTNOc1FncmJDc3Z6UVFwdUJUREt4UFZhR2hxWW9Oay13cEQyQjRNQmt3RXJaX1dGWFZweWxNeEgtZ1RicjFLY1ExT3lIdXE0UXdlS1JGeXZHZ0h1SQ?oc=5",
+   "date": "2027-01-02T05:45:11.000Z",
+   "titleKo": "미국 반도체 수출규제법 자동 성립…트럼프, 대중 배려로 서명 안 해",
+   "tr": "claude"
+  },
+  {
+   "source": "ft",
+   "outlet": "Financial Times",
+   "country": "영국",
+   "lang": "en",
+   "title": "Peter Hargreaves’ Blue Whale fund to reduce Nvidia holding",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWs5S3hKY210U0JDMllwUmpWZmFvTVJyZ1VXNWR6elRkYVNHX3FwQUhIS2NuU09LWElFTWI2NzR6aEt2cjd2U0tPYk1lajY2OEFrZ1E3VklyeFozME5yekVLWkduVlBiNWlfV3FyUWt4Y2dNRUZwbXMyNFNkZFhIZ01Cc3U?oc=5",
+   "date": "2027-01-02T05:02:53.000Z",
+   "titleKo": "피터 헤그리브스의 블루웨일 펀드, 엔비디아 보유 지분 축소 예정",
+   "tr": "claude"
+  },
+  {
+   "source": "ft",
+   "outlet": "Financial Times",
+   "country": "영국",
+   "lang": "en",
+   "title": "Gen Z at 30: the new economics of growing up",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmlmVk10NzJYcW1xQ0gzaUV3VjhpOE9jZmRVNU9pYXozMk1HRFhLVWpjQ2NKRk9ObUNIN2VXM0lzVGhKZk9wYldIbjVMSEt4RTU2QXQxNmRIa25BeEE1eHBLbGtpRlZGY0RNWWNVT0g1Y0Fwai1tOHJrR180eXhzNGtnWkI?oc=5",
+   "date": "2027-01-02T05:02:53.000Z",
+   "titleKo": "30세가 된 Z세대: 성인이 되어 가는 새로운 경제학",
+   "tr": "claude"
+  },
+  {
    "source": "ft",
    "outlet": "Financial Times",
    "country": "영국",
@@ -208,6 +285,17 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNTliQ3h5cE1PRlNWMkNsTnJUWHFxaUtVOUtSWlR4bURIcmlxWEx0SVZwZWJjdENPX3ZwbHJzZi1ab0Rkbng0ZWxlRVV1cWprZ25TZy1mQUFFZGlaWGRvZm9iMkY1YU56M2Fxc0hwdlVKWXNwSVRmeXBGVlI1WXNpTWhMYzI?oc=5",
    "date": "2027-01-02T05:01:43.000Z",
    "titleKo": "2027년 시장 앞길에 놓인 '걱정의 벽'",
+   "tr": "claude"
+  },
+  {
+   "source": "ft",
+   "outlet": "Financial Times",
+   "country": "영국",
+   "lang": "en",
+   "title": "Lessons from the manager of a giant active mutual fund",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02UklfREQ3amFvc3l4VFplckpGMXc5ekZuRU1rd0xGdVZOSGFieWV4Sk1oSXR1WW9WdjNKSUNBbVd3U1RlM010Zzk3YUdtNU9Ycy1oYnQtQ19UZzY2Y21CUmcwQm5JT3BjZ25jYUpRT1Y?oc=5",
+   "date": "2027-01-02T05:01:37.000Z",
+   "titleKo": "대형 액티브 뮤추얼펀드 운용자가 주는 교훈",
    "tr": "claude"
   },
   {
@@ -226,43 +314,10 @@
    "outlet": "Financial Times",
    "country": "영국",
    "lang": "en",
-   "title": "Lessons from the manager of a giant active mutual fund",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02UklfREQ3amFvc3l4VFplckpGMXc5ekZuRU1rd0xGdVZOSGFieWV4Sk1oSXR1WW9WdjNKSUNBbVd3U1RlM010Zzk3YUdtNU9Ycy1oYnQtQ19UZzY2Y21CUmcwQm5JT3BjZ25jYUpRT1Y?oc=5",
-   "date": "2027-01-02T05:00:39.000Z",
-   "titleKo": "대형 액티브 뮤추얼펀드 운용자가 주는 교훈",
-   "tr": "claude"
-  },
-  {
-   "source": "ft",
-   "outlet": "Financial Times",
-   "country": "영국",
-   "lang": "en",
-   "title": "Peter Hargreaves’ Blue Whale fund to reduce Nvidia holding",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYWs5S3hKY210U0JDMllwUmpWZmFvTVJyZ1VXNWR6elRkYVNHX3FwQUhIS2NuU09LWElFTWI2NzR6aEt2cjd2U0tPYk1lajY2OEFrZ1E3VklyeFozME5yekVLWkduVlBiNWlfV3FyUWt4Y2dNRUZwbXMyNFNkZFhIZ01Cc3U?oc=5",
-   "date": "2027-01-02T05:00:30.000Z",
-   "titleKo": "피터 헤그리브스의 블루웨일 펀드, 엔비디아 보유 지분 축소 예정",
-   "tr": "claude"
-  },
-  {
-   "source": "ft",
-   "outlet": "Financial Times",
-   "country": "영국",
-   "lang": "en",
    "title": "Trump’s $12bn critical minerals scheme struggles to land import deals",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc1NzeTZ0QlBfNW9LZl9uRlVWV0d2MTJpbFFTOWY5elVxRTRWU0ZpU0gtbkNlb3VQOFFOQXJaYnFTR2tXczFXV0dweFVkQ1JVT2FXYUJ6S29iNzgxdFlGNUQtWDBtSGdWZUhtUURmLVk1VjZMRWdoZWh2YUlZN0N3SlYzT18?oc=5",
-   "date": "2027-01-02T05:00:21.000Z",
+   "date": "2027-01-02T05:01:13.000Z",
    "titleKo": "트럼프 120억 달러 규모 핵심광물 계획, 수입 계약 성사 난항",
-   "tr": "claude"
-  },
-  {
-   "source": "ft",
-   "outlet": "Financial Times",
-   "country": "영국",
-   "lang": "en",
-   "title": "Gen Z at 30: the new economics of growing up",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdmlmVk10NzJYcW1xQ0gzaUV3VjhpOE9jZmRVNU9pYXozMk1HRFhLVWpjQ2NKRk9ObUNIN2VXM0lzVGhKZk9wYldIbjVMSEt4RTU2QXQxNmRIa25BeEE1eHBLbGtpRlZGY0RNWWNVT0g1Y0Fwai1tOHJrR180eXhzNGtnWkI?oc=5",
-   "date": "2027-01-02T05:00:21.000Z",
-   "titleKo": "30세가 된 Z세대: 성인이 되어 가는 새로운 경제학",
    "tr": "claude"
   },
   {
@@ -367,6 +422,17 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42S1Vzdk9HZlgzMVhBN3hvV2RORFVIZXEwazg4MEVIUkVJbHZjQVk4YUh6ai1iTlk2dDFZbVZ1WGNyMzN0WWNRdk5FTmp6eDY3cHI0OHVpZ2o4UQ?oc=5",
    "date": "2027-01-02T01:37:03.000Z",
    "titleKo": "겨우 살아나던 중동산 LNG 수출…美 재공습에 또 위기"
+  },
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "トヨタ・ホンダ、米のカナダ車関税引き上げに懸念 「米国生産に影響」",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05SVNDT2QwRGxlM3BFamNhOEYyWVVZRGUyZktpbzdZajlvMjJHNjhkc1FVbXlFM1ota1lISXZleklhS3F2azVqV2REVXNYeW15elF0R25zQTloc28xX1lYeFVmUlNsQjlVWG1ESA?oc=5",
+   "date": "2027-01-02T01:07:41.000Z",
+   "titleKo": "도요타·혼다, 미국의 캐나다산 차량 관세 인상에 우려 \"미국 생산에 영향\"",
+   "tr": "claude"
   },
   {
    "source": "hankyung",
@@ -568,14 +634,15 @@
    "tr": "claude"
   },
   {
-   "source": "infomax",
-   "outlet": "연합인포맥스",
-   "country": "한국",
-   "lang": "ko",
-   "title": "위안화 SDR편입·ECB·美고용 주목",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5kVGJiUlJONjBzeUE5U2dDOEhyX1E3VW5qQVdVRWNUcFlzdHpBRVhDYWZNSWZUN3NSbVhtRnNPX3RNdjVtMmZkUVltNXhoWUZrdnVOUXZ3VmpJODF3TDhGS1hBeTNqQ1BlSHV5a3VHRQ?oc=5",
-   "date": "2027-01-01T11:33:13.000Z",
-   "titleKo": "위안화 SDR편입·ECB·美고용 주목"
+   "source": "ft",
+   "outlet": "Financial Times",
+   "country": "영국",
+   "lang": "en",
+   "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdXhJZlYwRU5BWVNuZ1pNd2hUSGRpTV9NeGRFYmpGTXBKRXVFNi1SVVE4QzFWNWdwNDRVNElXZW5NR3BRY1VyanBHYk5XQXBHeXlVcTgzS2QwTWlXTHZ2Vk50S3lCNlFNdElwMDJ4aElvNVFFRkJhYzFpLU9sS19Va2hxbWw?oc=5",
+   "date": "2027-01-01T11:00:09.000Z",
+   "titleKo": "트럼프 관세 타격에 미 자동차 부품업체들, 완성차 산업 너머에서 활로 모색",
+   "tr": "claude"
   },
   {
    "source": "cnbc",
@@ -714,17 +781,6 @@
    "tr": "claude"
   },
   {
-   "source": "bloomberg",
-   "outlet": "Bloomberg",
-   "country": "미국",
-   "lang": "en",
-   "title": "Trump Set to Double Kitchen Cabinet and Vanity Tariffs to 50%",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZ1VGOUhuVVRZblhiLTJIRGx6ckRyRjZtTmxlQkhZSEtIck9hZUlEbzh2N0pBMFpZdmFtT2x1Wl9xd0FKalc1dUlFOU9PTlBLeDJGbkl1dTBDWEN1ZzVuTndTRi1saHdhYlFZTF9yOTBrM3dVUWlfQzd6YjFtamRGZGdOdTZ1bFJybkFfLWlfdzF2clQ0X0dTM2NjZ3BUWmxnaEJxS0tZbnM?oc=5",
-   "date": "2027-01-01T05:04:00.000Z",
-   "titleKo": "트럼프, 주방 캐비닛·화장품 관세를 50%로 두 배 인상 추진",
-   "tr": "claude"
-  },
-  {
    "source": "economist",
    "outlet": "The Economist",
    "country": "영국",
@@ -755,17 +811,6 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRXJiakxhUXVVamlyT3o1dk5ET0hqRFBVTlZNMVFnS2N6ZXB6cjJKcWdxQmo1cHdMd2hSMXhGTkhfRlBOeFFNOTF5Xzdjc3lfT2s0OXRJaHcwMmx5MS1xYWNOb29LRjBxajNBalZ2ZUVTOHROaU9ibTZYYWVGeVFybmJrSTQ?oc=5",
    "date": "2027-01-01T05:01:04.000Z",
    "titleKo": "스위스 잉여 은행원들: 업계 실업률 사상 최고치",
-   "tr": "claude"
-  },
-  {
-   "source": "ft",
-   "outlet": "Financial Times",
-   "country": "영국",
-   "lang": "en",
-   "title": "The cheap parts behind Cuba’s ‘very crude’ drone programme",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOFB1azNjYlJSUDRhVWhLbkNTbFNNUWZ1OG1QVk5mdGFkNUwzdzZKZ3FCTm5vaDN0bFZ6TngyZlZsYVJHNVNZQTZINnBuY29OYmtuY1gxQzRBQi15dEtmYTEzZEJIVEtJd3FhY3hScHc4WVlzUnRWMXZrb1FXalp5LTQ2WnY?oc=5",
-   "date": "2027-01-01T05:01:04.000Z",
-   "titleKo": "쿠바 \"매우 조잡한\" 드론 프로그램 뒤의 값싼 부품들",
    "tr": "claude"
   },
   {
@@ -843,6 +888,27 @@
    "titleKo": "\"美 기준금리, 올해 두차례 추가 인상…1분기 말 4.75% 전망\""
   },
   {
+   "source": "infomax",
+   "outlet": "연합인포맥스",
+   "country": "한국",
+   "lang": "ko",
+   "title": "12월 수출 1천413억달러·컨센서스 상회…반도체 또 역대 최대(상보)",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zblJERUhXUGUyR1VzUk52R2pXaVVHN3BIcVJFX2tqSnVaLU1hVnZJQXMtSzlUMkhfUWpQOTlfaHJYeGZKVG4xLXh6NVQ3Skx5TmFNajZvYWFTWExoTW1IcGFXOFVWZi1yTk1NdE9OYkE?oc=5",
+   "date": "2027-01-01T00:17:47.000Z",
+   "titleKo": "12월 수출 1천413억달러·컨센서스 상회…반도체 또 역대 최대(상보)"
+  },
+  {
+   "source": "nikkei",
+   "outlet": "니혼게이자이",
+   "country": "일본",
+   "lang": "ja",
+   "title": "2027年日本経済のマクロ展望：成長率・物価・金利のメインシナリオ",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE52YkdQbDBIRlE0aDJFaHVFR2dza0JidGFEV1pSU25xY21ZWGlQbHlXeHBFcFozSE1JY2xMcTZCZVZSbjlWWXh2WkRxY1lyemlNWllj?oc=5",
+   "date": "2027-01-01T00:15:59.000Z",
+   "titleKo": "2027년 일본 경제 거시 전망: 성장률·물가·금리 메인 시나리오",
+   "tr": "claude"
+  },
+  {
    "source": "wsj",
    "outlet": "WSJ",
    "country": "미국",
@@ -873,17 +939,6 @@
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmN6cXd4cTFmNVpFVHpFZ05CSDR1QWZBZHVMR21LcEk5TnZIamtDdUVqeHk4UjZyZmNrZnZnMmtXdi1KQk4xbHI0VDFCaG52YXFTTzNaNkNmZldlbzBYbHhGdFpJWFowMm1saGdPd2dlTFlPSjN4Z0diQ2kzX1Rxbng5ZlEwNlhNRVk0aTBUYmRpOVBFbnFaSWJCOTJDYUhuVTNZbHRydkVJX1ZtbG00?oc=5",
    "date": "2026-12-31T23:35:00.000Z",
    "titleKo": "보고서, 낸시 메이스 하원의원의 주거비 환급 프로그램 악용 드러나",
-   "tr": "claude"
-  },
-  {
-   "source": "ft",
-   "outlet": "Financial Times",
-   "country": "영국",
-   "lang": "en",
-   "title": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0trMWVVMDNYblBMMklDU0dac3duNjR6RXY1QWhfZjNzdF9EbGVuNWY5cFRid09IajVuRUhPMjZSeW9lNkROeGUzeEVyYmRuY3IwQ1lsajRsVk9fZVl6TTMwRnlWRHhZME5iTmZwR05PT3ptWHhzQlA2R21NSk1sYmo2cXk?oc=5",
-   "date": "2026-12-31T23:03:47.000Z",
-   "titleKo": "트럼프 이란 신규 공습 검토에 유가·미 국채 금리 급등",
    "tr": "claude"
   },
   {
@@ -1019,28 +1074,6 @@
    "tr": "claude"
   },
   {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "NY商品、原油反発 米イランの衝突再燃を警戒 金も反発",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1QkxFdk95aVlNY1dkZzZFSi1QdEUzTzFFbDhkTTJBSDNhTFl2Mnd1VkI5X21NUWxqZUdkdVNWZDV5aTRnUGhhODB6M1BwRXBNNWR3cUhOX3ZhQ1NFTVVkaTFEYjlYR3F1Qm5sZA?oc=5",
-   "date": "2026-12-31T21:14:52.000Z",
-   "titleKo": "나고야 상품거래소 아닌 뉴욕상품거래소, 원유 반등…미·이란 충돌 재연 경계에 금값도 반등",
-   "tr": "claude"
-  },
-  {
-   "source": "ft",
-   "outlet": "Financial Times",
-   "country": "영국",
-   "lang": "en",
-   "title": "US stocks post slim gains in worst year since 2022",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTkRGdEhDR0RKdkZ1TnVZTDVVZ2xKUTVkbUtMTEtfUGh0eTgwSTJuekNTR1FrMUlJZ3N3N2tPRFlPemdqcklFbEx5cTNQbWYwMjZCN2ZVYWpHVWJVMWVKS3Y5Qy1Pa09DUWNheHlYVFdzNTdRYWFiLXRpcXdCN0NubzRRRGc?oc=5",
-   "date": "2026-12-31T21:03:17.000Z",
-   "titleKo": "미 증시, 2022년 이후 최악의 해 마감… 상승폭 미미",
-   "tr": "claude"
-  },
-  {
    "source": "wsj",
    "outlet": "WSJ",
    "country": "미국",
@@ -1049,39 +1082,6 @@
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOGV0anEtWWtjM0llQjBVQmYzNHR2SXI5eURocU9OYThrbk01c01BVFRzaV9nN2d2ckZtd2p2QzNVNnJxNGVVR3ppUHpTeUFaRGpYcW5Cd09NRlh2X2dJc3g2WXYxaE5EZzd3RzZraEFxWklzNDdaTFJwak9zT2ctOUVWRDc3UlYycnEzYXQ1a2hvb2p5RlMzcmlKMWZuYmViT3Raenh2dnpnQTJuTzlVTDVoMV8?oc=5",
    "date": "2026-12-31T20:58:00.000Z",
    "titleKo": "트럼프, 이란 추가 공습 검토 보도에 원유 선물 반등",
-   "tr": "claude"
-  },
-  {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "米国株15時、ダウ続落 イラン情勢悪化を警戒、原油高と金利上昇が重荷",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5DZF9zTFFNVHgzYm54UmttUjlkYlVmUnlkN1EwTk5JdmlmeE9JajQxOEtpUks4NjZRWnktUFdMN1JGeEstS0ptS1RIbnpjR1JNelRYb3BCQlo3MVMxczhGWmxRZVNQQXNMdUlKdw?oc=5",
-   "date": "2026-12-31T20:06:40.000Z",
-   "titleKo": "미국 주식 15시 다우 하락 마감… 이란 정세 악화 우려, 유가 상승·금리 상승이 부담",
-   "tr": "claude"
-  },
-  {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "スカパーJSAT、自社観測衛星で再び株高軌道へ 防衛需要に照準",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94S3NOUGJEb1NkSW5SU1JvVkxKQWltSVl6RUxGbkVQT0ZzMXdaNjFoNWV1Qzc1RV9VdGtUNXJHU04yVWtyeWh2UFEwVEZMYVBVSmlMeWVrUFZOb1dCRG9iTGY1a0ZuSDNyWm1vVw?oc=5",
-   "date": "2026-12-31T20:00:00.000Z",
-   "titleKo": "스카파JSAT, 자체 관측위성 앞세워 주가 재상승 궤도…방위 수요 겨냥",
-   "tr": "claude"
-  },
-  {
-   "source": "nikkei",
-   "outlet": "니혼게이자이",
-   "country": "일본",
-   "lang": "ja",
-   "title": "JR東海の丹羽社長、運賃料金「インフレ対応できず」 規制見直し要望",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Wdl94MUUzSVdtaERPUEIxd01tcFpxWVYzcXpkeUZaM3B6NEtxUFg1ZmxsRUtMMDVJdG56UGlzd3JMcEd1WXZoVWZVaWZacXlUM0dpTXBkSGNJOHhmX2lmaUxaYU9US29CUjZyRQ?oc=5",
-   "date": "2026-12-31T20:00:00.000Z",
-   "titleKo": "JR도카이 니와 사장 \"운임·요금, 인플레이션 대응 못 해\" 규제 재검토 요구",
    "tr": "claude"
   },
   {
@@ -1237,53 +1237,33 @@
    "date": "2026-12-31T04:14:38.000Z",
    "titleKo": "경제·금융 지표",
    "tr": "claude"
-  },
-  {
-   "source": "economist",
-   "outlet": "The Economist",
-   "country": "영국",
-   "lang": "en",
-   "title": "United Kingdom (UK) | Latest news and analysis from The Economist",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeEY2QVRUbEVXWTFSX2VJU1NzQUVYUl9zOUFtdzFNNHU3UGdfVFRtWGQwZG9Ia1NvMVo5ZzV5aVZfdnVueVVobTQzRF80VWVRR0dLbVNqOFY1YWs5aU5uYlp0X0FUcnExVHRkMEZjWEdGSzdLRmxYWFhoNnowZ19xU2JBR0Q3YjdHTURn?oc=5",
-   "date": "2026-12-30T19:48:07.000Z",
-   "titleKo": "영국 | 이코노미스트의 최신 뉴스와 분석",
-   "tr": "claude"
-  },
-  {
-   "source": "caixin",
-   "outlet": "차이신",
-   "country": "중국",
-   "lang": "en",
-   "title": "Li Auto Ties CEO Stock Incentives to Market Value",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNWphRFk3UGhYQUdRSEZGdF91R01TTWhCTjBNb0U5Z1BudExNNVMtN3RtRFN5R2lCRU50TEpDVlczdDlicUF0YWU2V29MRjBpQTJiZHVWVGtBUUJvZTZvbjR6TTFKdVdvVkRjUTItSXc2bzNEeDFvZTFKam1ta1NYeE1teHVkVGRnMGtFY0syMFZLYjR4dEUzODlrbXZMNWJLSnl3SGRRRQ?oc=5",
-   "date": "2026-12-30T17:01:00.000Z",
-   "titleKo": "리오토, CEO 주식 보상을 시가총액에 연동",
-   "tr": "claude"
-  },
-  {
-   "source": "economist",
-   "outlet": "The Economist",
-   "country": "영국",
-   "lang": "en",
-   "title": "United States (US) | Latest news and analysis from The Economist",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFJhV180V0tWVjczdmRaSTdxUFNrc3B2anI0WU1wWUlsR1RCb0RaY0RQR3pLTGFVMTRId25vN2NBcTk4cnd5dVNVaEROLTU1ckFkYjc2dl9sVVNxczRjdzZGZk5MNkpPYjY4TjYtRUdMVDJaQjFGSGhuaGU0cDJlVDlpR19RVS1MZWVnXzdxbXNsMVE?oc=5",
-   "date": "2026-12-30T16:13:25.000Z",
-   "titleKo": "미국 (The Economist 주제 페이지 최신 뉴스·분석)",
-   "tr": "claude"
-  },
-  {
-   "source": "economist",
-   "outlet": "The Economist",
-   "country": "영국",
-   "lang": "en",
-   "title": "World in Brief: Trump says America in “extremely good talks” with Cuba; Dollar caps best year since 2024",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcnl5dEFoSWxpNm5fdW9Db3ZEY1p0U1o3OFY4NWdUWEhzVHhYOEpQaUJiSFBIaGRMTXlWUWl5R2YxT1pERUphOWloM0pDbDZ6aUdEVXpyZkwtMlNKZ01nUGZZc2ZVcVhOMFJNSXVlRlFxVUxFV2k2alo3LUpCUG0xT1BRTENJRUNmXzEzNi1FRGlGVkFCRDFN?oc=5",
-   "date": "2026-12-30T15:52:15.000Z",
-   "titleKo": "세계 간추린 뉴스: 트럼프 \"미국, 쿠바와 극히 좋은 협상 중\"…달러 지수, 2024년 이후 최대 연간 상승폭 제한",
-   "tr": "claude"
   }
  ],
  "ai": [
+  {
+   "source": "techcrunch",
+   "outlet": "TechCrunch",
+   "kind": "media",
+   "lang": "en",
+   "title": "Xbox CEO says 2027 will be a year when ‘gaming advances superintelligence’",
+   "url": "https://techcrunch.com/2027/01/02/xbox-ceo-says-2027-will-be-a-year-when-gaming-advances-superintelligence/",
+   "date": "2027-01-02T18:53:25.000Z",
+   "cat": "산업·투자·반도체",
+   "titleKo": "엑스박스 CEO \"2027년은 게임이 초지능을 진전시키는 해\"",
+   "tr": "claude"
+  },
+  {
+   "source": "techcrunch",
+   "outlet": "TechCrunch",
+   "kind": "media",
+   "lang": "en",
+   "title": "A bad week for Anthropic and privacy",
+   "url": "https://techcrunch.com/2027/01/02/a-bad-week-for-anthropic-and-privacy/",
+   "date": "2027-01-02T18:12:30.000Z",
+   "cat": "규제·사회",
+   "titleKo": "앤트로픽과 프라이버시에 힘든 한 주",
+   "tr": "claude"
+  },
   {
    "source": "verge",
    "outlet": "The Verge",
@@ -1561,30 +1541,6 @@
    "tr": "claude"
   },
   {
-   "source": "techcrunch",
-   "outlet": "TechCrunch",
-   "kind": "media",
-   "lang": "en",
-   "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-   "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-   "date": "2026-12-29T16:05:00.000Z",
-   "cat": "산업·투자·반도체",
-   "titleKo": "엔비디아, 2023년 이후 최대 규모 스타트업 투자…AI 연구소부터 로봇까지",
-   "tr": "claude"
-  },
-  {
-   "source": "techcrunch",
-   "outlet": "TechCrunch",
-   "kind": "media",
-   "lang": "en",
-   "title": "AI will get cheaper to use, and pricier to build, in 2027",
-   "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-   "date": "2026-12-29T15:45:00.000Z",
-   "cat": "그 밖의 소식",
-   "titleKo": "2027년 AI 사용료는 낮아지고 개발비는 치솟는다",
-   "tr": "claude"
-  },
-  {
    "source": "google",
    "outlet": "Google",
    "kind": "official",
@@ -1852,19 +1808,19 @@
  "log": {
   "econ": {
    "bloomberg": "google 12",
-   "wsj": "google 12",
-   "cnbc": "google 12",
+   "wsj": "실패, 이전 12",
+   "cnbc": "실패, 이전 12",
    "ft": "google 12",
-   "economist": "google 12",
+   "economist": "실패, 이전 9",
    "hankyung": "google 12",
    "mk": "google 12",
    "infomax": "google 12",
    "nikkei": "google 12",
-   "caixin": "google 8"
+   "caixin": "google 7"
   },
   "ai": {
    "openai": "rss 8",
-   "anthropic": "google 8",
+   "anthropic": "실패, 이전 8",
    "google": "rss 4",
    "deepmind": "rss 2",
    "meta": "실패, 이전 0",
@@ -1874,7 +1830,7 @@
    "verge": "rss 9",
    "mittr": "google 1",
    "ars": "rss 1",
-   "venturebeat": "google 4"
+   "venturebeat": "실패, 이전 4"
   }
  }
 }
